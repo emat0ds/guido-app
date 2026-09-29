@@ -27398,7 +27398,7 @@
     "answer": false,
     "img": "/img_sign/546.png",
     "difficulty": "easy",
-    "explanation": "VERO. La scritta 'BUS' dipinta sulla carreggiata indica una corsia riservata agli autobus. La segnaletica orizzontale (scritta sul manto stradale) è vincolante quanto quella verticale."
+    "explanation": "Falso. Le strisce della fermata autobus e delle corsie riservate devono essere gialle, non bianche. Il giallo le distingue dalla segnaletica ordinaria (bianca) e le rende immediatamente riconoscibili."
   },
   {
     "id": 2491,
@@ -32293,7 +32293,7 @@
     "answer": false,
     "img": "/img_sign/201.png",
     "difficulty": "easy",
-    "explanation": "Sterrata e comunale sono due cose diverse: una strada comunale può essere asfaltata. Il segnale non dice nulla sulla superficie."
+    "explanation": "Falso. SS sta per Strada Statale, non Sterrata. Il segnale indica il tipo e il numero della strada. Il tipo di fondo (asfalto o sterrato) non si ricava dal cartello di denominazione."
   },
   {
     "id": 2936,
