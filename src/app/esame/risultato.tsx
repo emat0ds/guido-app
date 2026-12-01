@@ -15,6 +15,7 @@ import { computeExamResult, EXAM_MAX_ERRORS, ExamSession } from '@/lib/exam';
 import type { Question } from '@/lib/questions';
 import { getBadgeById } from '@/lib/badges';
 import { useBadge } from '@/contexts/BadgeContext';
+import { maybeRequestReview } from '@/lib/review';
 
 export default function EsameRisultato() {
   const router = useRouter();
@@ -22,11 +23,19 @@ export default function EsameRisultato() {
   const [session, setSession] = useState<ExamSession | null>(null);
   const [loading, setLoading] = useState(true);
   const badgeChecked = useRef(false);
+  const reviewChecked = useRef(false);
 
   useEffect(() => {
     (async () => {
       const stored = await getExamSession();
       if (stored) setSession(stored as ExamSession);
+
+      // Richiesta di recensione solo dopo un esame simulato superato,
+      // con un ritardo per lasciare spazio al risultato e all'eventuale badge.
+      if (!reviewChecked.current && stored && computeExamResult(stored as ExamSession).passed) {
+        reviewChecked.current = true;
+        setTimeout(() => { maybeRequestReview(); }, 3500);
+      }
 
       // Badge: pronto per l'esame (first completed exam)
       if (!badgeChecked.current) {

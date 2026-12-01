@@ -15,8 +15,8 @@ App iOS (e presto Android) per prepararsi all'esame della patente B in Italia.
 - Stack: React Native / Expo SDK 57, Expo Router
 - Owner: Emanuele Todini (`t0ds`)
 - Versione in app.json: **2.0.2** (buildNumber 41 in app.json, EAS userà versionCode 5)
-- Build 2.0.1 **live su App Store** (build 45, Oct 6 2026). ✅
-- Build 2.0.2 in preparazione (Nov 3 2026): 63 risposte corrette + 121 spiegazioni riscritte.
+- Build 2.0.1 live su App Store (build 45, Oct 6 2026).
+- Build 2.0.2 **live su App Store** (Nov 4 2026): 63 risposte corrette + 121 spiegazioni riscritte. ✅
 - Build 2.0.0 approvata da Apple il 1 settembre 2026. Live sull'App Store.
 - **Android**: versionCode 4 in app.json. AAB 2.0.0 (versionCode 3) già caricato su Play Console ma non usabile per test chiuso (versionCode già usato in produzione). Serve nuova build Android con versionCode 4.
 - **Google Play**: test chiuso Alpha attivo. Mailing list tester creata. Serve caricare release nel canale Alpha per attivare link opt-in tester.
