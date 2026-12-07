@@ -168,7 +168,7 @@ export default function OrdinaScreen() {
       <View style={styles.footer}>
         {!result ? (
           <TouchableOpacity
-            style={[styles.button, !allPlaced && styles.buttonDisabled]}
+            style={[styles.button, { flex: 0 }, !allPlaced && styles.buttonDisabled]}
             disabled={!allPlaced}
             onPress={check}
             accessibilityRole="button"
