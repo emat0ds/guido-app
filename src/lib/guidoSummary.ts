@@ -24,66 +24,36 @@ export interface GuidoSummaryInput {
 }
 
 export function generateGuidoSummary(p: GuidoSummaryInput): string {
-  const lines: string[] = [];
-
-  // ── Saluto + accuratezza ────────────────────────────────────────────────────
+  // Al massimo due frasi brevi: com'è l'accuratezza + la cosa più utile da fare adesso.
   if (p.totalAnswered === 0) {
-    return "Ciao! Inizia una lezione e torna qui — ti dico io come stai andando.";
+    return "Ciao! Inizia una lezione e torna qui: ti dico io come stai andando.";
   }
 
-  if (p.globalAccuracy >= 85) {
-    lines.push(`Ottimo lavoro. Stai rispondendo correttamente a ${p.globalAccuracy}% delle domande — un livello davvero buono.`);
-  } else if (p.globalAccuracy >= 70) {
-    lines.push(`Stai andando bene: ${p.globalAccuracy}% di risposte giuste. C'è ancora margine, ma sei sulla strada giusta.`);
-  } else if (p.globalAccuracy >= 55) {
-    lines.push(`${p.globalAccuracy}% di risposte corrette: non male, ma ti aspetto più su. Ci arriviamo.`);
-  } else {
-    lines.push(`Al momento sei al ${p.globalAccuracy}% di risposte corrette. È normale all'inizio — l'importante è continuare.`);
-  }
+  const acc = p.globalAccuracy;
+  const all = acc === 1 || acc === 8 || acc === 11 || (acc >= 80 && acc <= 89) ? "all'" : 'al ';
+  let first: string;
+  if (acc >= 85) first = `Rispondi giusto ${all}${acc}% delle domande: ottimo.`;
+  else if (acc >= 70) first = `Rispondi giusto ${all}${acc}% delle domande: buona strada.`;
+  else if (acc >= 55) first = `Rispondi giusto ${all}${acc}% delle domande: ci arriviamo.`;
+  else first = `Rispondi giusto ${all}${acc}% delle domande: all'inizio è normale.`;
 
-  // ── Aree forte / debole ─────────────────────────────────────────────────────
-  if (p.strongestMacroTitle && p.weakestMacroTitle && p.strongestMacroTitle !== p.weakestMacroTitle) {
-    lines.push(`Sei più a tuo agio con ${p.strongestMacroTitle}, mentre ${p.weakestMacroTitle} ti dà ancora un po' di filo da torcere — concentrati lì.`);
-  } else if (p.weakestMacroTitle) {
-    lines.push(`L'area su cui lavorare di più è ${p.weakestMacroTitle} — non saltarla.`);
-  }
-
-  // ── Ritmo di studio ─────────────────────────────────────────────────────────
-  if (p.weeklyAvgMinutes >= 20) {
-    const minStr = Math.round(p.weeklyAvgMinutes);
-    lines.push(`Nell'ultima settimana hai studiato circa ${minStr} minuti al giorno — un ritmo solido.`);
-  } else if (p.weeklyAvgMinutes >= 5) {
-    const minStr = Math.round(p.weeklyAvgMinutes);
-    lines.push(`Studi circa ${minStr} minuti al giorno nell'ultima settimana. Non male, ma puoi fare di più.`);
-  } else if (p.weeklyAvgQuestions > 0) {
-    lines.push(`Stai studiando, ma poco. Anche solo 15 minuti al giorno fanno la differenza.`);
-  }
-
-  // ── Esame simulato ──────────────────────────────────────────────────────────
-  if (p.lastExamScore !== undefined) {
-    if (p.lastExamPassed) {
-      lines.push(`Nell'ultimo simulato hai preso ${p.lastExamScore}/30 — promosso. Continua così.`);
-    } else {
-      lines.push(`Nell'ultimo simulato hai preso ${p.lastExamScore}/30 — non ancora sufficiente, ma ci sei vicino.`);
-    }
-  }
-
-  // ── Stima tempo all'esame ───────────────────────────────────────────────────
+  let second = '';
   const weeksEstimate = estimateWeeksToExam(p);
   if (p.readinessScore >= 85) {
-    lines.push(`Sei pronto. Puoi andare a prenotare l'esame.`);
-  } else if (weeksEstimate !== null) {
-    if (weeksEstimate <= 1) {
-      lines.push(`Con questo ritmo, in una settimana circa dovresti essere pronto per l'esame.`);
-    } else if (weeksEstimate <= 4) {
-      lines.push(`Continua così e, secondo i miei conti, in circa ${weeksEstimate} settimane sarai pronto per l'esame.`);
-    } else {
-      // Niente stime lunghe in settimane: scoraggiano. Meglio un invito concreto.
-      lines.push(`La strada è ancora lunga, ma si accorcia in fretta: con 15-20 minuti al giorno vedrai la prontezza salire settimana dopo settimana.`);
-    }
+    second = "Sei pronto: puoi prenotare l'esame.";
+  } else if (p.lastExamScore !== undefined && p.lastExamPassed === false) {
+    second = `All'ultimo simulato hai fatto ${p.lastExamScore}/30: rivedi gli errori e riprova.`;
+  } else if (p.weakestMacroTitle && p.weakestMacroTitle !== p.strongestMacroTitle) {
+    second = `Il punto debole è ${p.weakestMacroTitle}: 10 minuti al giorno lì e ci arriviamo.`;
+  } else if (p.weeklyAvgMinutes < 5 && p.weeklyAvgQuestions > 0) {
+    second = 'Bastano 15 minuti al giorno per vedere la prontezza salire.';
+  } else if (weeksEstimate !== null && weeksEstimate <= 4) {
+    second = weeksEstimate <= 1
+      ? "Con questo ritmo, in una settimana circa sei pronto per l'esame."
+      : `Con questo ritmo, in circa ${weeksEstimate} settimane sei pronto per l'esame.`;
   }
 
-  return lines.join(" ");
+  return second ? `${first} ${second}` : first;
 }
 
 function estimateWeeksToExam(p: GuidoSummaryInput): number | null {

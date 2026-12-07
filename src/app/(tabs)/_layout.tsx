@@ -1,4 +1,4 @@
-import { useState, useRef, useCallback, useMemo } from 'react';
+import { useState, useRef, useCallback, useMemo, useEffect } from 'react';
 import {
   FlatList,
   View,
@@ -42,6 +42,13 @@ export default function TabsLayout() {
       setRefreshKey((k) => k + 1);
     }, [])
   );
+
+  // Quando si cambia scheda, le schede ricaricano i dati (es. il nome scritto nel Profilo compare subito in Teoria).
+  const firstTab = useRef(true);
+  useEffect(() => {
+    if (firstTab.current) { firstTab.current = false; return; }
+    setRefreshKey((k) => k + 1);
+  }, [activeTab]);
 
   const goToTab = useCallback((index: number) => {
     setActiveTab(index);
