@@ -1482,7 +1482,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero. I motocicli di almeno 150 cm³ possono circolare in autostrada; sono invece vietati i ciclomotori e le moto di cilindrata più piccola."
+    "explanation": "Vero. I motocicli di almeno 150 cm³ possono circolare in autostrada; ciclomotori e moto più piccole no. Attenzione: dal 14 dicembre 2024 la riforma del Codice ammette in autostrada anche le moto da 125 cm³ guidate da maggiorenni, ma il quiz usa ancora la soglia dei 150 cm³."
   },
   {
     "id": 135,
@@ -1537,7 +1537,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso: in autostrada possono circolare anche autobus, camion, motocicli (sopra 150 cm³), caravan e altri veicoli a motore, non solo autovetture."
+    "explanation": "Falso. In autostrada possono circolare anche autobus, autocarri, motocicli (per il quiz di almeno 150 cm³) e altri veicoli a motore, non solo le autovetture."
   },
   {
     "id": 140,
@@ -1548,7 +1548,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Non tutti i motocicli possono entrare in autostrada: quelli di piccola cilindrata (sotto i 150 cm³) sono esclusi, come i ciclomotori."
+    "explanation": "Falso. Non tutti i motocicli possono entrare in autostrada: per il quiz quelli sotto i 150 cm³ sono esclusi, come i ciclomotori. Attenzione: dal 14 dicembre 2024 la riforma del Codice ammette in autostrada anche le moto da 125 cm³ guidate da maggiorenni, ma il quiz usa ancora la soglia dei 150 cm³."
   },
   {
     "id": 141,
@@ -1570,7 +1570,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. In autostrada sono vietati i ciclomotori e i motocicli di piccola cilindrata: sono ammessi solo quelli di almeno 150 cm³."
+    "explanation": "Falso. I ciclomotori non possono mai circolare in autostrada, quindi l'affermazione è falsa. Attenzione: dal 14 dicembre 2024 la riforma del Codice ammette in autostrada anche le moto da 125 cm³ guidate da maggiorenni, ma il quiz usa ancora la soglia dei 150 cm³."
   },
   {
     "id": 143,
@@ -1581,7 +1581,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. In autostrada possono circolare anche i motocicli di almeno 150 cm³, non solo gli autoveicoli. La parola 'solo' è il trabocchetto."
+    "explanation": "Falso. In autostrada possono circolare anche i motocicli (per il quiz di almeno 150 cm³), non solo gli autoveicoli."
   },
   {
     "id": 144,
@@ -1592,7 +1592,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. I ciclomotori sono sempre vietati in autostrada e tra i motocicli sono ammessi solo quelli di almeno 150 cm³."
+    "explanation": "Falso. I ciclomotori sono sempre vietati in autostrada, e non tutti i motocicli sono ammessi. Attenzione: dal 14 dicembre 2024 la riforma del Codice ammette in autostrada anche le moto da 125 cm³ guidate da maggiorenni, ma il quiz usa ancora la soglia dei 150 cm³."
   },
   {
     "id": 145,
@@ -5684,7 +5684,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Non esiste una distanza fissa di 2 metri: la distanza deve essere 'adeguata' alle condizioni. Dipende da velocità e situazione."
+    "explanation": "Falso. La legge non fissa 2 metri. Dalla riforma del 2024, sorpassando un ciclista si deve tenere, dove possibile, almeno 1,5 metri di distanza laterale."
   },
   {
     "id": 517,
@@ -60816,7 +60816,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Vero: su autostrade e strade extraurbane principali è vietato circolare con velocipedi, ciclomotori e motocicli sotto 150 cm³ perché non raggiungono velocità sufficienti e non sono adatti a queste strade veloci."
+    "explanation": "Vero. Per il quiz su autostrade ed extraurbane principali sono vietati biciclette, ciclomotori e moto sotto i 150 cm³. Attenzione: dal 14 dicembre 2024 la riforma del Codice ammette in autostrada anche le moto da 125 cm³ guidate da maggiorenni, ma il quiz usa ancora la soglia dei 150 cm³."
   },
   {
     "id": 5529,
