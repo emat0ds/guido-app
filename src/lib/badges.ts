@@ -58,7 +58,7 @@ export const ALL_BADGES: BadgeDef[] = [
     id: 'istruttore-soddisfatto',
     name: 'Istruttore soddisfatto',
     emoji: '👨‍🏫',
-    description: '⭐⭐⭐ su tutte le macro-aree — sei pronto',
+    description: 'Tre stelle su tutte le macro-aree: sei pronto',
   },
 ];
 

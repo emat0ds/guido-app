@@ -9,7 +9,8 @@ import Animated, {
   runOnJS,
   Easing,
 } from 'react-native-reanimated';
-import { colors, spacing, radius } from '@/constants/theme';
+import { colors, spacing, radius, DISPLAY_FONT, SIGN } from '@/constants/theme';
+import { IconCheck } from '@/components/Sign';
 
 interface DailyGoalCardProps {
   count: number;
@@ -77,7 +78,9 @@ export function DailyGoalCard({
         <View style={styles.titleRow}>
           <Text style={styles.title}>Obiettivo del giorno</Text>
           {completed && (
-            <Animated.Text style={[styles.checkMark, checkStyle]}>✓</Animated.Text>
+            <Animated.View style={[styles.checkBadge, checkStyle]}>
+              <IconCheck size={12} color="#FFFFFF" />
+            </Animated.View>
           )}
         </View>
         <Text style={styles.counter}>
@@ -97,7 +100,7 @@ export function DailyGoalCard({
 
       <Text style={styles.subtitle}>
         {completed
-          ? 'Ottimo lavoro! Obiettivo raggiunto 🎯'
+          ? 'Obiettivo raggiunto: per oggi la strada è fatta.'
           : `Ancora ${remaining} ${remaining === 1 ? 'domanda' : 'domande'} per chiudere la giornata`}
       </Text>
     </View>
@@ -109,8 +112,8 @@ const styles = StyleSheet.create({
     backgroundColor: colors.surface,
     borderWidth: 1,
     borderColor: colors.border,
-    borderRadius: radius.lg,
-    padding: spacing.lg,
+    borderRadius: 14,
+    padding: 14,
     gap: spacing.sm,
   },
   header: {
@@ -124,18 +127,23 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   title: {
-    fontSize: 14,
-    fontWeight: '500',
-    color: colors.textSecondary,
+    fontSize: 12,
+    fontWeight: '600',
+    letterSpacing: 0.8,
+    color: colors.textMuted,
+    textTransform: 'uppercase',
   },
-  checkMark: {
-    fontSize: 16,
-    fontWeight: '700',
-    color: colors.success,
+  checkBadge: {
+    width: 20,
+    height: 20,
+    borderRadius: 10,
+    backgroundColor: SIGN.green,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   counter: {
-    fontSize: 18,
-    fontWeight: '600',
+    fontSize: 22,
+    fontFamily: DISPLAY_FONT,
     color: colors.textPrimary,
   },
   counterDim: {
@@ -144,7 +152,7 @@ const styles = StyleSheet.create({
     color: colors.textMuted,
   },
   barTrack: {
-    height: 5,
+    height: 10,
     backgroundColor: colors.border,
     borderRadius: radius.full,
     overflow: 'hidden',
@@ -155,8 +163,8 @@ const styles = StyleSheet.create({
     borderRadius: radius.full,
   },
   subtitle: {
-    fontSize: 12,
-    color: colors.textDim,
+    fontSize: 13,
+    color: colors.textMuted,
     lineHeight: 18,
   },
 });

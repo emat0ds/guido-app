@@ -19,8 +19,9 @@ import Animated, {
   withTiming,
   runOnJS,
 } from 'react-native-reanimated';
-import { colors, spacing } from '@/constants/theme';
+import { colors, spacing, DISPLAY_FONT } from '@/constants/theme';
 import { BadgeDef } from '@/lib/badges';
+import { BadgeSign } from '@/components/BadgeSign';
 
 interface BadgeContextValue {
   showBadgeUnlock: (badge: BadgeDef) => void;
@@ -91,7 +92,7 @@ export function BadgeProvider({ children }: { children: React.ReactNode }) {
         >
           <Animated.View style={[styles.card, animatedStyle]}>
             <Text style={styles.label}>BADGE SBLOCCATO</Text>
-            <Text style={styles.emoji}>{badge?.emoji}</Text>
+            {badge && <BadgeSign id={badge.id} size={84} />}
             <Text style={styles.name}>{badge?.name}</Text>
             <Text style={styles.description}>{badge?.description}</Text>
             <View style={styles.hint}>
@@ -107,14 +108,14 @@ export function BadgeProvider({ children }: { children: React.ReactNode }) {
 const styles = StyleSheet.create({
   overlay: {
     flex: 1,
-    backgroundColor: 'rgba(0,0,0,0.7)',
+    backgroundColor: 'rgba(20,23,31,0.55)',
     justifyContent: 'center',
     alignItems: 'center',
     paddingHorizontal: spacing.xl,
   },
   card: {
     backgroundColor: colors.surface,
-    borderWidth: 1,
+    borderWidth: 2,
     borderColor: colors.purple,
     borderRadius: 20,
     paddingVertical: 36,
@@ -136,8 +137,8 @@ const styles = StyleSheet.create({
     lineHeight: 62,
   },
   name: {
-    fontSize: 22,
-    fontWeight: '600',
+    fontSize: 24,
+    fontFamily: DISPLAY_FONT,
     color: colors.textPrimary,
     textAlign: 'center',
     marginTop: spacing.sm,

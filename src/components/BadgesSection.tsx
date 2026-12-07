@@ -1,8 +1,8 @@
 import { useEffect, useState, useCallback, useMemo } from 'react';
 import { View, Text, StyleSheet } from 'react-native';
-import { spacing, radius } from '@/constants/theme';
+import { spacing, radius, DISPLAY_FONT } from '@/constants/theme';
+import { BadgeSign } from '@/components/BadgeSign';
 import { useTheme } from '@/contexts/ThemeContext';
-import { GuidoBubble } from '@/components/GuidoBubble';
 import { ALL_BADGES, BadgeDef } from '@/lib/badges';
 import { getUnlockedBadges } from '@/lib/storage';
 
@@ -27,13 +27,10 @@ export function BadgesSection({ refreshKey }: { refreshKey?: number }) {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Badge e traguardi</Text>
-
-      <GuidoBubble text="Raccogli badge mentre avanzi. Ogni traguardo è una vittoria!" />
+      <Text style={styles.sectionLabel}>BADGE · {unlocked.length} DI {ALL_BADGES.length}</Text>
 
       {unlocked.length > 0 && (
         <>
-          <Text style={styles.sectionLabel}>SBLOCCATI</Text>
           <View style={styles.badgesGrid}>
             {unlocked.map((badge) => (
               <BadgeCard key={badge.id} badge={badge} unlocked colors={colors} />
@@ -44,7 +41,7 @@ export function BadgesSection({ refreshKey }: { refreshKey?: number }) {
 
       {locked.length > 0 && (
         <>
-          <Text style={styles.sectionLabel}>DA SBLOCCARE</Text>
+          {unlocked.length > 0 && <Text style={styles.subLabel}>DA CONQUISTARE</Text>}
           <View style={styles.badgesGrid}>
             {locked.map((badge) => (
               <BadgeCard key={badge.id} badge={badge} unlocked={false} colors={colors} />
@@ -70,14 +67,15 @@ function BadgeCard({
       style={[
         badgeCardStyles.badgeCard,
         {
-          backgroundColor: unlocked ? colors.surface : colors.surfaceAlt,
-          borderColor: unlocked ? colors.purple : colors.border,
-          opacity: unlocked ? 1 : 0.45,
+          backgroundColor: colors.surface,
+          borderColor: colors.border,
         },
       ]}
+      accessible
+      accessibilityLabel={`Badge ${badge.name}${unlocked ? '' : ', da conquistare'}: ${badge.description}`}
     >
-      <Text style={badgeCardStyles.badgeEmoji}>{badge.emoji}</Text>
-      <Text style={[badgeCardStyles.badgeName, { color: colors.textSecondary }]}>{badge.name}</Text>
+      <BadgeSign id={badge.id} size={52} locked={!unlocked} />
+      <Text style={[badgeCardStyles.badgeName, { color: unlocked ? colors.textPrimary : colors.textMuted }]}>{badge.name}</Text>
       <Text style={[badgeCardStyles.badgeDesc, { color: colors.textDim }]}>{badge.description}</Text>
     </View>
   );
@@ -87,24 +85,21 @@ const badgeCardStyles = StyleSheet.create({
   badgeCard: {
     width: '47%',
     borderWidth: 1,
-    borderRadius: radius.lg,
+    borderRadius: 14,
     paddingVertical: spacing.lg,
     paddingHorizontal: spacing.sm,
     alignItems: 'center',
     gap: 6,
   },
-  badgeEmoji: {
-    fontSize: 32,
-  },
   badgeName: {
     textAlign: 'center',
-    fontWeight: '600',
-    fontSize: 12,
+    fontFamily: DISPLAY_FONT,
+    fontSize: 15,
   },
   badgeDesc: {
-    fontSize: 10,
+    fontSize: 12,
     textAlign: 'center',
-    lineHeight: 15,
+    lineHeight: 16,
   },
 });
 
@@ -121,9 +116,15 @@ function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
       lineHeight: 32,
     },
     sectionLabel: {
-      fontSize: 10,
+      fontSize: 12,
       fontWeight: '600',
-      letterSpacing: 1,
+      letterSpacing: 0.8,
+      color: colors.textMuted,
+    },
+    subLabel: {
+      fontSize: 11,
+      fontWeight: '600',
+      letterSpacing: 0.8,
       color: colors.textDim,
       marginBottom: -spacing.sm,
     },
