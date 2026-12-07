@@ -613,7 +613,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Le isole di traffico vengono evidenziate con zebrature bianche (strisce bianche e nere alternate) per renderle ben visibili ai conducenti, soprattutto di notte. È vero."
+    "explanation": "Vero. L'isola di traffico a raso è segnalata con zebrature di colore bianco dipinte sulla strada, che la rendono ben visibile."
   },
   {
     "id": 56,
@@ -668,7 +668,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. L'isola di traffico separa le carreggiate tra loro (per esempio quella dei veicoli che vanno in direzioni opposte), non la carreggiata dalla banchina."
+    "explanation": "Falso. L'isola di traffico serve a incanalare i veicoli verso le varie direzioni, non a separare la carreggiata dalla banchina."
   },
   {
     "id": 61,
@@ -789,7 +789,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "L'isola di traffico è parte della strada destinata al transito veicolare e alla sicurezza, non un'area pedonale urbana (quella è la zona a traffico limitato)."
+    "explanation": "Falso. L'isola di traffico è una parte della strada non transitabile che serve a incanalare il traffico, non un'area pedonale urbana."
   },
   {
     "id": 72,
@@ -932,7 +932,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Un incrocio fra strada statale e binari del tram è un passaggio a livello, non un'intersezione a raso. Sono cose diverse."
+    "explanation": "Falso. L'intersezione a raso è l'incrocio tra due o più strade allo stesso livello: l'incrocio con i binari del tram non rientra in questa definizione."
   },
   {
     "id": 85,
@@ -1284,7 +1284,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso. La parola 'tutti' è il trabocchetto: solo i ciclomotori (50 cc) possono circolare nelle aree pedonali con autorizzazione, non tutti i motocicli."
+    "explanation": "Falso. Nelle aree pedonali i motocicli non possono circolare: sono ammessi i pedoni, le biciclette e solo pochi veicoli autorizzati (emergenza, servizio disabili, emissione zero se consentito)."
   },
   {
     "id": 117,
@@ -1306,7 +1306,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. I ciclomotori autorizzati possono transitare sia di giorno che di notte, non c'è restrizione temporale per il loro accesso alle aree pedonali."
+    "explanation": "Falso. Le aree pedonali sono riservate ai pedoni: i ciclomotori non vi possono circolare, né di giorno né di notte."
   },
   {
     "id": 119,
@@ -1339,7 +1339,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "La strada può essere divisa in più carreggiate (corsie separate), ad esempio con uno spartitraffico. È una caratteristica normale delle strade."
+    "explanation": "Vero. Una strada può avere più carreggiate, separate per esempio da uno spartitraffico; ogni carreggiata poi può essere divisa in corsie."
   },
   {
     "id": 122,
@@ -1394,7 +1394,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Le banchine (i margini laterali della strada) FANNO PARTE della strada. Sono zone riservate a parcheggio, emergenze o circolazione."
+    "explanation": "Falso. La banchina è la parte della strada ai lati della carreggiata, utile ad esempio ai pedoni o alle soste di emergenza: quindi fa parte della strada."
   },
   {
     "id": 127,
@@ -1482,7 +1482,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero: i motocicli con cilindrata da 150 cm³ in su possono circolare in autostrada. I ciclomotori sotto i 150 cm³ sono vietati, ma non quelli da 150 in poi."
+    "explanation": "Vero. I motocicli di almeno 150 cm³ possono circolare in autostrada; sono invece vietati i ciclomotori e le moto di cilindrata più piccola."
   },
   {
     "id": 135,
@@ -1548,7 +1548,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso perché in autostrada non possono circolare TUTTI i motocicli: sono esclusi quelli con cilindrata inferiore a 125 cm³ e i ciclomotori. La parola 'tutti' è il trabocchetto."
+    "explanation": "Falso. Non tutti i motocicli possono entrare in autostrada: quelli di piccola cilindrata (sotto i 150 cm³) sono esclusi, come i ciclomotori."
   },
   {
     "id": 141,
@@ -1570,7 +1570,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso perché i ciclomotori e i motocicli fino a 125 cm³ NON possono circolare in autostrada: solo motocicli con cilindrata superiore ai 125 cm³ sono ammessi."
+    "explanation": "Falso. In autostrada sono vietati i ciclomotori e i motocicli di piccola cilindrata: sono ammessi solo quelli di almeno 150 cm³."
   },
   {
     "id": 143,
@@ -1581,7 +1581,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso perché in autostrada possono circolare anche motocicli (sopra i 125 cm³), non solo autoveicoli. La parola 'solo' è il trabocchetto."
+    "explanation": "Falso. In autostrada possono circolare anche i motocicli di almeno 150 cm³, non solo gli autoveicoli. La parola 'solo' è il trabocchetto."
   },
   {
     "id": 144,
@@ -1592,7 +1592,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso perché i ciclomotori sono completamente vietati in autostrada, e solo i motocicli con cilindrata superiore a 125 cm³ possono entrarvi."
+    "explanation": "Falso. I ciclomotori sono sempre vietati in autostrada e tra i motocicli sono ammessi solo quelli di almeno 150 cm³."
   },
   {
     "id": 145,
@@ -1625,7 +1625,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero: la carreggiata è sempre suddivisa in corsie (linee longitudinali) per separare i flussi di traffico."
+    "explanation": "Vero. La carreggiata può essere divisa in corsie con le strisce, ma non sempre lo è."
   },
   {
     "id": 148,
@@ -1999,7 +1999,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Nei centri abitati due motocicli NON possono stare affiancati sulla stessa corsia: il Codice permette due soli motocicli affiancati solo fuori dai centri abitati, e comunque solo se la corsia è abbastanza larga."
+    "explanation": "Falso. La corsia permette il passaggio di una sola fila di veicoli: due motocicli non possono circolare affiancati sulla stessa corsia."
   },
   {
     "id": 182,
@@ -2010,7 +2010,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Fuori dai centri abitati due ciclomotori non possono circolare affiancati sulla stessa corsia perché i ciclomotori hanno limiti di velocità molto bassi e sono considerati veicoli più lenti — questa norma non si applica a loro."
+    "explanation": "Falso. Su una corsia circola una sola fila di veicoli: due ciclomotori non possono procedere affiancati, né in città né fuori."
   },
   {
     "id": 183,
@@ -2076,7 +2076,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Una piazzola di sosta è un'area laterale dove ci si ferma: per uscire da lì e rientrare in autostrada, semmai si usa la corsia di accelerazione, non per abbandonarla."
+    "explanation": "Falso. La corsia di accelerazione serve per entrare in autostrada da uno svincolo o da un'area di servizio, non per uscire da una piazzola di sosta."
   },
   {
     "id": 189,
@@ -2142,7 +2142,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. La corsia di decelerazione serve per uscire dall'autostrada, non per entrare nelle piazzole di sosta. È il percorso che precede l'uscita, non quello per accedere alle aree di parcheggio."
+    "explanation": "Falso. Nelle piazzole di sosta si entra direttamente dal margine della carreggiata; la corsia di decelerazione serve per uscire dall'autostrada o entrare in un'area di servizio."
   },
   {
     "id": 195,
@@ -2164,7 +2164,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. La banchina è riservata a pedoni, cicli e veicoli in panne; non è una corsia di marcia per il transito normale dei veicoli."
+    "explanation": "Vero. La banchina è la parte della strada fuori dalla carreggiata, destinata ai pedoni o alla sosta di emergenza: di norma i veicoli non ci transitano."
   },
   {
     "id": 197,
@@ -2197,7 +2197,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Attenzione al trabocchetto della parola 'riservata': la banchina non è riservata ai veicoli lenti. È una zona di emergenza per veicoli in panne, pedoni e cicli, non una corsia di marcia."
+    "explanation": "Falso. La banchina non è riservata ai veicoli lenti: serve al passaggio dei pedoni o alla sosta di emergenza, non alla marcia dei veicoli."
   },
   {
     "id": 200,
@@ -2230,7 +2230,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO — La banchina non è parte della carreggiata ma della strada. Inoltre è destinata ai sorpassi e alle emergenze, non alla sosta."
+    "explanation": "Falso. La banchina non fa parte della carreggiata e non è destinata alla sosta: serve ai pedoni o alle soste di emergenza."
   },
   {
     "id": 203,
@@ -2538,7 +2538,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "I ciclomotori possono avere 2 o 3 ruote: la norma ammette sia le versioni a due ruote (come i motorini) che a tre ruote (come i motocicli a tre ruote)."
+    "explanation": "Vero. Esistono ciclomotori a due ruote e anche a tre ruote, purché rispettino i limiti di cilindrata/potenza e velocità dei ciclomotori."
   },
   {
     "id": 231,
@@ -2692,7 +2692,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Per condurre un triciclo a motore è obbligatoria la patente A1 (da 16 anni) o A (da 24 anni), non puoi guidarlo senza."
+    "explanation": "Falso. Per guidare un triciclo a motore serve la patente: ad esempio la B, oppure la A1 o la A a seconda della potenza."
   },
   {
     "id": 245,
@@ -2769,7 +2769,7 @@
     "answer": true,
     "img": null,
     "difficulty": "hard",
-    "explanation": "Attenzione alla parola 'sempre' — è un trabocchetto. I quadricicli non leggeri possono avere potenza fino a 15 kW, ma questa è una caratteristica che definisce la categoria, non un limite massimo variabile."
+    "explanation": "Vero. I quadricicli non leggeri hanno una potenza massima di 15 kW: è uno dei limiti che definiscono la loro categoria."
   },
   {
     "id": 252,
@@ -2791,7 +2791,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso: i quadricicli non leggeri richiedono la patente B. Solo quelli leggeri si guidano con la patente AM (oppure B), come i ciclomotori."
+    "explanation": "Falso. Per guidare i quadricicli non leggeri serve la patente (B1 o B); senza patente non si possono guidare."
   },
   {
     "id": 254,
@@ -2824,7 +2824,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso: i quadricicli non leggeri si guidano solo con patente B, che si consegue a 18 anni. A 14 anni si può guidare solo il quadriciclo leggero (con AM)."
+    "explanation": "Falso. A 14 anni si possono guidare solo i quadricicli leggeri, con la patente AM. Per quelli non leggeri serve una patente di categoria superiore (B1 o B)."
   },
   {
     "id": 257,
@@ -2835,7 +2835,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso: il casco è obbligatorio sempre durante la guida di quadricicli, indipendentemente dal tipo di carrozzeria o manubrio."
+    "explanation": "Falso. Su un quadriciclo a manubrio con carrozzeria aperta il casco è obbligatorio, come su moto e ciclomotori."
   },
   {
     "id": 258,
@@ -2967,7 +2967,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Le macchine operatrici a cingoli sono ancora più lente: il limite è 45 km/h al massimo, non sopra."
+    "explanation": "Falso. Le macchine operatrici a cingoli sono molto lente: il loro limite massimo è di 15 km/h."
   },
   {
     "id": 270,
@@ -2978,7 +2978,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Le macchine operatrici semoventi possono trasportare massimo 2 passeggeri, non quattro. La capacità è molto limitata per questioni di sicurezza e costruzione del mezzo."
+    "explanation": "Falso. Le macchine operatrici servono per lavori speciali, non per trasportare passeggeri: non possono portare quattro persone."
   },
   {
     "id": 271,
@@ -2989,7 +2989,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Per guidare macchine operatrici serve la patente di categoria F (o altre specifiche), non la categoria A. La A è solo per i motocicli."
+    "explanation": "Falso. La patente A riguarda i motocicli; per le macchine operatrici serve la patente B o, per quelle eccezionali, la C."
   },
   {
     "id": 272,
@@ -3000,7 +3000,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Le macchine agricole non possono trasportare passeggeri, solo l'operatore. Il trasporto di persone non è previsto da legge."
+    "explanation": "Falso. Sulle macchine agricole si possono trasportare persone solo nei posti a sedere indicati sulla carta di circolazione, non fino a quattro a piacere."
   },
   {
     "id": 273,
@@ -3011,7 +3011,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Su macchine agricole e rimorchi è vietato il trasporto di persone in piedi, sia sedute che in qualunque posizione. È pericoloso e illegale."
+    "explanation": "Falso. Sulle macchine agricole e sui loro rimorchi le persone possono stare solo nei posti a sedere previsti, mai in piedi."
   },
   {
     "id": 274,
@@ -3022,7 +3022,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "La patente A è solo per motocicli. Per le macchine agricole serve la patente F o altre categorie specifiche, non la A."
+    "explanation": "Falso. La patente A non abilita a guidare tutte le macchine agricole: per quelle più grandi (eccezionali) serve una patente superiore, come la C."
   },
   {
     "id": 275,
@@ -3077,7 +3077,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso: è vietato alloggiare dentro un caravan durante la circolazione. Gli occupanti devono stare nei sedili anteriori con cinture allacciate, come in qualunque auto."
+    "explanation": "Falso. Durante la marcia nessuno può stare nel caravan: le persone devono viaggiare nel veicolo che lo traina."
   },
   {
     "id": 280,
@@ -3099,7 +3099,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Attenzione alla parola 'esclusivamente': i caravan possono trasportare anche altre cose oltre a equipaggiamento turistico/sportivo. Questa limitazione assoluta è falsa."
+    "explanation": "Falso. I caravan non servono solo a trasportare attrezzature: sono rimorchi attrezzati per essere usati come alloggio."
   },
   {
     "id": 282,
@@ -3198,7 +3198,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Le autocaravan sono considerate autovetture, non autocarri, quindi seguono la revisione ogni quattro anni (come le normali auto), non cinque. Il termine \"autocaravan\" raggruppa i veicoli per il campeggio leggeri, equiparati alle auto per le norme sulla manutenzione."
+    "explanation": "Falso. Le autocaravan fino a 3,5 t fanno la revisione come le auto: la prima dopo 4 anni dall'immatricolazione e poi ogni 2 anni, non ogni cinque."
   },
   {
     "id": 291,
@@ -3275,7 +3275,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Attenzione alla parola \"rosso o giallo\": le strisce posteriori sono sempre **rosso e bianco** (non giallo). La risposta è falsa perché il giallo non è un colore retroriflettente valido posteriormente."
+    "explanation": "Vero. Le strisce retroriflettenti posteriori di autocarri e rimorchi pesanti possono essere rosse o gialle."
   },
   {
     "id": 298,
@@ -3352,7 +3352,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. I caravan devono avere strisce retroriflettenti di colore *rosso e bianco*, non rosso o giallo. Il giallo-rosso è per i rimorchi pesanti."
+    "explanation": "Falso. Le strisce retroriflettenti posteriori rosse o gialle sono previste per autocarri e rimorchi pesanti, non sono un obbligo dei caravan."
   },
   {
     "id": 305,
@@ -3363,7 +3363,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Gli autobus devono avere strisce retroriflettenti di colore *rosso e giallo*, non rosso e bianco. Il rosso-bianco è per i caravan."
+    "explanation": "Falso. Le strisce retroriflettenti posteriori sono previste per autocarri e rimorchi pesanti, e comunque il colore bianco non è ammesso dietro."
   },
   {
     "id": 306,
@@ -3429,7 +3429,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero. La revisione dei motocicli segue questo calendario: prima revisione a 4 anni dall'immatricolazione, poi ogni 2 anni (a differenza delle auto che hanno scadenze diverse)."
+    "explanation": "Vero. I motocicli fanno la prima revisione dopo 4 anni dall'immatricolazione e poi ogni 2 anni, come le autovetture."
   },
   {
     "id": 312,
@@ -3440,7 +3440,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. I veicoli a tre ruote possono essere motocicli (come i tricicli) ma anche quadricicli o altre categorie. Non tutti i tre ruote sono motocicli."
+    "explanation": "Falso. I veicoli a motore a tre ruote sono tricicli o altre categorie, non motocicli: i motocicli hanno due ruote."
   },
   {
     "id": 313,
@@ -3473,7 +3473,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. La cilindrata di 125 cm³ è il limite per i ciclomotori, non per i motocicli. I motocicli non hanno limite massimo di cilindrata."
+    "explanation": "Falso. I motocicli sono i veicoli a due ruote oltre i 50 cm³, senza limite massimo di cilindrata: anche una moto da 600 cm³ è un motociclo."
   },
   {
     "id": 316,
@@ -3495,7 +3495,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. I quadricicli leggeri hanno una categoria a sé stante secondo il codice della strada: non vengono assimilati ai motocicli, ma hanno regole proprie."
+    "explanation": "Falso. Ai fini della circolazione i quadricicli leggeri sono assimilati ai ciclomotori, non ai motocicli."
   },
   {
     "id": 318,
@@ -3550,7 +3550,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO: i quadricicli SONO autoveicoli. Sono veicoli a motore con quattro ruote e massa inferiore a 400 kg. L'affermazione contraria è errata."
+    "explanation": "Vero. Gli autoveicoli hanno almeno quattro ruote, ma i quadricicli sono esclusi: formano una categoria a parte."
   },
   {
     "id": 323,
@@ -3594,7 +3594,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO: il triciclo a motore NON è un autoveicolo perché ha solo TRE ruote. Gli autoveicoli richiedono almeno quattro ruote. È classificato come motociclo a tre ruote."
+    "explanation": "Falso. Il triciclo a motore ha tre ruote, quindi non è un autoveicolo (che ne ha almeno quattro): è un motoveicolo."
   },
   {
     "id": 327,
@@ -3792,7 +3792,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Corretto: i rimorchi leggeri hanno massa massima fino a 750 kg. Con questa massa non servono nemmeno particolari documenti per il trasporto."
+    "explanation": "Vero. Si chiamano rimorchi leggeri quelli con massa massima a pieno carico non superiore a 750 kg."
   },
   {
     "id": 345,
@@ -3803,7 +3803,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero: l'autosnodato (articolato) è una categoria a sé, non rientra nella classificazione di rimorchio."
+    "explanation": "Vero. L'autosnodato è un autobus formato da due parti rigide unite da uno snodo: è un unico veicolo a motore, non un rimorchio."
   },
   {
     "id": 346,
@@ -4023,7 +4023,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. La parola chiave è 'sempre' — il pericolo c'è anche a bassa velocità: un'altra auto potrebbe fermarsi all'improvviso, e la distrazione aumenta il rischio."
+    "explanation": "Falso. Distrarsi è pericoloso anche a bassa velocità: il veicolo davanti può fermarsi all'improvviso e non faresti in tempo a frenare."
   },
   {
     "id": 366,
@@ -4584,7 +4584,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. La precedenza dipende dalla segnaletica e dalle regole (stop, rotatoria, ecc.), non dalle dimensioni del veicolo. Un camion non ha diritto di sorpasso solo perché è grande."
+    "explanation": "Falso. La precedenza dipende dalle regole e dalla segnaletica, non dalle dimensioni del veicolo: un camion non ha precedenza solo perché è grande."
   },
   {
     "id": 417,
@@ -4881,7 +4881,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO — Attenzione alla trappola! Il bastone bianco-rosso indica una persona non vedente E sordomuta: richiede MAGGIORE prudenza, non minore. Chi ha solo il bastone bianco (non vedente) merita già attenzione particolare."
+    "explanation": "Falso. Il bastone bianco-rosso indica una persona sorda e non vedente: verso di lei serve una prudenza ancora maggiore."
   },
   {
     "id": 444,
@@ -5310,7 +5310,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO — I bambini sono imprevedibili: potrebbero partire quando il semaforo passa al giallo per loro (rosso per i veicoli), senza aspettare il verde pedonale. Massima prudenza è necessaria."
+    "explanation": "Vero. Quando il semaforo dei veicoli passa al giallo, i bambini possono pensare che tocchi a loro e partire subito, anche prima del verde pedonale."
   },
   {
     "id": 483,
@@ -6012,7 +6012,7 @@
     "subcategory": "strada-dissestata",
     "question": "Il segnale raffigurato preannuncia una discesa pericolosa",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/1.png",
     "difficulty": "easy",
     "explanation": "FALSO. Il segnale avverte di strada accidentata, non di una discesa pericolosa (quella avrebbe un segnale specifico diverso)."
   },
@@ -6353,7 +6353,7 @@
     "subcategory": "dosso",
     "question": "Il segnale raffigurato preannuncia lavori in corso",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/2.png",
     "difficulty": "easy",
     "explanation": "I lavori in corso hanno un segnale specifico diverso; questo segnale riguarda solo dossi e avvallamenti."
   },
@@ -7409,7 +7409,7 @@
     "subcategory": "doppia-curva-destra",
     "question": "Il segnale raffigurato preannuncia una discesa pericolosa",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/6.png",
     "difficulty": "easy",
     "explanation": "FALSO. Le curve pericolose sono un segnale distinto dalla discesa pericolosa, che ha un'icona diversa."
   },
@@ -7420,7 +7420,7 @@
     "subcategory": "doppia-curva-destra",
     "question": "Il segnale raffigurato preannuncia un tratto di strada con superficie sdrucciolevole",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/6.png",
     "difficulty": "easy",
     "explanation": "FALSO. Il segnale avverte di curve pericolose, non di pavimentazione sdrucciolevole (che ha un segnale separato)."
   },
@@ -7442,7 +7442,7 @@
     "subcategory": "doppia-curva-destra",
     "question": "Il segnale raffigurato preannuncia un tratto di strada con pavimentazione irregolare",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/6.png",
     "difficulty": "easy",
     "explanation": "FALSO. Questo segnale preannuncia curve pericolose, non pavimentazione irregolare (che ha un segnale specifico)."
   },
@@ -7706,7 +7706,7 @@
     "subcategory": "doppia-curva-sinistra",
     "question": "Il segnale raffigurato preannuncia una deviazione per lavori in corso",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/7.png",
     "difficulty": "easy",
     "explanation": "Il segnale di curve è un preavviso di tratto con curve successive, non di lavori in corso. I lavori hanno segnali specifici diversi."
   },
@@ -8025,7 +8025,7 @@
     "subcategory": "passaggio-livello-barriere",
     "question": "Il segnale raffigurato preannuncia barriere di recinzione di un cantiere stradale",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/8.png",
     "difficulty": "easy",
     "explanation": "Falso. Il passaggio a livello riguarda i binari di ferrovia, non i cantieri stradali."
   },
@@ -8300,7 +8300,7 @@
     "subcategory": "ferrovia-senza-barriere",
     "question": "In presenza del segnale raffigurato è necessario rallentare esclusivamente in caso di nebbia",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/9.png",
     "difficulty": "easy",
     "explanation": "Falso. La parola «esclusivamente» è il trabocchetto. Quando vedi il segnale di passaggio a livello devi rallentare e stare attento sempre, non solo in caso di nebbia."
   },
@@ -8740,7 +8740,7 @@
     "subcategory": "pannelli-passaggio-livello",
     "question": "I pannelli raffigurati indicano lavori in corso",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/13.png",
     "difficulty": "easy",
     "explanation": "FALSO. Non indicano lavori: sono pannelli specifici per i passaggi a livello ferroviari, posti per preavvertire il conducente."
   },
@@ -10214,7 +10214,7 @@
     "subcategory": "restringimento-sinistra",
     "question": "Il segnale raffigurato preannuncia un tratto di strada sdrucciolevole",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/20.png",
     "difficulty": "easy",
     "explanation": "Falso. La strada sdrucciolevole è un pericolo legato all'asfalto, mentre questo segnale avverte del restringimento della larghezza della carreggiata."
   },
@@ -12799,9 +12799,9 @@
     "subcategory": "pericolo-generico",
     "question": "Il segnale raffigurato preannuncia una salita ripida",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/39.png",
     "difficulty": "easy",
-    "explanation": "FALSO. Il segnale mostra una banchina pericolosa/cedevole, non una pendenza del terreno in salita."
+    "explanation": "Falso. Questo segnale indica un pericolo generico (altri pericoli), non una salita ripida, che ha un segnale apposito."
   },
   {
     "id": 1164,
@@ -21071,9 +21071,9 @@
     "subcategory": "passaggio-sinistra",
     "question": "Il segnale raffigurato indica una discesa pericolosa a sinistra",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/101.png",
     "difficulty": "easy",
-    "explanation": "Una discesa pericolosa si segnala con un triangolo bianco con bordo rosso con la pendenza in percentuale, non con un segnale rotondo di obbligo."
+    "explanation": "Falso. È un segnale di obbligo (cerchio blu con la freccia in basso a sinistra) che indica il passaggio obbligatorio a sinistra; la discesa pericolosa si segnala con un triangolo."
   },
   {
     "id": 1916,
@@ -27948,7 +27948,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "La scritta GIOCHI sulla pavimentazione non esiste nel codice della strada italiano. Le scritte regolamentari sono solo AUTOBUS, TAXI e simili per corsie dedicate. Quindi è falso."
+    "explanation": "Falso. La scritta GIOCHI non è tra le scritte previste dal Codice della Strada sulla pavimentazione."
   },
   {
     "id": 2541,
@@ -30014,7 +30014,7 @@
     "subcategory": "semaforo-trasporto-pubblico",
     "question": "Il semaforo in figura preannuncia lavori in corso",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/156.png",
     "difficulty": "easy",
     "explanation": "Questo semaforo regola il traffico dei tram e autobus pubblici, non ha nulla a che fare con segnalazione di lavori in corso."
   },
@@ -30113,9 +30113,9 @@
     "subcategory": "semaforo-trasporto-pubblico",
     "question": "Il semaforo in figura, con il triangolo giallo acceso, preavvisa lavori in corso",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/156.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il triangolo giallo acceso non indica lavori: questo semaforo regola sempre il traffico su rotaia, il triangolo giallo è un aspetto normale del segnale."
+    "explanation": "Falso. È il semaforo per i mezzi pubblici (tram e autobus): il triangolo giallo acceso significa prepararsi a fermarsi, non lavori in corso."
   },
   {
     "id": 2738,
@@ -31259,7 +31259,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. La valigetta di pronto soccorso è obbligatoria a bordo, ma non deve essere 'mostrata' su richiesta degli agenti come documento — basta che sia presente nel veicolo."
+    "explanation": "Falso. In Italia la cassetta di pronto soccorso non è obbligatoria sulle auto, quindi gli agenti non possono chiederti di mostrarla."
   },
   {
     "id": 2842,
@@ -31336,7 +31336,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. La paletta della polizia stradale italiana è bianca e rossa, non bianca e nera. La combinazione bianca-nera appartiene ad altri corpi."
+    "explanation": "Falso. La paletta usata dagli addetti ai servizi di polizia stradale è bianca e rossa, non bianca e nera."
   },
   {
     "id": 2849,
@@ -40145,7 +40145,7 @@
     "subcategory": "delinatore-curva-stretta",
     "question": "Il delineatore raffigurato indica che si è vicini ad un passaggio a livello",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/293.png",
     "difficulty": "easy",
     "explanation": "FALSO. Il passaggio a livello è segnalato da appositi cartelli di avvertimento e dalla croce di Sant'Andrea rossa e bianca, non dal delineatore di curva."
   },
@@ -40233,7 +40233,7 @@
     "subcategory": "delineatore-incrocio-T",
     "question": "Il delineatore raffigurato indica una strada chiusa per lavori in corso",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/294.png",
     "difficulty": "easy",
     "explanation": "FALSO — I lavori in corso hanno segnalazioni proprie (cantieri, transenne). Questo delineatore riguarda la viabilità dell'incrocio."
   },
@@ -40453,9 +40453,9 @@
     "subcategory": "preavviso-semaforo",
     "question": "Il segnale raffigurato preavvisa un attraversamento ferroviario senza barriere",
     "answer": false,
-    "img": null,
+    "img": "/img_sign/297.png",
     "difficulty": "easy",
-    "explanation": "Falso: il segnale è per un semaforo stradale. L'attraversamento ferroviario ha segnali propri (bandiere, luci rosse alternate, sbarre)."
+    "explanation": "Falso. Il segnale preavvisa un semaforo stradale; il passaggio a livello ha segnali propri, come la croce di S. Andrea."
   },
   {
     "id": 3678,
@@ -43843,7 +43843,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Fuori dai centri abitati puoi mantenere il limite massimo della strada (110-130 km/h). Non c'è obbligo di ridurre solo perché sei fuori dal centro."
+    "explanation": "Falso. Fuori dai centri abitati non c'è un obbligo generale di ridurre la velocità: bisogna rispettare i limiti e adattarla alle condizioni della strada."
   },
   {
     "id": 3986,
@@ -44184,7 +44184,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Vero. Su strade urbane (non centri abitati) con segnale specifico il limite può essere alzato a 70 km/h."
+    "explanation": "Vero. Su strade urbane con caratteristiche adatte, l'ente proprietario può alzare il limite fino a 70 km/h esponendo appositi segnali."
   },
   {
     "id": 4017,
@@ -44294,7 +44294,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "Falso. Nei centri abitati il limite è generalmente 50 km/h, ma non è 'sempre' così: possono esserci zone a 30 km/h o altri limiti specifici. La parola 'sempre' è il trabocchetto."
+    "explanation": "Falso. Nei centri abitati il limite ordinario è 50 km/h; solo su alcune strade urbane, con appositi segnali, può arrivare a 70 km/h."
   },
   {
     "id": 4027,
@@ -44338,7 +44338,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Un autocarro fino a 3,5 tonnellate sulle autostrade ha limite di 130 km/h, non 120. Il limite di 120 km/h vale per i veicoli con rimorchio."
+    "explanation": "Falso. In autostrada un autocarro fino a 3,5 tonnellate ha lo stesso limite delle autovetture: 130 km/h, non 120."
   },
   {
     "id": 4031,
@@ -44349,7 +44349,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Sulle strade extraurbane principali il limite per auto fino a 3,5 tonnellate è 110 km/h, non 80. L'80 km/h vale solo per motocicli e ciclomotori."
+    "explanation": "Falso. Sulle strade extraurbane principali il limite per un autoveicolo fino a 3,5 tonnellate è 110 km/h, non 80."
   },
   {
     "id": 4032,
@@ -44360,7 +44360,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Nei centri abitati il limite generico è 50 km/h per auto, non 40. Il 40 km/h è un limite specifico in zone particolari (scuole, ospedali) segnalato con appositi cartelli."
+    "explanation": "Falso. Nei centri abitati il limite ordinario per gli autoveicoli fino a 3,5 tonnellate è 50 km/h, non 40."
   },
   {
     "id": 4033,
@@ -44492,7 +44492,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Sulle strade extraurbane principali i neopatentati non possono superare 100 km/h, non 110. Il limite di 110 km/h vale solo dopo i 3 anni di patente."
+    "explanation": "Falso. Con patente da meno di 3 anni il limite sulle strade extraurbane principali è 90 km/h, non 110."
   },
   {
     "id": 4045,
@@ -44602,7 +44602,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. Caravan fino a 1000 kg su extraurbane secondarie: limite 70 km/h per autovettura trainante."
+    "explanation": "Vero. Sulle strade extraurbane secondarie un'autovettura che traina un caravan non può superare i 70 km/h."
   },
   {
     "id": 4055,
@@ -44635,7 +44635,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Gli autocaravan in autostrada hanno limite di 100 km/h, non 90 km/h."
+    "explanation": "Falso. In autostrada gli autocaravan fino a 3,5 tonnellate hanno il limite di 130 km/h, quelli più pesanti di 100 km/h: mai 90 km/h."
   },
   {
     "id": 4058,
@@ -44657,7 +44657,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. In caso di pioggia il limite non cambia: rimane 80 km/h per chi traina caravan, e non diventa mai 120 km/h."
+    "explanation": "Falso. Con la pioggia, in autostrada il limite per le autovetture scende a 110 km/h, anche se trainano un carrello appendice."
   },
   {
     "id": 4060,
@@ -44668,7 +44668,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "I motocicli su strade extraurbane principali hanno limite di 130 km/h, non 100. Il limite di 100 km/h vale solo per autovetture con rimorchio e per alcuni altri veicoli."
+    "explanation": "Falso. Sulle strade extraurbane principali i motocicli hanno il limite di 110 km/h, non 100 km/h."
   },
   {
     "id": 4061,
@@ -44679,7 +44679,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Le autovetture con rimorchio su strade extraurbane principali hanno limite di 100 km/h, non 80. Il limite di 80 km/h vale per strade extraurbane secondarie."
+    "explanation": "Falso. Un'autovettura con rimorchio per imbarcazioni sulle extraurbane principali ha il limite di 70 km/h, non 80 km/h."
   },
   {
     "id": 4062,
@@ -44690,7 +44690,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "I motocicli su strade extraurbane secondarie hanno limite di 90 km/h, non 70. Attenzione: il 70 km/h è per le strade urbane di scorrimento."
+    "explanation": "Falso. Sulle strade extraurbane secondarie i motocicli hanno il limite di 90 km/h, non 70 km/h."
   },
   {
     "id": 4063,
@@ -44921,7 +44921,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. Nei centri abitati, con appositi segnali, è possibile avere limiti speciali fino a 70 km/h su strade con caratteristiche particolari (come zone con parcheggi o esercizi commerciali)."
+    "explanation": "Vero. Nei centri abitati, su strade con caratteristiche adatte (come le strade urbane di scorrimento) e con appositi segnali, il limite può arrivare a 70 km/h."
   },
   {
     "id": 4084,
@@ -44976,7 +44976,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "VERO. Gli autotreni (camion articolati) hanno un limite di 70 km/h sulle strade extraurbane principali per questioni di sicurezza e stabilità."
+    "explanation": "Vero. Gli autotreni (motrice con rimorchio) sulle strade extraurbane principali hanno un limite di 70 km/h."
   },
   {
     "id": 4089,
@@ -44987,7 +44987,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "FALSO. Nelle strade urbane il limite generico è 50 km/h, non 80 km/h. L'80 km/h è possibile solo con apposita segnalazione in zone specifiche (es. fuori dai centri)."
+    "explanation": "Falso. Nei centri abitati il limite generale è 50 km/h; con appositi segnali si può arrivare al massimo a 70 km/h, non a 80."
   },
   {
     "id": 4090,
@@ -45020,7 +45020,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso. Su strade extraurbane principali gli autocarri fino a 3,5 t hanno limite di 90 km/h, non 100 km/h."
+    "explanation": "Falso. Gli autocarri fino a 3,5 t seguono i limiti delle auto: sulle strade extraurbane principali il limite è 110 km/h, non 100."
   },
   {
     "id": 4093,
@@ -45031,7 +45031,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso. Gli autocaravan fino a 3,5 t su strade extraurbane principali hanno limite di 90 km/h, non 100 km/h."
+    "explanation": "Falso. Gli autocaravan fino a 3,5 t seguono i limiti delle auto: sulle strade extraurbane principali il limite è 110 km/h, non 100."
   },
   {
     "id": 4094,
@@ -45042,7 +45042,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Autovetture con rimorchio leggero hanno limite di 100 km/h su strade extraurbane principali, non 80 km/h."
+    "explanation": "Falso. Un'autovettura che traina un rimorchio, anche leggero, sulle strade extraurbane principali ha un limite di 70 km/h, non 80."
   },
   {
     "id": 4095,
@@ -45064,7 +45064,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Autovetture con carrello appendice hanno limite di 80 km/h su strade extraurbane principali, non 100 km/h."
+    "explanation": "Falso. Il carrello appendice non è un rimorchio, quindi l'autovettura mantiene il suo limite di 110 km/h sulle strade extraurbane principali, non 100."
   },
   {
     "id": 4097,
@@ -45163,7 +45163,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. I motocicli hanno un limite di 110 km/h su strade extraurbane secondarie, non 80 km/h."
+    "explanation": "Falso. Sulle strade extraurbane secondarie il limite per i motocicli è 90 km/h, non 80."
   },
   {
     "id": 4106,
@@ -45174,7 +45174,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Le autovetture hanno un limite di 110 km/h su strade extraurbane secondarie, non 100 km/h."
+    "explanation": "Falso. Sulle strade extraurbane secondarie il limite per le autovetture è 90 km/h, non 100."
   },
   {
     "id": 4107,
@@ -45185,7 +45185,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Un'autovettura che traina un caravan di 750 kg scende a 80 km/h su autostrada, ma su extraurbane secondarie il limite è 80 km/h. Però la domanda dice 'è', quindi è corretta... In realtà è FALSO perché il limite per autovetture + caravan su secondarie è 70 km/h, non 80 km/h."
+    "explanation": "Falso. Un'autovettura che traina un caravan (rimorchio) sulle strade extraurbane secondarie ha il limite di 70 km/h, non 80."
   },
   {
     "id": 4108,
@@ -45196,7 +45196,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Il limite di 100 km/h non esiste su strade extraurbane secondarie: le autovetture hanno 110 km/h, non 100 km/h."
+    "explanation": "Falso. Sulle strade extraurbane secondarie il limite per gli autoveicoli fino a 3,5 t è 90 km/h, non 100."
   },
   {
     "id": 4109,
@@ -45207,7 +45207,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Un'autovettura con carrello appendice ha un limite di 70 km/h su strade extraurbane secondarie, non 80 km/h."
+    "explanation": "Falso. Il carrello appendice non è un rimorchio: l'autovettura che lo traina sulle extraurbane secondarie ha il limite di 90 km/h, non 80."
   },
   {
     "id": 4110,
@@ -45482,7 +45482,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "FALSO. Il limite sulle strade extraurbane principali è 110 km/h, non 100 km/h. I 100 km/h sono per le strade extraurbane secondarie."
+    "explanation": "Falso. Sulle strade extraurbane principali il limite, salvo diversa segnalazione, è 110 km/h; sulle extraurbane secondarie è 90 km/h."
   },
   {
     "id": 4135,
@@ -45592,7 +45592,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. In autostrada il limite massimo è 130 km/h (o 110 km/h in caso di pioggia, neve, cattiva visibilità), mai 170 km/h."
+    "explanation": "Falso. In autostrada il limite massimo generale è 130 km/h, anche se le corsie sono quattro: 170 km/h non è mai consentito."
   },
   {
     "id": 4145,
@@ -45658,7 +45658,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché il limite sulle strade extraurbane secondarie per auto con rimorchio è 80 km/h, non 90 km/h. La parola 'soltanto' nel vincolo del rimorchio è un trabocchetto."
+    "explanation": "Falso. Sulle strade extraurbane secondarie le autovetture con rimorchio non possono superare i 70 km/h, qualunque cosa trasportino."
   },
   {
     "id": 4151,
@@ -46153,7 +46153,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "FALSO. Se rimani sui binari quando le barriere si chiudono, NON devi scendere e abbandonare il veicolo: devi restare in auto (offredi migliore protezione) e solo se c'è tempo, guidare fuori dai binari."
+    "explanation": "Falso. Non bisogna abbandonare il veicolo sui binari: bisogna mantenere la calma e liberare subito la sede ferroviaria, anche sfondando le barriere se necessario."
   },
   {
     "id": 4196,
@@ -46175,7 +46175,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Se sei bloccato per guasto sulla sede ferroviaria, NON devi scaricare il carico: la priorità assoluta è scendere dal veicolo e allontanarti dai binari per salvarti."
+    "explanation": "Falso. Non si perde tempo a scaricare il carico: bisogna togliere al più presto il veicolo dai binari (spingendolo o facendolo trainare) e segnalare il pericolo ai treni."
   },
   {
     "id": 4198,
@@ -46186,7 +46186,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Se resti bloccato per guasto, non c'è tempo di svuotare il serbatoio: l'unica cosa che conta è scendere rapidamente dal veicolo e mettersi al sicuro lontano dai binari."
+    "explanation": "Falso. Svuotare il serbatoio è inutile e fa perdere tempo: bisogna togliere al più presto il veicolo dai binari, anche facendosi aiutare a spingerlo."
   },
   {
     "id": 4199,
@@ -46219,7 +46219,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Attraversare irregolarmente un passaggio a livello non comporta 'esclusivamente' una lieve sanzione (attenzione alla parola!). È una violazione grave che può causare incidenti mortali e prevede sanzioni pesanti e ritiro della patente."
+    "explanation": "Falso. Attraversare un passaggio a livello senza rispettare le norme è molto pericoloso: può causare incidenti gravissimi con il treno, non è una violazione da poco."
   },
   {
     "id": 4202,
@@ -46538,7 +46538,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "La parola 'sempre' è il trabocchetto. I 70 metri sono un riferimento teorico, ma la distanza di sicurezza varia in base a velocità, condizioni meteo, stato del veicolo e abilità del conducente."
+    "explanation": "Falso. La distanza di sicurezza non ha un valore fisso: cambia in base a velocità, condizioni della strada, meteo, traffico e veicolo."
   },
   {
     "id": 4231,
@@ -46549,7 +46549,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "La distanza di sicurezza deve essere ALMENO pari alla distanza di frenatura, non il contrario. Se fosse minore non garantirebbe lo spazio per fermarsi in caso di emergenza."
+    "explanation": "Falso. La distanza di sicurezza non si calcola sulla distanza di frenatura: deve essere almeno pari allo spazio percorso durante il tempo di reazione, perché anche chi ti precede frena."
   },
   {
     "id": 4232,
@@ -46824,7 +46824,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso: la distanza di sicurezza deve essere ALMENO uguale allo spazio di reazione più lo spazio di frenatura. Non può mai essere inferiore."
+    "explanation": "Falso. La distanza di sicurezza deve essere almeno uguale allo spazio percorso nel tempo di reazione, mai inferiore."
   },
   {
     "id": 4257,
@@ -46835,7 +46835,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero: a 30 km/h lo spazio di reazione è circa 8-9 metri. Aggiungi lo spazio di frenatura minimo e arrivi a circa 9 metri complessivi."
+    "explanation": "Vero. La distanza minima di sicurezza è circa lo spazio percorso in un secondo (tempo di reazione): a 30 km/h sono circa 9 metri."
   },
   {
     "id": 4258,
@@ -46846,7 +46846,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero: a 50 km/h lo spazio di reazione è circa 14 metri. È il calcolo base: velocità in km/h divisa 10, poi moltiplicata per 3."
+    "explanation": "Vero. La distanza minima è circa lo spazio percorso in un secondo: a 50 km/h si fanno circa 14 metri al secondo (50 diviso 3,6)."
   },
   {
     "id": 4259,
@@ -46857,7 +46857,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero: a 100 km/h lo spazio di reazione è circa 28 metri (100÷10×3). È il doppio di 50 km/h perché la velocità è il doppio."
+    "explanation": "Vero. In un secondo a 100 km/h si percorrono circa 28 metri (100 diviso 3,6): questa è la distanza minima di sicurezza."
   },
   {
     "id": 4260,
@@ -46868,7 +46868,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "A 150 km/h la distanza minima di sicurezza è circa 42 metri. Usa la regola pratica: dividi la velocità per 10 e moltiplicala per 3,6 (es: 150÷10×3=45m, circa 42m è corretto)."
+    "explanation": "Vero. In un secondo a 150 km/h si percorrono circa 42 metri (150 diviso 3,6): questa è la distanza minima di sicurezza."
   },
   {
     "id": 4261,
@@ -46879,7 +46879,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "A 130 km/h la distanza minima è circa 36 metri. Applicando la formula: 130÷10×3=39m, quindi 36m è una buona approssimazione."
+    "explanation": "Vero. In un secondo a 130 km/h si percorrono circa 36 metri (130 diviso 3,6): questa è la distanza minima di sicurezza."
   },
   {
     "id": 4262,
@@ -46901,7 +46901,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "A 50 km/h servono circa 15 metri, non 5. Il calcolo: 50÷10×3=15 metri. 5 metri è dangeroso e insufficiente."
+    "explanation": "Falso. A 50 km/h la distanza minima di sicurezza è circa 14 metri, non 5: è troppo poca."
   },
   {
     "id": 4264,
@@ -46912,7 +46912,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "A 100 km/h servono circa 30 metri, non 15. Il calcolo: 100÷10×3=30 metri. 15 metri è la metà della distanza corretta."
+    "explanation": "Falso. A 100 km/h la distanza minima di sicurezza è circa 28 metri, non 15: è circa la metà del necessario."
   },
   {
     "id": 4265,
@@ -47363,7 +47363,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. 'Non dipende' è il trabocchetto. La velocità è il fattore principale: raddoppiando la velocità, lo spazio di arresto quadruplica."
+    "explanation": "Falso. La velocità è il fattore principale: più vai veloce, più aumentano sia lo spazio di reazione sia, molto di più, quello di frenatura."
   },
   {
     "id": 4306,
@@ -47693,7 +47693,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "FALSO. La distanza di sicurezza deve essere ALMENO la somma dello spazio di reazione + spazio di frenatura, non solo lo spazio di frenatura."
+    "explanation": "Falso. La distanza di sicurezza non deve essere sempre uguale allo spazio di frenatura: deve essere almeno pari allo spazio percorso nel tempo di reazione e va aumentata secondo le condizioni."
   },
   {
     "id": 4336,
@@ -48045,7 +48045,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Il clacson nei centri abitati è vietato. Lo usi solo in extraurbano e comunque non automaticamente: solo quando necessario per sicurezza."
+    "explanation": "Falso. Nei centri abitati il clacson è vietato, salvo casi di pericolo immediato: non va usato in automatico agli attraversamenti ciclabili."
   },
   {
     "id": 4368,
@@ -48144,7 +48144,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Il trabocchetto è 'tre decimi della lunghezza del veicolo' per la sporgenza laterale: la norma parla di sporgenza di 50 cm massimo, non di percentuale sulla lunghezza."
+    "explanation": "Falso. Sugli autoveicoli il carico non deve sporgere lateralmente oltre la sagoma del veicolo; il limite dei tre decimi della lunghezza vale solo per la sporgenza posteriore."
   },
   {
     "id": 4377,
@@ -48188,7 +48188,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso perché la sporgenza posteriore deve essere segnalata con un pannello retroriflettente a strisce gialle e rosse, non con un semplice panno rosso. Il panno rosso da solo non è conforme al Codice della Strada."
+    "explanation": "Falso. La sporgenza posteriore del carico si segnala con l'apposito pannello quadrato retroriflettente a strisce bianche e rosse, non con un panno rosso."
   },
   {
     "id": 4381,
@@ -48199,7 +48199,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso perché questa è l'affermazione corretta, non falsa. La sporgenza posteriore deve essere segnalata esattamente con un pannello retroriflettente a strisce gialle e rosse. La domanda contiene un errore di formulazione."
+    "explanation": "Falso. Il pannello per il carico sporgente ha strisce bianche e rosse, non gialle e rosse."
   },
   {
     "id": 4382,
@@ -48254,7 +48254,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Vero perché con il semaforo giallo fisso sei obbligato a procedere se puoi arrestarti in sicurezza prima della striscia. Se non riesci a frenare senza pericolo, devi proseguire, non è una violazione."
+    "explanation": "Vero. Con il giallo fisso devi fermarti se puoi farlo in sicurezza; se invece non riesci a fermarti prima della striscia, devi sgombrare rapidamente l'incrocio."
   },
   {
     "id": 4387,
@@ -48320,7 +48320,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "FALSO — 'In ogni caso' è il trabocchetto. Gli abbaglianti si usano solo in situazioni specifiche (sorpasso, visibilità scarsa); di notte in città o con traffico opposto sono vietati."
+    "explanation": "Falso. Gli abbaglianti si usano fuori dai centri abitati quando non c'è il rischio di abbagliare gli altri; in città, con veicoli che arrivano di fronte o con la nebbia vanno spenti."
   },
   {
     "id": 4393,
@@ -48430,7 +48430,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Se hai sbagliato corsia, non puoi effettuare la manovra lo stesso dando precedenza: devi continuare dritto e trovare un'altra strada. Forzare la manovra è pericoloso e vietato."
+    "explanation": "Falso. Se hai sbagliato corsia non devi forzare la svolta: prosegui nella direzione indicata dalla segnaletica della corsia in cui ti trovi."
   },
   {
     "id": 4403,
@@ -48441,7 +48441,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Gli agenti del traffico non sono una soluzione: devi semplicemente continuare dritto e trovare il prossimo incrocio per correggere il percorso."
+    "explanation": "Falso. Non serve chiedere agli agenti: devi proseguire nella direzione indicata dalla segnaletica della tua corsia e correggere il percorso dopo."
   },
   {
     "id": 4404,
@@ -48463,7 +48463,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Non devi fermarti sulla destra a aspettare: questo crearebbe intralcio e pericolo. Devi continuare dritto normalmente."
+    "explanation": "Falso. Fermarsi sulla destra crea intralcio e pericolo: devi proseguire nella direzione indicata dalla segnaletica della tua corsia."
   },
   {
     "id": 4406,
@@ -48485,7 +48485,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Non puoi aspettare il semaforo per cambiare corsia: questo significa forzare la manovra nel mezzo dell'incrocio. Continua dritto e correggi il percorso dopo."
+    "explanation": "Falso. Non bisogna cambiare corsia al semaforo: si prosegue nella direzione indicata dalla segnaletica della corsia occupata e si corregge il percorso dopo."
   },
   {
     "id": 4408,
@@ -48496,7 +48496,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. In centro abitato, il pedone ha sempre precedenza anche fuori dalle strisce: devi fermarti se c'è rischio di investimento, è tuo obbligo."
+    "explanation": "Vero. Anche se fuori dalle strisce il pedone dovrebbe dare la precedenza, devi rallentare e, se serve, fermarti per non investirlo."
   },
   {
     "id": 4409,
@@ -48650,7 +48650,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché le luci di profondità servono per essere visto di notte, non per vedere meglio. In questa situazione devi solo stare fermo e aspettare il passaggio del corteo."
+    "explanation": "Falso. Gli abbaglianti in città davanti a un corteo abbaglierebbero le persone; bisogna solo fermarsi e attendere che il corteo passi."
   },
   {
     "id": 4423,
@@ -48672,7 +48672,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Il segnale di pericolo generico (triangolo rosso con punto esclamativo) richiede attenzione. Perché la risposta è falsa: questo segnale non impone uno specifico comportamento ma invita alla prudenza generica."
+    "explanation": "Falso. Un corteo non va mai oltrepassato o interrotto, qualunque sia la sua densità: bisogna fermarsi e attendere che sia transitato completamente."
   },
   {
     "id": 4425,
@@ -49343,7 +49343,7 @@
     "answer": true,
     "img": null,
     "difficulty": "hard",
-    "explanation": "VERO — Chi svolta a sinistra deve dare precedenza ai veicoli che arrivano di fronte (da destra), è la regola base di precedenza negli incroci."
+    "explanation": "Vero. Svoltando a sinistra si dà la precedenza ai veicoli che arrivano da destra, salvo diversa segnalazione, e anche a quelli che arrivano di fronte."
   },
   {
     "id": 4486,
@@ -49387,7 +49387,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "FALSO — Devi dare precedenza ai veicoli che arrivano DA DESTRA (di fronte a te), non da sinistra. È il contrario della regola corretta."
+    "explanation": "Falso. Salvo diversa segnalazione, la precedenza si dà ai veicoli che arrivano da destra (oltre a quelli di fronte), non a quelli da sinistra."
   },
   {
     "id": 4490,
@@ -49398,7 +49398,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO — Il clacson non aumenta la sicurezza in un sorpasso a sinistra. Devi usare la freccia sinistra per segnalare l'intenzione di sorpassare, e il clacson serve solo in situazioni di emergenza."
+    "explanation": "Falso. Il clacson non rende più sicura la svolta: bisogna segnalare con la freccia, avvicinarsi al centro e dare la precedenza a chi ne ha diritto."
   },
   {
     "id": 4491,
@@ -49596,7 +49596,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Su strada a senso unico in curva a sinistra devi stare sul margine sinistro, non al centro. È la posizione corretta per svoltare."
+    "explanation": "Falso. Anche su strada a senso unico in curva si resta vicino al margine destro; ci si sposta a sinistra solo per svoltare a sinistra."
   },
   {
     "id": 4509,
@@ -49629,7 +49629,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO: per fare una svolta a sinistra devi tenerti il più possibile vicino al margine SINISTRO della carreggiata (non destro), così occupi correttamente la posizione per svoltare."
+    "explanation": "Falso. Per svoltare a sinistra ci si porta verso il centro della carreggiata (o verso il margine sinistro se la strada è a senso unico), non a destra."
   },
   {
     "id": 4512,
@@ -49937,7 +49937,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "La linea continua di mezzeria può essere attraversata solo in specifici casi (sorpasso, svolta): spostarsi a sinistra della linea continua per prepararsi a svoltare NON è obbligatorio e dipende dalla situazione."
+    "explanation": "Falso. La linea continua non si può superare né oltrepassare: per svoltare a sinistra ci si avvicina al centro della strada restando nella propria metà."
   },
   {
     "id": 4540,
@@ -50124,7 +50124,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Su strada a una sola carreggiata (con doppio senso) le file parallele sono effettivamente vietate perché non c'è spazio laterale. L'affermazione è vera ma formulata male (dice 'non è ammessa' quando il quiz chiede se è falso)."
+    "explanation": "Falso. Anche una strada a una sola carreggiata può avere due o più corsie per senso di marcia, e in quel caso la marcia per file parallele può essere ammessa."
   },
   {
     "id": 4557,
@@ -50223,7 +50223,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. In una rotatoria dai precedenza ai veicoli CHE SONO GIÀ DENTRO, non a destra e sinistra indistintamente: il trabocchetto è dire 'a destra e sinistra' quando la regola è più specifica."
+    "explanation": "Falso. Il segnale ROTATORIA obbliga a circolare nel senso delle frecce; non obbliga a dare precedenza a destra e a sinistra, le precedenze sono indicate da altri segnali."
   },
   {
     "id": 4566,
@@ -50289,7 +50289,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "VERO. Devi segnalare con la freccia in tempo utile (almeno 5 secondi prima) per avvisare gli altri conducenti della tua intenzione di svoltare."
+    "explanation": "Vero. Avvicinandoti all'incrocio devi accendere la freccia in tempo utile, così gli altri capiscono prima che stai per svoltare."
   },
   {
     "id": 4572,
@@ -50333,7 +50333,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "FALSO. La parola chiave è 'sempre' — il diritto di precedenza dipende dalle regole dell'incrocio (segnali, semafori), non dal solo fatto che arrivano da destra."
+    "explanation": "Falso. Di regola, se non ci sono segnali, bisogna dare la precedenza ai veicoli che arrivano da destra, non passare prima di loro."
   },
   {
     "id": 4576,
@@ -50399,7 +50399,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero. La sosta (fermarsi con il motore spento) è vietata agli incroci extraurbani perché occuperebbe lo spazio necessario per il transito e ridurrebbe la visibilità."
+    "explanation": "Vero. Agli incroci fuori dai centri abitati la sosta è vietata, perché il veicolo fermo ostacola la visibilità e la circolazione."
   },
   {
     "id": 4582,
@@ -50465,7 +50465,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Il sorpasso è vietato solo in vicinanza immediata di incroci regolati da semaforo quando la manovra crea rischi, ma non è un divieto assoluto e universale."
+    "explanation": "Falso. Agli incroci regolati da semaforo il sorpasso è consentito, purché fatto in sicurezza."
   },
   {
     "id": 4588,
@@ -50498,7 +50498,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. Quando due veicoli arrivano contemporaneamente a un incrocio senza segnali, chi viene da destra ha precedenza. L'affermazione dice 'da sinistra' ma intende il veicolo che arriva dalla sinistra dell'altro: a chi arriva, il veicolo da destra è alla sua sinistra, quindi cede il passo."
+    "explanation": "Vero. Di norma vale la precedenza a destra: chi arriva da sinistra deve lasciar passare il veicolo che arriva dalla sua destra."
   },
   {
     "id": 4591,
@@ -50751,7 +50751,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Occhio alla trappola: se la linea è continua l'inversione è vietata, se è tratteggiata è consentita. Qui dice 'può compiere' cioè che è obbligatorio controllare — la frase è troppo vaga e tecnicamente scorretta."
+    "explanation": "Falso. Chi può effettuare l'inversione lo fa perché la manovra è già consentita; ciò che deve fare è dare precedenza e non creare pericolo o intralcio."
   },
   {
     "id": 4614,
@@ -50828,7 +50828,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché l'inversione di marcia è vietata solo dove esplicitamente proibito dalla segnaletica. Se manca la segnaletica orizzontale, non automaticamente non è consentita — dipende da altre condizioni (luogo, visibilità, ecc.)."
+    "explanation": "Falso. L'assenza di strisce sulla strada non vieta l'inversione di marcia: è vietata in casi precisi, come vicino a curve, dossi, incroci o con scarsa visibilità."
   },
   {
     "id": 4621,
@@ -50839,7 +50839,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO: la linea continua di margine vieta il sorpasso, non l'inversione di marcia. L'inversione ha regole diverse e specifiche (vietata in città, sulle curve, ecc.)."
+    "explanation": "Falso. La striscia continua di margine indica il bordo della carreggiata e non vieta di per sé l'inversione di marcia."
   },
   {
     "id": 4622,
@@ -50949,7 +50949,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. La parola 'provenienti da sinistra' è il trabocchetto. In rotatoria dai precedenza ai veicoli già dentro l'anello, indipendentemente da dove vengono. Il senso di rotazione è antiorario, quindi è importante chi è già in circolazione, non la direzione."
+    "explanation": "Falso. Non è sempre obbligatorio: si dà la precedenza a chi circola nell'anello solo se c'è il segnale DARE PRECEDENZA, altrimenti vale la precedenza a destra."
   },
   {
     "id": 4632,
@@ -50960,7 +50960,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "FALSO. La parola 'sempre' è il trabocchetto. In rotatoria dai precedenza ai veicoli che circolano nell'anello, ma le eccezioni esistono (es. veicoli in uscita, segnalazioni particolari). La regola non è assoluta."
+    "explanation": "Falso. Si dà la precedenza a chi è già nella rotatoria solo se c'è il segnale DARE PRECEDENZA; senza segnali vale la regola della precedenza a destra."
   },
   {
     "id": 4633,
@@ -51081,7 +51081,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "\"ALT POLIZIA\" è un ordine di arresto per il veicolo davanti. Non riguarda solo te: è una prescrizione generale che tutti devono seguire."
+    "explanation": "Vero. Se l'auto della polizia ti sorpassa e si mette davanti a te con la scritta \"ALT POLIZIA\", l'ordine di fermarsi è rivolto solo a te."
   },
   {
     "id": 4644,
@@ -51444,7 +51444,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. Immettersi male nel flusso di circolazione è una violazione che comporta sia multa che perdita di punti patente (solitamente 3-6 punti)."
+    "explanation": "Vero. Chi non rispetta le regole per immettersi nella circolazione riceve una multa e perde anche punti dalla patente."
   },
   {
     "id": 4677,
@@ -51466,7 +51466,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Fermarsi senza segnalare con anticipo comporta la perdita di 4 punti secondo l'art. 142, non è una sottrazione 'disposta' ma una conseguenza di quella specifica violazione."
+    "explanation": "Falso. Per una fermata a destra senza segnalare in tempo la manovra non è prevista la sottrazione di 4 punti."
   },
   {
     "id": 4679,
@@ -51532,7 +51532,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. Lo specchio centrale è realizzato leggermente curvo per minimizzare la distorsione e darti una percezione più accurata della distanza dei veicoli che ti seguono."
+    "explanation": "Vero. Lo specchio retrovisore centrale è di solito piano, così mostra i veicoli che seguono senza falsarne la distanza."
   },
   {
     "id": 4685,
@@ -51642,7 +51642,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. L'illuminazione interna dello specchio (se presente) non si accende con le luci di posizione, ma di solito rimane sempre accesa o si comanda manualmente."
+    "explanation": "Falso. Le luci di posizione accendono i fanali esterni e l'illuminazione del cruscotto, non una luce nello specchio retrovisore."
   },
   {
     "id": 4695,
@@ -56647,7 +56647,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. In Italia sorpassiamo a sinistra per norma — a destra si sorpassa solo in casi eccezionali (es. fuori città in alcune situazioni)."
+    "explanation": "Vero. Di norma si sorpassa a sinistra; a destra si sorpassa solo in casi particolari, ad esempio un veicolo che ha segnalato di voler svoltare a sinistra."
   },
   {
     "id": 5150,
@@ -56812,7 +56812,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Il tram su strada a senso unico può essere sorpassato da entrambi i lati se la carreggiata è abbastanza larga: non c'è l'obbligo di sorpassare sempre da destra come per le auto."
+    "explanation": "Vero. Il tram di solito si sorpassa a destra, ma su strada a senso unico, se la carreggiata è abbastanza larga, si può sorpassare da entrambi i lati."
   },
   {
     "id": 5165,
@@ -56856,7 +56856,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "La parola 'sempre' è il trabocchetto: sorpassare a destra non è sempre vietato. È permesso in alcuni casi (strade a senso unico strette, tram fermo con salvagente, ecc.)."
+    "explanation": "Falso. In alcuni casi il sorpasso a destra è obbligatorio o permesso, per esempio se il veicolo davanti svolta a sinistra o per il tram."
   },
   {
     "id": 5169,
@@ -57175,7 +57175,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Su un dosso (salita-discesa) il tratto discendente ha visibilità ridotta: sorpassare là è pericoloso perché non vedi se arriva un veicolo dal senso opposto."
+    "explanation": "Vero. Sul tratto in discesa, dopo la cima del dosso, la visibilità torna buona: il sorpasso è consentito se ci sono le altre condizioni di sicurezza."
   },
   {
     "id": 5198,
@@ -57252,7 +57252,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Il sorpasso in curva è consentito se la strada ha due carreggiate separate (ha la linea continua centrale che separa i sensi): in questo caso vedi bene la corsia opposta e non c'è rischio di scontro frontale."
+    "explanation": "Falso. Con due carreggiate separate non si invade mai il senso opposto, quindi in curva il sorpasso è consentito."
   },
   {
     "id": 5205,
@@ -57274,7 +57274,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Non puoi mai sorpassare ai passaggi a livello senza barriere, nemmeno se il treno è distante: l'eccezione 'se distante' non esiste nel codice della strada. È una regola assoluta."
+    "explanation": "Falso. Ai passaggi a livello senza barriere non si sorpassano i veicoli fermi: che il treno sembri lontano non conta."
   },
   {
     "id": 5207,
@@ -57285,7 +57285,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Stessa logica del precedente: ai passaggi a livello senza barriere il sorpasso è sempre vietato, indipendentemente dalla distanza del treno. Non ci sono eccezioni."
+    "explanation": "Falso. Ai passaggi a livello senza barriere non si sorpassano i veicoli in lento movimento: che il treno sembri lontano non conta."
   },
   {
     "id": 5208,
@@ -57373,7 +57373,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Se il veicolo rallenta, lo spazio necessario DIMINUISCE perché la differenza di velocità è minore. L'affermazione che aumenti è falsa."
+    "explanation": "Falso. Se il veicolo da sorpassare rallenta, la differenza di velocità aumenta e lo superi prima: lo spazio necessario diminuisce."
   },
   {
     "id": 5216,
@@ -57406,7 +57406,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Su curve e dossi il sorpasso è VIETATO anche nelle strade a senso unico per mancanza di visibilità. L'affermazione è falsa perché il divieto esiste."
+    "explanation": "Falso. Sulle strade a senso unico non c'è traffico in senso opposto, quindi il sorpasso in curva e sui dossi non è vietato."
   },
   {
     "id": 5219,
@@ -57417,7 +57417,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Se devi superare la linea continua per sorpassare, significa che il sorpasso è VIETATO in quella zona. L'affermazione è falsa perché il divieto esiste realmente."
+    "explanation": "Falso. La linea tratteggiata si può superare: il sorpasso è vietato quando bisogna oltrepassare la linea continua."
   },
   {
     "id": 5220,
@@ -57428,7 +57428,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Il sorpasso a destra è sempre vietato, indipendentemente dallo spazio disponibile. Si sorpassa solo a sinistra perché è l'unico modo sicuro di controllare la manovra."
+    "explanation": "Falso. I motocicli si sorpassano a sinistra come gli altri veicoli; lo spazio sufficiente a destra non rende lecito il sorpasso a destra."
   },
   {
     "id": 5221,
@@ -57681,7 +57681,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO: Se un veicolo segnala di accostare a destra, non puoi sorpassarlo perché stai invertendo il senso di marcia. La domanda è negativa e il divieto esiste davvero, quindi l'affermazione è FALSA."
+    "explanation": "Falso. Se il veicolo davanti segnala che si accosta a destra, lo si può sorpassare a sinistra, sempre con prudenza."
   },
   {
     "id": 5244,
@@ -57692,7 +57692,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO: In corrispondenza dell'uscita di un parcheggio il sorpasso è effettivamente vietato per evitare collisioni con i veicoli in uscita. La negazione della regola rende l'affermazione FALSA."
+    "explanation": "Falso. L'uscita di un parcheggio pubblico non è tra i luoghi in cui il sorpasso è vietato; bisogna solo fare attenzione ai veicoli che escono."
   },
   {
     "id": 5245,
@@ -58242,7 +58242,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. I veicoli con contrassegno disabili hanno diritto a parcheggiare gratuitamente senza limiti di tempo nelle zone a sosta regolamentata."
+    "explanation": "Vero. Nelle aree di parcheggio a tempo limitato i veicoli al servizio di persone disabili, con il contrassegno, non devono rispettare il limite di tempo."
   },
   {
     "id": 5295,
@@ -58286,7 +58286,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Sul disco orario devi scrivere l'ora **e i minuti** di arrivo: indicare solo l'ora (senza minuti) non è valido secondo le norme."
+    "explanation": "Falso. Nelle zone a disco orario l'orario di arrivo va indicato con l'apposito disco ben visibile, non scritto su un foglio di carta."
   },
   {
     "id": 5299,
@@ -58297,7 +58297,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. Aprendo la portiera dal lato destro devi controllare che non arrivino auto dalla destra: è una manovra che può sorprendere altri conducenti."
+    "explanation": "Vero. Il conducente in sosta a destra apre la portiera verso la strada: deve controllare che non arrivino veicoli da dietro prima di aprirla."
   },
   {
     "id": 5300,
@@ -58561,7 +58561,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Attenzione: quella descrizione riguarda l'ARRESTO, non la fermata. L'arresto è per esigenze del conducente/passeggeri (toilette, stanchezza). La fermata è solo per salita/discesa o brevissime necessità."
+    "explanation": "Falso. Quella è la definizione di fermata; l'arresto è l'interruzione della marcia dovuta alle esigenze della circolazione, come un semaforo rosso."
   },
   {
     "id": 5324,
@@ -58583,7 +58583,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Non esiste un limite di 10 minuti per la fermata. Il limite temporale riguarda solo l'ARRESTO (max 10 minuti). La fermata per salire/scendere non ha durata massima prefissata."
+    "explanation": "Falso. Non esiste una durata massima di dieci minuti: la fermata deve essere di brevissima durata e il conducente deve restare pronto a ripartire."
   },
   {
     "id": 5326,
@@ -58748,7 +58748,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché il conducente deve collocare il veicolo il più vicino possibile al margine destro, ma non è un obbligo assoluto in strada urbana senza marciapiede — dipende dalle condizioni e dalla segnaletica presente."
+    "explanation": "Falso. Dove non c'è il marciapiede rialzato bisogna lasciare uno spazio di almeno un metro per il passaggio dei pedoni, quindi non ci si accosta del tutto al margine."
   },
   {
     "id": 5341,
@@ -58858,7 +58858,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO — Sul margine sinistro di una strada a senso unico la fermata è CONSENTITA, perché non ostacola il traffico. Il divieto vale sul margine destro."
+    "explanation": "Falso. Nelle strade a senso unico la fermata è consentita anche lungo il margine sinistro, purché resti spazio per il transito."
   },
   {
     "id": 5351,
@@ -58880,7 +58880,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO — Lo sbocco dei passi carrabili NON è un luogo dove la fermata è vietata. Il divieto è davanti ai cancelli, non allo sbocco."
+    "explanation": "Falso. Davanti ai passi carrabili è vietata la sosta, ma la fermata breve è consentita."
   },
   {
     "id": 5353,
@@ -58957,7 +58957,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO — Nei distributori la fermata è vietata SEMPRE, non solo durante le ore di esercizio: è una zona a rischio incendio."
+    "explanation": "Falso. Ai distributori di carburante il divieto riguarda la sosta, non la fermata: fermarsi un attimo non è vietato."
   },
   {
     "id": 5360,
@@ -59100,7 +59100,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. La fermata è vietata allo sbocco dei passi carrabili perché potrebbe bloccare l'accesso a proprietà private. È una regola che vale sempre."
+    "explanation": "Falso. Allo sbocco dei passi carrabili è vietata la sosta, ma la fermata è consentita."
   },
   {
     "id": 5373,
@@ -59111,7 +59111,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "FALSO. Attenzione alla parola 'sempre' — è il trabocchetto! La fermata in seconda fila può essere consentita in alcune situazioni particolari (es. strade molto larghe), non è mai categoricamente vietata."
+    "explanation": "Falso. In seconda fila è vietata la sosta, ma la fermata non è sempre vietata, purché non intralci la circolazione."
   },
   {
     "id": 5374,
@@ -59287,7 +59287,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. Fuori dai centri abitati (in campagna, autostrada, ecc.) devi parcheggiarti fuori dalla carreggiata quando è possibile, per non intralciare il traffico."
+    "explanation": "Vero. Fuori dai centri abitati, quando è possibile, il veicolo in sosta va messo fuori dalla carreggiata, per non intralciare la circolazione."
   },
   {
     "id": 5390,
@@ -59331,7 +59331,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Nei centri abitati dove non c'è marciapiede rialzato, non puoi stare sulla carreggiata a destra: devi trovare posti ufficiali o rispettare altre indicazioni della segnaletica."
+    "explanation": "Falso. Dove non c'è il marciapiede rialzato non ci si accosta del tutto al margine: bisogna lasciare almeno un metro di spazio per il passaggio dei pedoni."
   },
   {
     "id": 5394,
@@ -59419,7 +59419,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "La parola 'quando' è il trabocchetto. La sosta nei centri abitati non è vietata in assoluto, ma soltanto dove mancano le strisce: dove ci sono le strisce, puoi sostare normalmente."
+    "explanation": "Falso. Nei centri abitati si può sostare anche dove non ci sono strisce, purché la sosta non sia vietata da segnali o dal Codice."
   },
   {
     "id": 5402,
@@ -59540,7 +59540,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso perché in galleria la sosta è sempre vietata, anche se illuminata: è una zona di pericolo per la visibilità limitata e l'evacuazione difficile."
+    "explanation": "Falso. In galleria la sosta è vietata anche se è illuminata; è permessa solo dove un segnale lo consente espressamente."
   },
   {
     "id": 5413,
@@ -59639,7 +59639,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. La sosta è vietata nelle curve E in loro prossimità in tutti i casi, non solo nei centri abitati. La parola chiave 'ma' è il trabocchetto che crea un'eccezione inesistente."
+    "explanation": "Falso. La sosta è vietata nelle curve e, fuori dei centri abitati e sulle strade urbane di scorrimento, anche in loro prossimità."
   },
   {
     "id": 5422,
@@ -59958,7 +59958,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO è scorretto. La sosta E la fermata sono VIETATE negli spazi per emergenza/igiene pubblica. L'affermazione è vera, quindi la risposta corretta è VERO."
+    "explanation": "Falso. In questi spazi è vietata la sosta, ma la fermata (breve, con il conducente pronto a ripartire) è consentita."
   },
   {
     "id": 5451,
@@ -60167,7 +60167,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. La sosta di emergenza è causata da problemi del veicolo o persone, non da traffico — se devi fermarti per il traffico, è una 'fermata', non una sosta d'emergenza."
+    "explanation": "Falso. Fermarsi per esigenze della circolazione (traffico, semaforo) si chiama arresto; la sosta di emergenza è dovuta ad avaria o malessere."
   },
   {
     "id": 5470,
@@ -60508,7 +60508,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché chi causa la caduta di materie viscide ha l'obbligo di segnalare il pericolo e deviare il traffico, non solo aspettare l'ente proprietario. È una responsabilità immediata di chi ha causato il problema."
+    "explanation": "Falso. Chi ha causato la caduta non deve deviare il traffico aspettando l'ente: deve presegnalare il pericolo e rimuovere le materie o spargere sabbia o terra."
   },
   {
     "id": 5501,
@@ -60519,7 +60519,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché i segnali manuali vanno eseguiti DA ENTRAMBI I LATI della carreggiata, non solo dalla parte del segnale triangolare. La parola 'solo' è il trabocchetto che rende falsa l'affermazione."
+    "explanation": "Falso. I segnali manuali vanno fatti dalla parte dove NON è stato messo il triangolo, per fermare i veicoli che arrivano da quel lato."
   },
   {
     "id": 5502,
@@ -60673,7 +60673,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO perché il triangolo deve essere posto sulla CARREGGIATA (davanti al carico a distanza di sicurezza), non sul carico stesso."
+    "explanation": "Falso. Il triangolo va messo sulla carreggiata dietro al carico caduto, ad almeno 50 metri, non sopra il carico."
   },
   {
     "id": 5516,
@@ -60728,7 +60728,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso perché il triangolo di pericolo deve essere posto a **almeno 50 metri** dal veicolo fermo (non 1 metro), per dare tempo agli altri conducenti di accorgersi e rallentare in sicurezza."
+    "explanation": "Falso. Il triangolo va messo ad almeno un metro dal bordo esterno della carreggiata, non dalla striscia che separa i sensi di marcia."
   },
   {
     "id": 5521,
@@ -60805,7 +60805,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso perché di notte e nei centri abitati, per un veicolo fermo con guasto, basta il triangolo di pericolo e le spie di emergenza; il giubbotto ad alta visibilità è richiesto solo durante le operazioni di presegnalazione sulla strada."
+    "explanation": "Falso. L'obbligo di indossare il giubbotto quando si scende dal veicolo fermo per guasto, di notte, vale fuori dai centri abitati, non nei centri abitati."
   },
   {
     "id": 5528,
@@ -61091,7 +61091,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "La durata massima di sosta nelle aree di parcheggio è di 24 ore, non 3 ore. Il limite di 3 ore è per l'area di servizio nel senso stretto (bar, negozi)."
+    "explanation": "Falso. Nelle aree di servizio e di parcheggio delle autostrade il veicolo può restare in sosta fino a 24 ore, non solo tre."
   },
   {
     "id": 5554,
@@ -61300,7 +61300,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché la marcia per file parallele (più auto affiancate nella stessa fascia di strada) è vietata su autostrade e extraurbane. L'assenza di traffico non cambia questa regola."
+    "explanation": "Falso. Su autostrade ed extraurbane principali si può marciare per file parallele solo con traffico intenso; con strada libera si sta sulla corsia di destra."
   },
   {
     "id": 5573,
@@ -61498,7 +61498,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché il trasporto di cani è consentito solo se uno e adeguatamente trattenuto. La parola 'superiore ad uno' rende l'affermazione contraria alla norma."
+    "explanation": "Falso. Più animali si possono trasportare solo in gabbia o nel vano posteriore diviso da una rete, non tenuti al guinzaglio."
   },
   {
     "id": 5591,
@@ -61729,7 +61729,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO perché il carico non può sporgere lateralmente neanche se indivisibile. La sporgenza laterale è vietata in assoluto per motivi di sicurezza stradale."
+    "explanation": "Falso. La regola dei 3/10 vale per la sporgenza posteriore; lateralmente il carico può sporgere solo di poco (entro 30 cm dalle luci di posizione)."
   },
   {
     "id": 5612,
@@ -61916,7 +61916,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Il traino d'emergenza richiede un collegamento solido (fune, catena, cavo, barra) adeguatamente segnalato con panni rossi-bianchi. Senza segnalazione, il traino non è conforme."
+    "explanation": "Vero. Nel traino d'emergenza il collegamento deve essere solido (fune, catena, cavo o barra rigida) e ben segnalato, così che gli altri lo vedano."
   },
   {
     "id": 5629,
@@ -61927,7 +61927,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Conferma la regola del traino d'emergenza: collegamento solido e segnalazione chiara (panni rossi-bianchi) sono entrambi obbligatori perché i veicoli siano ben visibili agli altri utenti."
+    "explanation": "Vero. Il collegamento tra i due veicoli deve essere solido e ben segnalato, perché gli altri utenti devono vedere chiaramente che c'è un traino."
   },
   {
     "id": 5630,
@@ -61949,7 +61949,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. In autostrada il traino di un veicolo non rimorchio è vietato anche in emergenza. L'unica eccezione è per il traino di motocicli a due ruote, non per generici veicoli in avaria."
+    "explanation": "Falso. In autostrada non si può trainare un veicolo in avaria con un altro veicolo: il traino lo fanno solo i mezzi di soccorso autorizzati."
   },
   {
     "id": 5632,
@@ -61960,7 +61960,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Il traino in emergenza richiede obbligatoriamente un solido collegamento E la sua segnalazione con gli appositi dispositivi (triangoli, luci). Non puoi segnalare solo il collegamento."
+    "explanation": "Falso. Nel traino d'emergenza il collegamento deve essere solido e anche segnalato: se non si può segnalarlo, il traino non è consentito."
   },
   {
     "id": 5633,
@@ -61971,7 +61971,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Durante il traino il veicolo trainato deve avere accese le luci di posizione e di pericolo, non solo le luci posteriori, più la segnalazione con triangoli di emergenza."
+    "explanation": "Falso. Il veicolo trainato deve tenere accesa la segnalazione luminosa di pericolo (le quattro frecce), non solo le luci posteriori."
   },
   {
     "id": 5634,
@@ -62576,7 +62576,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Non è obbligatorio tenere un giubbotto per ogni posto disponibile. La normativa richiede almeno un giubbotto per il conducente e uno per i passeggeri, ma non uno per posto."
+    "explanation": "Falso. Non serve un giubbotto per ogni posto: l'obbligo di averlo a bordo riguarda il conducente."
   },
   {
     "id": 5689,
@@ -62587,7 +62587,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. L'obbligo è chiaro e non cambia per zone urbane: giubbotto o bretelle retroriflettenti vanno indossati quando si esce dal veicolo in strada, sia dentro che fuori i centri abitati (salvo eccezioni minori)."
+    "explanation": "Falso. Giubbotto e bretelle retroriflettenti sono equivalenti: non esiste una regola che assegni il giubbotto alle strade extraurbane e le bretelle alle aree urbane."
   },
   {
     "id": 5690,
@@ -62675,7 +62675,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Se la merce sporge e copre gli indicatori di direzione, gli altri conducenti potrebbero non accorgersi dei tuoi cambi di direzione. È un rischio reale di visibilità."
+    "explanation": "Vero. Se la merce che penzola copre gli indicatori di direzione del veicolo davanti, potresti non accorgerti che sta per svoltare."
   },
   {
     "id": 5698,
@@ -62829,7 +62829,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. L'assicurazione del rimorchio copre anche il rischio statico (quando è fermo), perché il veicolo resta esposto a furti, danni e responsabilità civile anche da staccato."
+    "explanation": "Vero. Il rimorchio staccato deve essere assicurato anche da fermo, perché può comunque causare danni ad altre persone o cose."
   },
   {
     "id": 5712,
@@ -62862,7 +62862,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Attenzione: il carico massimo deve stare il più possibile verso la motrice (non al gancio), per mantenere stabilità e aderenza; concentrare il peso al gancio destabilizza l'assetto."
+    "explanation": "Falso. Il carico pesante non va concentrato sul gancio di traino: va sistemato vicino all'asse del rimorchio per renderlo più stabile."
   },
   {
     "id": 5715,
@@ -62939,7 +62939,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "La parola 'sempre' è il trabocchetto. Se il veicolo guasto ha il servosterzo, lo sterzo potrebbe bloccarsi solo se il motore è spento; con il motore acceso funziona ancora. Non è automatico."
+    "explanation": "Falso. Senza motore acceso il servosterzo non aiuta e lo sterzo diventa più duro da girare, ma non si blocca."
   },
   {
     "id": 5722,
@@ -62972,7 +62972,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "La distanza corretta è di almeno 4 metri (misurata dal paraurti posteriore della motrice al paraurti anteriore del veicolo trainato), non 3 metri. Questa misura garantisce lo spazio per il collegamento."
+    "explanation": "Falso. La norma non chiede una distanza minima di 3 metri tra i due veicoli: fissa invece una distanza massima da non superare."
   },
   {
     "id": 5725,
@@ -63038,7 +63038,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "Falso perché la parola 'sempre' è il trabocchetto. Su un motociclo puoi trasportare una persona oppure nessuna, dipende dalla cilindrata e dalla patente del conducente, non è fisso a due."
+    "explanation": "Falso. Il numero di persone trasportabili su un motociclo è indicato sulla carta di circolazione: al massimo un passeggero oltre al conducente."
   },
   {
     "id": 5731,
@@ -63368,7 +63368,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Nel freno a inerzia, il rimorchio frena con un leggero ritardo rispetto alla motrice, non simultaneamente. Il rimorchio si inclina in avanti per inerzia e il freno si attiva gradualmente, creando uno sfasamento temporale."
+    "explanation": "Falso. Con il freno a inerzia il rimorchio frena un attimo dopo la motrice, quando la spinge durante il rallentamento."
   },
   {
     "id": 5761,
@@ -63379,7 +63379,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Il rimorchio frena dopo la motrice (con ritardo), non prima. Lo sfasamento è generalmente di poche decine di millisecondi, non di un secondo intero."
+    "explanation": "Falso. Con il freno a inerzia il rimorchio frena dopo la motrice, non prima: si attiva quando il rimorchio spinge sulla motrice."
   },
   {
     "id": 5762,
@@ -63456,7 +63456,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Vero: i rimorchi T.A.T.S. (Tents And Trailers for Sport) sono specifici per equipaggiamenti di tempo libero e sport che non sono oggetto di commercio."
+    "explanation": "Vero. T.A.T.S. significa rimorchi per Trasporto di Attrezzature Turistiche e Sportive: servono per il tempo libero, non per merci da vendere."
   },
   {
     "id": 5769,
@@ -63577,7 +63577,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Chi ha BE e consegue la C, può guidare solo auto + rimorchio leggero (categoria C1E): la CE (camion + rimorchio pesante) richiede una patente diversa con esame specifico."
+    "explanation": "Falso. Per guidare i complessi della categoria CE serve la specifica patente CE: avere la BE e la C non basta."
   },
   {
     "id": 5780,
@@ -63885,7 +63885,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Il collegamento elettrico è obbligatorio anche per i rimorchi leggeri: serve per i freni, le luci (stop, frecce) e altri sistemi di sicurezza."
+    "explanation": "Falso. Anche con un rimorchio leggero il collegamento elettrico è necessario per far funzionare le luci del rimorchio (stop, frecce, posizione)."
   },
   {
     "id": 5808,
@@ -63951,7 +63951,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Veicolo trainante e rimorchio hanno pesi diversi e quindi pressioni di gonfiaggio diverse: segui sempre i valori indicati sulla carta di circolazione di ciascun veicolo."
+    "explanation": "Falso. Veicolo trainante e rimorchio hanno pesi diversi e quindi pressioni di gonfiaggio diverse: vanno seguiti i valori del costruttore per ciascun veicolo."
   },
   {
     "id": 5814,
@@ -64028,7 +64028,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Gli abbaglianti di giorno non sono obbligatori in extraurbana. La legge richiede solo le luci anabbaglianti (di incrocio) nelle ore di scarsa visibilità, non gli abbaglianti che sono facoltativi."
+    "explanation": "Falso. Fuori dai centri abitati di giorno servono gli anabbaglianti (o le luci diurne); gli abbaglianti non sono obbligatori."
   },
   {
     "id": 5821,
@@ -64039,7 +64039,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Le luci di posizione non sono obbligatorie per la sosta fuori carreggiata. Di notte basta segnalare il veicolo con le luci di sosta (se in centro abitato) o con i triangoli/giubbetti retroriflettenti."
+    "explanation": "Falso. Di notte le luci di posizione sono obbligatorie per la sosta sulla carreggiata; fuori dalla carreggiata non lo sono."
   },
   {
     "id": 5822,
@@ -64116,7 +64116,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Di notte in sosta fuori carreggiata non servono le anabbaglianti accese. Bastano le luci di sosta (in centro) o i triangoli/giubbetti (fuori centro)."
+    "explanation": "Falso. Se il veicolo è in sosta fuori dalla carreggiata non serve tenere accesi gli anabbaglianti, perché non occupa la strada."
   },
   {
     "id": 5829,
@@ -65007,7 +65007,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. I tornanti sono curve strette e pericolose dove gli indicatori sono utili, ma non è corretto dire che usare il sinistro in una curva a sinistra sia una regola fissa: dipende dalla situazione e dalla visibilità."
+    "explanation": "Falso. Seguire una curva o un tornante non è una svolta né un cambio di corsia: gli indicatori di direzione non vanno usati."
   },
   {
     "id": 5910,
@@ -65073,7 +65073,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Marciare in file parallele (una dietro l'altra nella stessa corsia) non è una manovra: gli indicatori servono solo per cambiamenti di corsia."
+    "explanation": "Falso. Nella marcia per file parallele i veicoli procedono affiancati, ciascuno nella propria corsia: le frecce servono solo se si cambia corsia."
   },
   {
     "id": 5916,
@@ -66052,7 +66052,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Il postino come tutti gli automobilisti è obbligato ad agganciare la cintura anche durante il lavoro. Non ci sono professioni esentate dalla cintura."
+    "explanation": "Falso. Il postino non è tra le categorie esentate, quindi anche durante il lavoro deve allacciare la cintura."
   },
   {
     "id": 6005,
@@ -66492,7 +66492,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Anche i bambini alti più di 1,30 m devono usare sistemi di ritenuta fino ai 12 anni o 150 cm. Le cinture da sole non sono sufficienti e non le sostituiscono completamente."
+    "explanation": "Falso. Fino a 1,50 m di altezza il bambino deve usare un sistema di ritenuta adatto: la sola cintura non basta, anche se è più alto di 1,30 m."
   },
   {
     "id": 6045,
@@ -66558,7 +66558,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "VERO. L'airbag del passeggero può essere disattivato tramite un interruttore apposito, utile quando trasporti bambini o persone di bassa statura."
+    "explanation": "Vero. L'airbag del passeggero anteriore si può disattivare, ad esempio quando si monta un seggiolino per bambini rivolto all'indietro."
   },
   {
     "id": 6051,
@@ -66921,7 +66921,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. L'obbligo del casco varia dal tipo di quadriciclo: obbligatorio sui quadricicli leggeri e pesanti, NON obbligatorio su alcuni quadricicli leggeri a bassa velocità (fino a 45 km/h)."
+    "explanation": "Falso. Il casco non serve sui quadricicli con carrozzeria chiusa; è obbligatorio su quelli aperti, come i quad."
   },
   {
     "id": 6084,
@@ -66932,7 +66932,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Il casco perde proprietà protettive col tempo: il materiale si deteriora per effetto di raggi UV, temperature, umidità. Va sostituito ogni 3-5 anni o dopo un urto forte."
+    "explanation": "Falso. Con il tempo luce, calore e umidità rovinano i materiali del casco: dopo alcuni anni va sostituito, anche senza urti."
   },
   {
     "id": 6085,
@@ -67108,7 +67108,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Gli stivali motociclistici hanno un'unica stringa/cerniera per facilitare l'indossamento e la sicurezza, non doppie stringhe. La chiusura singola è più pratica e affidabile."
+    "explanation": "Falso. Gli stivali da moto non hanno stringhe libere, che potrebbero agganciarsi ai comandi; restano ben chiusi grazie ad altri sistemi di chiusura."
   },
   {
     "id": 6101,
@@ -67163,7 +67163,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "I guanti sono obbligatori su moto e scooter secondo il Codice della Strada, non solo consigliabili. Proteggono mani e polsi in caso di caduta e durante lo strisciamento."
+    "explanation": "Vero. Su ciclomotori e motocicli è consigliabile usare guanti protettivi, che proteggono le mani in caso di caduta."
   },
   {
     "id": 6106,
@@ -67372,7 +67372,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Attenzione a 'unicamente': l'omologazione non limita il colore. Le giacche possono essere di qualsiasi colore, anche se il nero è più visibile."
+    "explanation": "Falso. L'omologazione non impone un colore: le giacche possono essere di qualunque colore, e quelle chiare o fluorescenti ti rendono più visibile."
   },
   {
     "id": 6125,
@@ -67394,7 +67394,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Vero. Devi avere la patente giusta per il veicolo (es. patente B per auto): guidare senza è un reato e comporta multa e ritiro della patente."
+    "explanation": "Vero. Per guidare serve la patente della categoria giusta per quel veicolo (per l'auto la B): senza si rischiano sanzioni molto pesanti."
   },
   {
     "id": 6127,
@@ -67460,7 +67460,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Il certificato di proprietà (libretto) non è obbligatorio portarlo sempre con sé. Ti serve la carta di circolazione, mentre il libretto lo conservi a casa come documento di proprietà."
+    "explanation": "Falso. Il certificato di proprietà non va tenuto a bordo; durante la guida serve la carta di circolazione."
   },
   {
     "id": 6133,
@@ -67581,7 +67581,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero. La patente AM abilita a condurre quadricicli leggeri (max 50 cc, max 50 km/h) insieme a ciclomotori a due e tre ruote."
+    "explanation": "Vero. Con la patente AM si guidano i ciclomotori e anche i quadricicli leggeri (velocità massima 45 km/h)."
   },
   {
     "id": 6144,
@@ -67625,7 +67625,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero. La categoria AM abilita alla guida di ciclomotori con motore termico massimo 50 cm³ e velocità massima 50 km/h."
+    "explanation": "Vero. La patente AM abilita a guidare i ciclomotori, cioè veicoli con motore termico fino a 50 cm³ e velocità massima di 45 km/h."
   },
   {
     "id": 6148,
@@ -67658,7 +67658,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "La patente AM abilita solo a ciclomotori e quadricicli leggeri (massimo 4 kW). I quadricicli non leggeri richiedono la patente B o superiore."
+    "explanation": "Falso. La patente AM abilita solo ai ciclomotori e ai quadricicli leggeri; per i quadricicli non leggeri serve almeno la patente B1."
   },
   {
     "id": 6151,
@@ -67779,7 +67779,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "Con A1 non si possono guidare i tricicli, indipendentemente dalla potenza e dall'età del conducente. I tricicli richiedono patenti diverse (AM, A1, A2, A)."
+    "explanation": "Falso. Con la patente A1 si possono guidare solo i tricicli fino a 15 kW di potenza, a qualunque età del conducente."
   },
   {
     "id": 6162,
@@ -67900,7 +67900,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "L'affermazione è vera nei primi due punti, ma diventa falsa perché aggiunge il vincolo sulla derivazione: la moto non deve derivare da una versione che sviluppa oltre il triplo della potenza, quindi questa ulteriore restrizione rende falso il concetto espresso."
+    "explanation": "Falso. Con la A2 si guidano moto fino a 35 kW (non 25), che non derivino da versioni con oltre il doppio (non il triplo) della potenza."
   },
   {
     "id": 6173,
@@ -67911,7 +67911,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "La patente A si consegue a 24 anni (non 'più di 24') e dopo 2 anni di A2, ma non è necessario possedere prima la patente AM. Il requisito di avere AM è falso."
+    "explanation": "Falso. Con almeno due anni di A2 si può conseguire la A anche prima dei 24 anni, e non serve avere la patente AM."
   },
   {
     "id": 6174,
@@ -67922,7 +67922,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Attenzione alla parola 'non può': in realtà con A2 puoi guidare motocicli fino a 25 kW e cilindrata massima 125 cm³ (se hai superato 2 anni di patente e hai 24+ anni per la conversione ad A). L'affermazione nega questa possibilità, quindi è falsa."
+    "explanation": "Falso. La patente A2 non pone limiti di cilindrata: conta la potenza, che può arrivare fino a 35 kW."
   },
   {
     "id": 6175,
@@ -67944,7 +67944,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "La patente A2 consente di guidare motocicli fino a 25 kW, non solo ciclomotori e quadricicli leggeri. L'affermazione è troppo restrittiva e falsa."
+    "explanation": "Falso. La patente A2 permette di guidare motocicli fino a 35 kW, non solo ciclomotori e quadricicli leggeri."
   },
   {
     "id": 6177,
@@ -68065,7 +68065,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. L'accesso graduale dalla A1 non esiste: puoi fare accesso graduale solo dalla A2 a 20 anni, oppure accesso diretto dalla A1 a 24 anni."
+    "explanation": "Falso. L'accesso graduale alla patente A parte dalla A2 (posseduta da almeno 2 anni, a 20 anni), non dalla A1 a 18 anni."
   },
   {
     "id": 6188,
@@ -68098,7 +68098,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché la patente A conseguita a 24 anni è valida in tutta Europa e nel mondo: non serve un esame aggiuntivo per guidare all'estero. La patente italiana è riconosciuta internazionalmente."
+    "explanation": "Falso. La patente A non richiede un altro esame per guidare all'estero: è valida in tutti i Paesi dell'Unione Europea."
   },
   {
     "id": 6191,
@@ -68131,7 +68131,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "VERO: la patente B1 abilita a condurre quadricicli non leggeri, cioè quelli con massa a vuoto superiore a 400 kg (per trasporto merci) o 550 kg (per persone)."
+    "explanation": "Vero. La patente B1 permette di guidare i quadricicli non leggeri (le minicar più grandi), con potenza fino a 15 kW."
   },
   {
     "id": 6194,
@@ -68164,7 +68164,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "FALSO perché la B1 non abilita a condurre 'tutti' i tricicli (parola trabocchetto): con B1 puoi guidare solo tricicli leggeri, e da subito a 16 anni senza aspettare i 18."
+    "explanation": "Falso. La B1 non abilita a guidare tutti i tricicli a motore e si consegue già a 16 anni, quindi non serve averne 18."
   },
   {
     "id": 6197,
@@ -68197,7 +68197,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO: per passare da B1 a B devi sostenere sia l'esame teorico che quello pratico (nuova guida), non solo quello teorico."
+    "explanation": "Falso. Per passare dalla B1 alla B non basta un esame teorico integrativo: serve anche superare la prova pratica di guida."
   },
   {
     "id": 6200,
@@ -68241,7 +68241,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. La patente B NON abilita a guidare macchine agricole: servono patenti specifiche come la patente agricola."
+    "explanation": "Vero. La patente B abilita anche a guidare le macchine agricole, comprese quelle eccezionali."
   },
   {
     "id": 6204,
@@ -68263,7 +68263,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Vero. La B abilita anche i veicoli della categoria A1 (125cc), ma solo in Italia e con divieto su autostrada per ciclomotori."
+    "explanation": "Vero. In Italia, con la patente B si possono guidare anche i motocicli della categoria A1 (fino a 125 cm³ e 11 kW); all'estero questo non vale."
   },
   {
     "id": 6206,
@@ -68274,7 +68274,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero. La B include automaticamente AM (ciclomotori) e B1 (quadricicli leggeri): è una gerarchia di abilitazioni."
+    "explanation": "Vero. La patente B comprende le abilitazioni della AM (ciclomotori e quadricicli leggeri) e della B1 (quadricicli non leggeri)."
   },
   {
     "id": 6207,
@@ -68307,7 +68307,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. La B abilita solo ai quadricicli leggeri (categoria B1): i quadricicli pesanti richiedono patenti superiori."
+    "explanation": "Falso. La patente B abilita ai quadricicli delle categorie AM e B1, ma non si può dire che valga per tutti i tipi di quadricicli."
   },
   {
     "id": 6210,
@@ -68362,7 +68362,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. La B non abilita a guidare macchine operatrici eccezionali. Quelle richiedono patenti speciali (C, D o patenti particolari). La B è solo per auto e furgoni comuni."
+    "explanation": "Falso. La patente B non basta per le macchine operatrici eccezionali: serve una patente superiore (la C)."
   },
   {
     "id": 6215,
@@ -68384,7 +68384,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso. Con patente B puoi trainare rimorchi, ma con limite: il rimorchio non può superare 750 kg se la tua auto è fino a 1.500 kg, oppure fino a 50% del peso dell'auto se più pesante. Non puoi trainare rimorchi di 3.500 kg."
+    "explanation": "Falso. Con la patente B non si può trainare un rimorchio di oltre 3.500 kg: con un rimorchio pesante il complesso deve restare entro i 3.500 kg."
   },
   {
     "id": 6217,
@@ -68395,7 +68395,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso. Con patente B il complesso (auto + rimorchio) non può superare 4.250 kg totali. A 4.500 kg superi il limite. La B ha restrizioni precise sul peso complessivo trainabile."
+    "explanation": "Falso. Con la patente B un'auto con rimorchio pesante deve restare entro 3.500 kg di complesso; 4.500 kg superano i limiti della patente B."
   },
   {
     "id": 6218,
@@ -68406,7 +68406,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. La B non abilita mai a guidare motocicli, indipendentemente dall'età. Per guidare motocicli serve la patente A1, A2 o A. La parola 'tutti' è il trabocchetto."
+    "explanation": "Falso. La patente B non abilita a guidare tutti i motocicli, a nessuna età: in Italia consente solo quelli della categoria A1."
   },
   {
     "id": 6219,
@@ -68516,7 +68516,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Il codice 96 ha un limite massimo di 4.250 kg per il complesso: superare questo limite (come nei 6.000 kg) richiede categorie superiori come la B96+96."
+    "explanation": "Falso. Il codice 96 vale solo fino a 4.250 kg di massa complessiva: oltre questo limite serve la patente BE."
   },
   {
     "id": 6229,
@@ -68549,7 +68549,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. Auto da 3.500 kg + rimorchio da 2.000 kg = complesso di 5.500 kg, che rientra nei limiti BE (auto max 3.500 kg, rimorchio max 3.500 kg, senza limite al totale)."
+    "explanation": "Vero. Il rimorchio supera 750 kg e il complesso supera 4.250 kg, quindi la patente B non basta: serve la BE."
   },
   {
     "id": 6232,
@@ -68681,7 +68681,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Il carico mal disposto è una violazione amministrativa, ma non comporta il ritiro immediato della patente. Se non sistemi il carico dopo l'invito, scatta solo la multa."
+    "explanation": "Vero. Se il conducente non sistema il carico mal disposto dopo l'invito della polizia, la patente gli viene ritirata subito."
   },
   {
     "id": 6244,
@@ -68692,7 +68692,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Causare un incidente non significa automaticamente ritiro della patente. Il ritiro dipende dalla gravità (se c'è ebbrezza, eccesso di velocità) e dalle responsabilità accertate, non dal fatto che ci siano lesioni."
+    "explanation": "Vero. Se da un incidente derivano lesioni alle persone, la patente può essere ritirata subito durante la circolazione."
   },
   {
     "id": 6245,
@@ -68846,7 +68846,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "VERO — Quando i punti della patente arrivano a zero, scatta automaticamente la revoca, che comporta la revisione."
+    "explanation": "Vero. Quando i punti della patente arrivano a zero, bisogna rifare l'esame di revisione per tenere la patente."
   },
   {
     "id": 6259,
@@ -68857,7 +68857,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "VERO — Chi non supera l'esame di revisione (visita medica o prova pratica) perde la patente con revoca definitiva o temporanea."
+    "explanation": "Vero. Chi non supera l'esame di revisione perde la patente perché gli viene revocata."
   },
   {
     "id": 6260,
@@ -68879,7 +68879,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché la revisione scatta quando perdi 20 punti totali, non per due infrazioni da 5 punti in un anno. Il numero di infrazioni non conta, conta solo il totale dei punti persi."
+    "explanation": "Falso. Due infrazioni da 5 punti fanno perdere punti ma non fanno scattare la revisione: questa avviene quando i punti arrivano a zero o se ci sono dubbi sull'idoneità."
   },
   {
     "id": 6262,
@@ -68923,7 +68923,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché guidare un'auto senza autorizzazione del proprietario è un reato (contro il proprietario), non comporta revisione della patente del conducente."
+    "explanation": "Falso. Guidare un'auto di altri senza autorizzazione scritta non ha nulla a che fare con la revisione della patente, che riguarda l'idoneità del conducente."
   },
   {
     "id": 6266,
@@ -68945,7 +68945,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO perché durante i tentativi di revisione non puoi guidare con un permesso speciale. Se non superi l'esame, la patente resta sospesa e non puoi circolare finché non la recuperi."
+    "explanation": "Falso. Non esiste nessun permesso speciale: chi non supera l'esame di revisione si vede revocare la patente e non può guidare."
   },
   {
     "id": 6268,
@@ -69033,7 +69033,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Guidare senza patente con sé è una violazione che comporta multa e ritiro del documento, non revoca. La revoca è una sanzione più grave."
+    "explanation": "Falso. Guidare senza avere con sé la patente comporta solo una multa, non la revoca: la patente resta valida."
   },
   {
     "id": 6276,
@@ -69055,7 +69055,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Guidare senza lenti prescritte è un'infrazione che genera multa e ritiro, non revoca. La revoca richiede perdita permanente certificata dei requisiti."
+    "explanation": "Falso. Guidare senza lenti quando sono prescritte è un'infrazione punita con una sanzione, ma non porta alla revoca della patente."
   },
   {
     "id": 6278,
@@ -69066,7 +69066,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Solo la Prefettura (ufficio amministrativo) può revocare la patente, non gli organi di polizia che possono solo ritirarla temporaneamente."
+    "explanation": "Falso. La revoca la decidono le autorità amministrative (Prefetto o Motorizzazione), non gli agenti di polizia, che possono solo ritirare la patente."
   },
   {
     "id": 6279,
@@ -69077,7 +69077,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Guidare l'auto di un'altra persona senza dichiarazione è irregolare, ma comporta una multa e ritiro, non revoca della patente."
+    "explanation": "Falso. Si può guidare un veicolo intestato a un'altra persona, con il suo consenso, senza dichiarazione scritta: non è causa di revoca."
   },
   {
     "id": 6280,
@@ -69099,7 +69099,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Vero. I neopatentati hanno limitazioni severe (max 100 km/h in autostrada, divieto di superare, ecc.): violarle porta sospensione della patente."
+    "explanation": "Vero. Il neopatentato che non rispetta i limiti di velocità e di potenza dei veicoli previsti per lui rischia la sospensione della patente."
   },
   {
     "id": 6282,
@@ -69132,7 +69132,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Vero. Guidare sotto l'effetto di sostanze stupefacenti è reato e comporta sospensione della patente da 6 mesi a 2 anni."
+    "explanation": "Vero. Chi guida sotto l'effetto di sostanze stupefacenti commette un reato e gli viene sospesa la patente."
   },
   {
     "id": 6285,
@@ -69165,7 +69165,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Vero. Fuggire senza prestare soccorso è un reato grave: comporta sospensione della patente da 6 mesi a 2 anni oltre a sanzioni penali."
+    "explanation": "Vero. Chi fugge senza soccorrere la persona investita commette un reato grave e gli viene sospesa la patente."
   },
   {
     "id": 6288,
@@ -69198,7 +69198,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Circolare con patente sospesa è un reato grave che porta al **ritiro** della patente, non a una nuova sospensione. La sospensione è una misura preventiva, non conseguente a chi già violava una sospensione precedente."
+    "explanation": "Falso. Chi guida con la patente sospesa non riceve una nuova sospensione: la patente gli viene revocata."
   },
   {
     "id": 6291,
@@ -69231,7 +69231,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "L'azzeramento dei punti avviene **dopo** la sospensione, non contemporaneamente. Quando i punti finiscono, scatta prima una sospensione di 6 mesi, poi eventualmente l'azzeramento."
+    "explanation": "Falso. Quando i punti si azzerano non scatta la sospensione: il titolare deve rifare l'esame di idoneità (revisione della patente)."
   },
   {
     "id": 6294,
@@ -69253,7 +69253,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Non avere la patente con sé è un'infrazione che porta multa e ritiro del documento, ma non sospensione della patente. Sono sanzioni diverse."
+    "explanation": "Falso. Chi guida senza avere con sé la patente paga solo una sanzione e deve poi presentarla agli agenti: non c'è sospensione."
   },
   {
     "id": 6296,
@@ -69429,7 +69429,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Nei primi 3 anni da neopatentati le infrazioni comportano il DOPPIO dei punti (non il triplo). Inoltre è il doppio solo per certe violazioni gravi, non tutte."
+    "explanation": "Falso. Nei primi tre anni dal rilascio della patente B i punti tolti sono il doppio di quelli previsti, non il triplo."
   },
   {
     "id": 6312,
@@ -69440,7 +69440,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Il corso di recupero consente di recuperare fino a 6 punti (non 9), e il massimo rimane 30 punti solo se ne hai almeno 21 all'inizio. Se sei sotto 20 punti, puoi arrivare massimo a 26."
+    "explanation": "Falso. Con il corso di aggiornamento si recuperano 6 punti, non 9, e senza superare i 20 punti."
   },
   {
     "id": 6313,
@@ -69451,7 +69451,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "Quando commetti più violazioni contemporaneamente, la decurtazione può superare i 10 punti (ad esempio sorpasso vietato + velocità = fino a 20 punti). Il limite di 10 non esiste."
+    "explanation": "Falso. Se commetti più violazioni insieme si possono togliere al massimo 15 punti, non 10, salvo le violazioni che portano a sospensione o revoca della patente."
   },
   {
     "id": 6314,
@@ -69462,7 +69462,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Se stai 2 anni senza infrazioni, i punti si recuperano gradualmente (non tutti insieme). Anche se risalti da meno di 20 punti, non raggiungi subito 30."
+    "explanation": "Falso. Dopo due anni senza perdere punti si torna a 20 punti, non a 30: i punti oltre i 20 si ottengono solo come bonus per buona condotta."
   },
   {
     "id": 6315,
@@ -69473,7 +69473,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Quando esaurisci i punti (arrivi a 0), la patente viene SOSPESA per 3 mesi (non revocata). La revoca è una sanzione diversa e più grave."
+    "explanation": "Falso. Chi esaurisce i punti non subisce la revoca: deve sottoporsi all'esame di revisione della patente."
   },
   {
     "id": 6316,
@@ -69660,7 +69660,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Guidare senza autorizzazione è irregolarità burocratica che comporta multa, non decurtazione di punti patente."
+    "explanation": "Falso. Per guidare un veicolo di un'altra persona non serve alcuna autorizzazione della Motorizzazione, quindi non si perdono punti."
   },
   {
     "id": 6333,
@@ -69671,7 +69671,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Il raddoppio dei punti non esiste: i punti si perdono normalmente per qualsiasi infrazione indipendentemente dalla cilindrata del motociclo."
+    "explanation": "Falso. La potenza del motociclo non raddoppia i punti persi: il raddoppio riguarda invece i neopatentati nei primi 3 anni."
   },
   {
     "id": 6334,
@@ -69715,7 +69715,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Un autocarro sotto 3,5 tonnellate è un'autovettura normale: guidarlo in festivo è completamente legale, senza infrazione né perdita di punti."
+    "explanation": "Falso. Il divieto di circolare nei giorni festivi riguarda i mezzi pesanti, non gli autocarri sotto 3,5 t: non c'è infrazione né perdita di punti."
   },
   {
     "id": 6338,
@@ -69891,7 +69891,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "La patente B per chi ha 50-70 anni vale 10 anni, non 8. Vale 8 anni solo dai 70 anni in su."
+    "explanation": "Falso. Tra i 50 e i 70 anni la patente B vale cinque anni, non otto."
   },
   {
     "id": 6354,
@@ -69935,7 +69935,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "La parola chiave è 'in ogni caso' — è un trabocchetto. La patente B vale 10 anni solo sotto i 50 anni; poi diventa 8 anni (dai 70) e 5 anni (dopo i 70)."
+    "explanation": "Falso. La patente B vale 10 anni solo fino ai 50 anni; poi 5 anni fino ai 70, 3 anni fino agli 80 e 2 anni oltre."
   },
   {
     "id": 6358,
@@ -69946,7 +69946,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "La patente B non è illimitata. Vale 10 anni fino ai 50 anni, poi il rinnovo dipende dall'età (8 o 5 anni). Non è senza scadenza."
+    "explanation": "Falso. Anche prima dei 50 anni la patente B scade: vale 10 anni e va poi confermata con la visita medica."
   },
   {
     "id": 6359,
@@ -70309,7 +70309,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Sulla neve puoi scegliere: o metti pneumatici invernali su TUTTE le ruote, oppure catene sulle ruote motrici. Non è un obbligo assoluto se la strada è solo leggermente innevata, ma quando c'è neve vera devi scegliere una delle due opzioni."
+    "explanation": "Vero. Sulla neve servono pneumatici invernali su tutte le ruote oppure le catene montate sulle ruote motrici."
   },
   {
     "id": 6392,
@@ -70727,7 +70727,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Il segnale mobile di pericolo è obbligatorio, ma lo devi apporre PRIMA di andar via solo se crei ostacolo al traffico in assenza di visibilità adeguata. Se sei in una corsia libera e il veicolo non crea pericolo, non è strettamente necessario."
+    "explanation": "Falso. Il triangolo non va messo sul lunotto: si posiziona sulla strada dietro al veicolo fermo, per avvisare chi arriva."
   },
   {
     "id": 6430,
@@ -70771,7 +70771,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "La parola chiave è 'anche' — è un trabocchetto. Il segnale mobile di pericolo è obbligatorio ovunque tranne nei centri abitati, dove il pericolo è minore per il traffico ridotto."
+    "explanation": "Falso. Il triangolo è obbligatorio per segnalare il veicolo fermo fuori dai centri abitati; nei centri abitati non è obbligatorio."
   },
   {
     "id": 6434,
@@ -70903,7 +70903,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Aprire la portiera di destra (lato traffico) è pericoloso: espone il passeggero ai veicoli in transito, non è mai priva di rischi."
+    "explanation": "Falso. Anche aprendo la portiera di destra si possono urtare pedoni, ciclisti o moto che passano: bisogna sempre controllare prima."
   },
   {
     "id": 6446,
@@ -71101,7 +71101,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO perché l'alcol si elimina lentamente dal corpo (circa mezzo bicchiere all'ora): non c'è modo di velocizzare il processo, serve solo tempo per recuperare la capacità di guidare."
+    "explanation": "Vero. Il corpo elimina l'alcol lentamente e nulla può accelerarlo: servono alcune ore prima di tornare idonei alla guida."
   },
   {
     "id": 6464,
@@ -71332,7 +71332,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "VERO. Guidare in stato di ebbrezza è reato penale: comporta arresto, multa e ritiro della patente."
+    "explanation": "Vero. Per i tassi alcolemici più alti la guida in stato di ebbrezza è un reato e il conducente rischia anche l'arresto, oltre alla sospensione della patente."
   },
   {
     "id": 6485,
@@ -72333,7 +72333,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso. Non devi mai dare farmaci se non sei medico, anche se la vittima li chiede. È pericoloso e illegale. Puoi solo aiutare a prendere farmaci che la persona ha già con sé e sa di dover prendere."
+    "explanation": "Falso. Chi non ha competenze mediche non deve mai dare farmaci all'infortunato: deve chiamare i soccorsi e assisterlo come può."
   },
   {
     "id": 6576,
@@ -72652,7 +72652,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "VERO. Chi deve risarcire i danni può riparare il proprio veicolo: è una conseguenza naturale e legittima dell'obbligo di ripristinare lo stato precedente."
+    "explanation": "Vero. Chi deve risarcire i danni agli altri può comunque far riparare il proprio veicolo, a sue spese."
   },
   {
     "id": 6605,
@@ -73059,7 +73059,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Se il veicolo è regolarmente autorizzato al trasporto passeggeri (taxi, autobus, ecc.), la RCA copre i danni ai terzi trasportati proprio come copre i danni a qualsiasi altro terzo."
+    "explanation": "Vero. La RCA copre anche le persone trasportate, su qualsiasi veicolo autorizzato al trasporto di persone, compresa una normale autovettura."
   },
   {
     "id": 6642,
@@ -73103,7 +73103,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Il risarcimento diretto esclude i motocicli (e ciclomotori), ma questo non significa che il motociclista danneggiato non abbia diritto al risarcimento: lo chiede con procedure diverse, non con quella diretta."
+    "explanation": "Falso. Il risarcimento diretto si può usare anche quando nel sinistro è coinvolto un motociclo."
   },
   {
     "id": 6646,
@@ -73125,7 +73125,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "La RCA copre i danni a qualsiasi terzo trasportato su un veicolo autorizzato al trasporto passeggeri (taxi, autobus, ecc.), non solo sui taxi. La parola 'solo' è il trabocchetto."
+    "explanation": "Falso. La RCA copre i terzi trasportati su qualsiasi veicolo autorizzato al trasporto di persone, non solo sui taxi."
   },
   {
     "id": 6648,
@@ -73235,7 +73235,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. Il divieto di circolazione senza assicurazione vale ovunque, non solo fuori dall'Italia. La territorialità non cambia l'obbligo assicurativo."
+    "explanation": "Falso. Senza assicurazione valida il veicolo non può circolare da nessuna parte, nemmeno in Italia."
   },
   {
     "id": 6658,
@@ -73334,7 +73334,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Il Fondo di garanzia esclude il risarcimento dei danni causati da conducenti minorenni, perché la loro responsabilità ricade sui genitori o tutori."
+    "explanation": "Falso. Il Fondo di garanzia interviene in casi precisi, come i danni causati da veicoli non assicurati o non identificati, non per i danni causati dai minorenni."
   },
   {
     "id": 6667,
@@ -73433,7 +73433,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. La legge fissa i massimali minimi obbligatori per la R.C.A. (attualmente €6,072,000 per danni a persone e €1,018,000 per danni a cose). Non puoi scendere sotto questi limiti."
+    "explanation": "Vero. La legge stabilisce i massimali minimi della R.C.A.: nessuna polizza può prevedere importi più bassi."
   },
   {
     "id": 6676,
@@ -73532,7 +73532,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. La R.C.A. italiana è valida in tutti i Paesi dell'Unione Europea grazie alla Carta Verde, che attesta la copertura assicurativa internazionale."
+    "explanation": "Vero. La R.C.A. italiana è valida automaticamente in tutti i Paesi dell'Unione Europea, senza bisogno di altri documenti."
   },
   {
     "id": 6685,
@@ -75358,7 +75358,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso perché l'esercitazione è vietata solo su autostrade e strade extraurbane principali, non su tutte le strade. La parola 'tutte' è il trabocchetto."
+    "explanation": "Falso. Non è vietato esercitarsi su tutte le strade: con il foglio rosa ci si può esercitare rispettando le regole previste, ad esempio con l'accompagnatore a fianco."
   },
   {
     "id": 6851,
@@ -75369,7 +75369,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso perché il clacson è vietato solo in zone residenziali e in determinati orari. Su tutte le altre strade può essere usato. Attenzione a 'tutte'."
+    "explanation": "Falso. Il clacson non è vietato su tutte le strade: va usato con moderazione e per sicurezza; nei centri abitati solo in caso di pericolo immediato."
   },
   {
     "id": 6852,
@@ -75424,7 +75424,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero. Senza forza aderente, lo pneumatico non potrebbe seguire la traiettoria voluta dal conducente (curverebbe solo per effetto della velocità)."
+    "explanation": "Vero. È l'aderenza tra pneumatici e strada che permette al veicolo di seguire la traiettoria data con lo sterzo: senza, scivolerebbe."
   },
   {
     "id": 6857,
@@ -75776,7 +75776,7 @@
     "answer": true,
     "img": null,
     "difficulty": "medium",
-    "explanation": "VERO. In curva agisce la forza centrifuga che spinge il veicolo verso l'esterno. È una legge fisica, per questo serve controsterzare e ridurre velocità."
+    "explanation": "Vero. In curva il veicolo è spinto verso l'esterno dalla forza centrifuga: per questo bisogna affrontare la curva a velocità moderata."
   },
   {
     "id": 6889,
@@ -76238,7 +76238,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "VERO. Gli pneumatici tubeless non hanno camera d'aria interna: se forati, l'aria esce lentamente perché il liquido sigillante interno tende a chiudere il foro, impedendo la perdita rapida di pressione."
+    "explanation": "Vero. Gli pneumatici tubeless non hanno camera d'aria: se si forano, l'aria esce lentamente e c'è tempo per fermarsi in sicurezza."
   },
   {
     "id": 6931,
@@ -76260,7 +76260,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Gli pneumatici con camera d'aria, se forati, si sgonfiano VELOCEMENTE perché l'aria fuoriesce direttamente dalla camera. Il tubeless è invece lento per il liquido sigillante interno."
+    "explanation": "Falso. Se si fora uno pneumatico con camera d'aria, l'aria esce in fretta e la gomma si sgonfia rapidamente."
   },
   {
     "id": 6933,
@@ -76293,7 +76293,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "VERO. Gli pneumatici chiodati sono legali solo nel periodo invernale (generalmente da novembre ad aprile). Usarli fuori da questo periodo è vietato e sanzionato."
+    "explanation": "Vero. Gli pneumatici chiodati si possono usare solo nel periodo invernale stabilito dalla legge, non tutto l'anno."
   },
   {
     "id": 6936,
@@ -76337,7 +76337,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Nei veicoli 4x4, le catene da neve devono essere montate sulle ruote ANTERIORI (sterzanti), non posteriori. Le catene vanno sempre dove il conducente ha il controllo della traiettoria."
+    "explanation": "Falso. Sui veicoli 4x4 le catene non vanno montate per forza sulle ruote posteriori: di norma si montano su quelle anteriori, seguendo il libretto del veicolo."
   },
   {
     "id": 6940,
@@ -76700,7 +76700,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. Durante la guida è vietato usare il cellulare per qualsiasi motivo, incluso scrivere SMS. L'unica eccezione è per chiamate di emergenza ed è sempre vietato tenerlo in mano."
+    "explanation": "Falso. Durante la guida non si può usare il cellulare con le mani, quindi neanche per scrivere SMS; si può telefonare solo con vivavoce o auricolare."
   },
   {
     "id": 6973,
@@ -76788,7 +76788,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Il nastro adesivo è solo una soluzione temporanea d'emergenza. Il parabrezza danneggiato deve essere riparato o sostituito da professionisti perché è fondamentale per la sicurezza strutturale e la visibilità."
+    "explanation": "Falso. Un parabrezza lesionato o rotto va riparato o sostituito da un professionista: il nastro adesivo non è una riparazione e riduce la visibilità."
   },
   {
     "id": 6981,
@@ -76898,7 +76898,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO — Pressione troppo bassa consuma i BORDI e il centro dello pneumatico (non solo il centro). La pressione eccessiva consuma invece il centro. Qui il trabocchetto è dire che consuma 'solo' il centro."
+    "explanation": "Falso. Con pressione troppo bassa si consumano i bordi dello pneumatico; il centro si consuma con pressione troppo alta."
   },
   {
     "id": 6991,
@@ -77921,7 +77921,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Se il servosterzo si rompe, lo sterzo diventa MÀS DURO da manovrare (non più facile). Senza olio pressurizzato, perdi l'assistenza."
+    "explanation": "Falso. Se il servosterzo si rompe lo sterzo diventa più duro da girare, non più facile, perché si perde l'assistenza."
   },
   {
     "id": 7084,
@@ -78086,7 +78086,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Il silenziatore è obbligatorio sempre, in ogni luogo. Circolare senza silenziatore è reato: inquinamento acustico e atmosferico vietati dalla legge."
+    "explanation": "Falso. Il silenziatore è obbligatorio ovunque, anche fuori dai centri abitati: circolare senza è vietato e sanzionato."
   },
   {
     "id": 7099,
