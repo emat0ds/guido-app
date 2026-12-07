@@ -701,7 +701,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. L'isola di traffico non può essere percorsa da nessun veicolo: è uno spartitraffico fisso che divide le carreggiate, non un'area di circolazione."
+    "explanation": "Falso. L'isola di traffico è una parte della strada delimitata e non transitabile, che serve a incanalare i flussi di traffico: non la può percorrere nessun veicolo."
   },
   {
     "id": 64,
@@ -723,7 +723,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. L'isola di traffico è una struttura stradale che separa le carreggiate, non corrisponde al centro storico della città."
+    "explanation": "Falso. L'isola di traffico è una parte della strada delimitata e non transitabile, che serve a incanalare i flussi di traffico: non ha niente a che fare con il centro storico."
   },
   {
     "id": 66,
@@ -734,7 +734,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. L'isola di traffico è uno spartitraffico fisso che non consente inversioni di marcia: serve a separare i flussi, non a farli girare."
+    "explanation": "Falso. L'isola di traffico è una parte della strada non transitabile, che serve a incanalare i flussi di traffico: non è una piazzola per l'inversione di marcia."
   },
   {
     "id": 67,
@@ -745,7 +745,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Falso. L'isola di traffico è posta al di dentro della strada, nel mezzo della carreggiata, per dividere i sensi di marcia o le corsie."
+    "explanation": "Falso. L'isola di traffico è all'interno della strada: è una parte delimitata e non transitabile che serve a incanalare i flussi di traffico."
   },
   {
     "id": 68,
@@ -8588,7 +8588,7 @@
     "answer": false,
     "img": "/img_sign/909.png",
     "difficulty": "easy",
-    "explanation": "Falso. Per il quiz ufficiale questa sequenza è sbagliata. Ricorda cosa indicano: la doppia croce di Sant'Andrea (A) segnala un passaggio a livello con più binari, il triangolo (B) preannuncia un passaggio a livello senza barriere."
+    "explanation": "Falso. Il segnale B, con il disegno del cancello, indica un passaggio a livello con barriere, mentre la doppia croce di Sant'Andrea (A) si mette solo ai passaggi a livello senza barriere. Quindi A non si trova mai dopo B."
   },
   {
     "id": 781,
@@ -26419,7 +26419,7 @@
     "answer": false,
     "img": "/img_sign/502.png",
     "difficulty": "easy",
-    "explanation": "La striscia discontinua non può essere sostituita da chiodi: i chiodi hanno un significato diverso e vengono usati in contesti specifici, non sono equivalenti alla segnaletica orizzontale."
+    "explanation": "Falso. Una fila di chiodi o inserti catarifrangenti vale come una striscia continua: per questo non può sostituire una striscia discontinua, che invece si può oltrepassare."
   },
   {
     "id": 2402,
@@ -26529,7 +26529,7 @@
     "answer": false,
     "img": "/img_sign/502.png",
     "difficulty": "medium",
-    "explanation": "I catadiottri (chiodi riflettenti) si mettono a distanza di 1 metro, non 50 centimetri. La distanza è più ampia per garantire la visibilità a velocità sostenuta."
+    "explanation": "Falso. I chiodi o catadiottri valgono come una striscia continua, quindi non possono sostituire una striscia discontinua, a qualsiasi distanza siano messi."
   },
   {
     "id": 2412,
@@ -31655,7 +31655,7 @@
     "answer": true,
     "img": "/img_sign/386.png",
     "difficulty": "medium",
-    "explanation": "VERO. Quando il vigile ha le braccia a 90° (a croce), la sua sinistra è una via libera e si può svoltare a sinistra. È come dire 'il traffico da sinistra può procedere'."
+    "explanation": "Vero. Con le braccia ad angolo retto il vigile dà via libera a chi arriva dalla sua sinistra, che può andare diritto, a destra o a sinistra."
   },
   {
     "id": 2878,
@@ -31666,7 +31666,7 @@
     "answer": true,
     "img": "/img_sign/386.png",
     "difficulty": "easy",
-    "explanation": "VERO. Con le braccia a croce, il vigile ferma chi arriva dalla sua destra: le sue braccia bloccano quella direzione di traffico come un muro."
+    "explanation": "Vero. Con le braccia ad angolo retto il vigile lascia passare solo chi arriva dalla sua sinistra: chi arriva dalla sua destra deve fermarsi."
   },
   {
     "id": 2879,
@@ -31677,7 +31677,7 @@
     "answer": true,
     "img": "/img_sign/386.png",
     "difficulty": "medium",
-    "explanation": "VERO. Chi arriva dalle spalle del vigile (dalla sua schiena) vede le sue spalle e le braccia: non può andare diritto, è un stop chiarissimo per quella direzione."
+    "explanation": "Vero. Con le braccia ad angolo retto il vigile lascia passare chi arriva dalla sua sinistra; chi arriva dalle sue spalle non può andare diritto."
   },
   {
     "id": 2880,
@@ -31688,7 +31688,7 @@
     "answer": true,
     "img": "/img_sign/386.png",
     "difficulty": "medium",
-    "explanation": "Quando il vigile ha le braccia ad angolo retto (una avanti, una di lato), permette il passaggio diritto ai veicoli che arrivano dalla sua sinistra — è la loro direzione naturale parallela al suo corpo."
+    "explanation": "Vero. Con le braccia ad angolo retto il vigile dà via libera a chi arriva dalla sua sinistra, che può proseguire diritto."
   },
   {
     "id": 2881,
@@ -31699,7 +31699,7 @@
     "answer": true,
     "img": "/img_sign/386.png",
     "difficulty": "medium",
-    "explanation": "I veicoli dalla sinistra del vigile possono anche svoltare a destra perché non è vietato — il segnale consente il passaggio, e la svolta a destra è sempre permessa dove non esplicitamente vietata."
+    "explanation": "Vero. Con le braccia ad angolo retto il vigile dà via libera a chi arriva dalla sua sinistra, che può anche svoltare a destra."
   },
   {
     "id": 2882,
@@ -31710,7 +31710,7 @@
     "answer": false,
     "img": "/img_sign/386.png",
     "difficulty": "medium",
-    "explanation": "I veicoli dalla destra del vigile vedono il suo braccio disteso (blocco frontale), quindi non possono passare — non possono nemmeno svoltare a destra."
+    "explanation": "Falso. Con le braccia ad angolo retto il vigile ferma chi arriva dalla sua destra: non può svoltare a destra né fare altre manovre."
   },
   {
     "id": 2883,
@@ -31721,7 +31721,7 @@
     "answer": false,
     "img": "/img_sign/386.png",
     "difficulty": "medium",
-    "explanation": "Le spalle del vigile sono il dietro — i veicoli da dietro vedono la sua schiena e il braccio alzato lateralmente, che è un segnale di stop, quindi non possono svoltare."
+    "explanation": "Falso. Con le braccia ad angolo retto il vigile dà via libera a chi arriva dalla sua sinistra; chi arriva dalle sue spalle non può svoltare a destra."
   },
   {
     "id": 2884,
@@ -31732,7 +31732,7 @@
     "answer": false,
     "img": "/img_sign/386.png",
     "difficulty": "medium",
-    "explanation": "I veicoli dalla destra del vigile sono bloccati (vedono il braccio frontale), quindi non possono svoltare né a destra né a sinistra — il segnale nega il passaggio."
+    "explanation": "Falso. Con le braccia ad angolo retto il vigile ferma chi arriva dalla sua destra: non può svoltare a sinistra."
   },
   {
     "id": 2885,
@@ -31743,7 +31743,7 @@
     "answer": false,
     "img": "/img_sign/386.png",
     "difficulty": "medium",
-    "explanation": "I veicoli dalla destra vedono il braccio del vigile disteso davanti a loro (stop) — non possono proseguire diritto."
+    "explanation": "Falso. Con le braccia ad angolo retto il vigile ferma chi arriva dalla sua destra: non può proseguire diritto."
   },
   {
     "id": 2886,
@@ -31754,7 +31754,7 @@
     "answer": false,
     "img": "/img_sign/386.png",
     "difficulty": "medium",
-    "explanation": "FALSO. Con le braccia ad angolo retto (un braccio teso in avanti, uno di lato), il vigile blocca chi gli viene di fronte e chi gli viene di dietro. I veicoli che arrivano dal suo lato sinistro hanno il braccio del vigile parallelo alla loro direzione — non puntato contro — quindi possono passare. Il vigile non li vieta, li autorizza."
+    "explanation": "Falso. Con le braccia ad angolo retto il vigile non ferma chi arriva dalla sua sinistra, anzi gli dà via libera: può andare diritto, a destra o a sinistra."
   },
   {
     "id": 2887,
@@ -50091,7 +50091,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Le file parallele in città sono permesse solo se il traffico è intenso, non in 'qualunque condizione'. Con traffico libero devi marciare normalmente in una sola fila."
+    "explanation": "Falso. Le file parallele sono ammesse solo su carreggiate con almeno due corsie per senso e solo in certi casi: traffico intenso, vicino a un incrocio con semaforo o vigile, oppure se lo permettono gli agenti. Non in qualunque condizione."
   },
   {
     "id": 4554,
@@ -50146,7 +50146,7 @@
     "answer": true,
     "img": null,
     "difficulty": "hard",
-    "explanation": "Tram e treni hanno sempre la precedenza agli incroci perché sono vincolati ai binari e non possono manovrare. È un'eccezione fondamentale alle regole di precedenza."
+    "explanation": "Vero. Agli incroci bisogna dare la precedenza ai veicoli su rotaie (tram e treni), perché non possono deviare né fermarsi in poco spazio, salvo che la segnaletica dica diversamente."
   },
   {
     "id": 4559,
@@ -50982,7 +50982,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "FALSO. In rotatoria il sorpasso è consentito, ma rispetta le regole normali: sorpassi a sinistra come nelle altre strade. Non puoi sorpassare a destra, è pericoloso e irregolare."
+    "explanation": "Falso. Anche dentro la rotatoria il sorpasso segue le regole normali: di regola si sorpassa a sinistra, non 'sia a destra che a sinistra'."
   },
   {
     "id": 4635,
@@ -54744,7 +54744,7 @@
     "answer": true,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "Vero. L'ordine è H, A, F, L: quindi F deve attendere il passaggio di A."
+    "explanation": "Vero. L'ordine è H, A, F, L: F ha A alla sua destra e quindi deve aspettare che passi."
   },
   {
     "id": 4977,
@@ -54755,7 +54755,7 @@
     "answer": true,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "Vero. L'ordine è H, A, F, L: L passa per ultimo, dopo A ed F."
+    "explanation": "Vero. L'ordine è H, A, F, L: L passa per ultimo perché ha F alla sua destra, e F a sua volta deve aspettare A."
   },
   {
     "id": 4978,
@@ -54766,7 +54766,7 @@
     "answer": true,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "Vero. L'ordine corretto è H, A, F, L: A deve attendere che passi H."
+    "explanation": "Vero. L'ordine è H, A, F, L: H svolta a destra senza tagliare la strada a nessuno e passa per primo, poi tocca ad A, che ha H alla sua destra."
   },
   {
     "id": 4979,
@@ -54777,7 +54777,7 @@
     "answer": true,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "L è l'ultimo a passare perché ha il minor diritto di precedenza rispetto agli altri veicoli presenti nell'incrocio secondo le norme."
+    "explanation": "Vero. L passa per ultimo perché ha alla sua destra F, che deve dare la precedenza ad A, che a sua volta aspetta H. L'ordine è H, A, F, L."
   },
   {
     "id": 4980,
@@ -54788,7 +54788,7 @@
     "answer": true,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "Vero. In questo incrocio l'ordine è H, A, F, L: H passa per primo."
+    "explanation": "Vero. H passa per primo perché svolta a destra senza tagliare la strada a nessuno. L'ordine è H, A, F, L."
   },
   {
     "id": 4981,
@@ -54799,7 +54799,7 @@
     "answer": true,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "Vero. L'ordine corretto è H, poi A, poi F e infine L."
+    "explanation": "Vero. L'ordine è H, A, F, L. Motivo: H svolta a destra e non taglia la strada a nessuno; poi A, che a destra ha solo H; poi F, che ha A alla sua destra; L per ultimo, perché ha F alla sua destra."
   },
   {
     "id": 4982,
@@ -54810,7 +54810,7 @@
     "answer": false,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "Falso. L'ordine corretto è H, A, F, L: A non può passare prima di H."
+    "explanation": "Falso. L'ordine giusto è H, A, F, L: H passa per primo perché svolta a destra senza tagliare la strada a nessuno, e A ha H alla sua destra."
   },
   {
     "id": 4983,
@@ -54821,7 +54821,7 @@
     "answer": false,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "Falso. F passa per terzo: prima transitano H e A."
+    "explanation": "Falso. F passa per terzo: alla sua destra c'è A, che deve passare prima, e prima ancora passa H, che svolta a destra. L'ordine è H, A, F, L."
   },
   {
     "id": 4984,
@@ -54832,7 +54832,7 @@
     "answer": false,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "Falso. H passa per primo e non deve attendere L, che è l'ultimo a transitare."
+    "explanation": "Falso. H passa per primo perché svolta a destra senza tagliare la strada a nessuno; L passa per ultimo."
   },
   {
     "id": 4985,
@@ -54843,7 +54843,7 @@
     "answer": false,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "Falso. H passa per primo, quindi non deve attendere F."
+    "explanation": "Falso. H passa per primo perché svolta a destra senza tagliare la strada a nessuno; F passa dopo H e A."
   },
   {
     "id": 4986,
@@ -54854,7 +54854,7 @@
     "answer": false,
     "img": "/img_sign/652.png",
     "difficulty": "easy",
-    "explanation": "Falso. A passa subito dopo H e prima di F: non deve attendere F."
+    "explanation": "Falso. È F che deve aspettare A, perché A è alla sua destra. L'ordine è H, A, F, L."
   },
   {
     "id": 4987,
@@ -59221,7 +59221,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "Falso. 'In ogni caso' è il trabocchetto. Le luci di posizione di notte vanno accese SOLO se il veicolo è parcheggiato al buio o in zone senza illuminazione pubblica. Con buona illuminazione stradale non è obbligatorio."
+    "explanation": "Falso. Il trabocchetto è 'in ogni caso': di notte le luci di posizione vanno lasciate accese, ma non serve se l'auto è ben visibile grazie all'illuminazione pubblica o se è parcheggiata fuori dalla carreggiata."
   },
   {
     "id": 5384,
@@ -61971,7 +61971,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso. Il veicolo trainato deve tenere accesa la segnalazione luminosa di pericolo (le quattro frecce), non solo le luci posteriori."
+    "explanation": "Falso. Il veicolo trainato deve tenere accese le quattro frecce; se non funzionano, deve esporre il triangolo (o l'apposito pannello) sul lato verso il traffico. Le sole luci posteriori non bastano."
   },
   {
     "id": 5634,
@@ -62972,7 +62972,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso. La norma non chiede una distanza minima di 3 metri tra i due veicoli: fissa invece una distanza massima da non superare."
+    "explanation": "Falso. Il codice non chiede una distanza minima di 3 metri: chiede che i due veicoli siano uniti da un collegamento solido (fune, catena, barra o simile), ben segnalato e visibile agli altri utenti."
   },
   {
     "id": 5725,
@@ -68054,7 +68054,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. La parola-trabocchetto è 'qualunque sia l'età': i quadricicli non leggeri si guidano con A solo se hai minimo 21 anni."
+    "explanation": "Falso. La parola-trabocchetto è 'qualunque sia l'età': ogni patente si può prendere solo dopo una certa età (per la A, accesso diretto a 24 anni) e alcuni veicoli si guidano solo superata un'età minima."
   },
   {
     "id": 6187,
@@ -68131,7 +68131,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Vero. La patente B1 permette di guidare i quadricicli non leggeri (le minicar più grandi), con potenza fino a 15 kW."
+    "explanation": "Vero. La B1 permette di guidare i quadricicli non leggeri entro certi limiti: massa a vuoto fino a 400 kg (550 kg se trasportano merci) e potenza fino a 15 kW. Per questo si dice 'alcuni'."
   },
   {
     "id": 6194,
@@ -68164,7 +68164,7 @@
     "answer": false,
     "img": null,
     "difficulty": "hard",
-    "explanation": "Falso. La B1 non abilita a guidare tutti i tricicli a motore e si consegue già a 16 anni, quindi non serve averne 18."
+    "explanation": "Falso. La B1 serve per guidare alcuni quadricicli non leggeri, non tutti i tricicli a motore; inoltre si può prendere già a 16 anni, quindi non serve averne 18."
   },
   {
     "id": 6197,
@@ -68395,7 +68395,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso. Con la patente B un'auto con rimorchio pesante deve restare entro 3.500 kg di complesso; 4.500 kg superano i limiti della patente B."
+    "explanation": "Falso. Con la patente B l'auto con rimorchio può arrivare al massimo a 3.500 kg di complesso; fino a 4.250 kg solo dopo una prova apposita (codice 96 sulla patente). 4.500 kg superano comunque il limite della B."
   },
   {
     "id": 6218,
@@ -68879,7 +68879,7 @@
     "answer": false,
     "img": null,
     "difficulty": "medium",
-    "explanation": "Falso. Due infrazioni da 5 punti fanno perdere punti ma non fanno scattare la revisione: questa avviene quando i punti arrivano a zero o se ci sono dubbi sull'idoneità."
+    "explanation": "Falso. La revisione scatta quando i punti arrivano a zero, oppure quando in 12 mesi si commettono tre infrazioni (non due) da almeno 5 punti ciascuna."
   },
   {
     "id": 6262,
@@ -70595,7 +70595,7 @@
     "answer": true,
     "img": null,
     "difficulty": "easy",
-    "explanation": "La luce posteriore per nebbia (rossa) è obbligatoria in nebbia fitta per renderti visibile da dietro, dove la visibilità è ancora più ridotta."
+    "explanation": "Vero. Con nebbia fitta (visibilità sotto i 50 metri) la luce posteriore per nebbia va accesa, se l'auto ce l'ha: ti rende visibile a chi arriva da dietro."
   },
   {
     "id": 6418,
@@ -76469,7 +76469,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Il ruotino è una soluzione temporanea: consente velocità massima di 80 km/h, non 120. È progettato solo per raggiungere il primo benzinaio o officina."
+    "explanation": "Falso. Il ruotino è una ruota provvisoria: si può andare al massimo alla velocità indicata dal costruttore, di solito 80 km/h, non 120. Serve solo per arrivare dal gommista."
   },
   {
     "id": 6952,
@@ -76480,7 +76480,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "Con il ruotino puoi tranquillamente trasportare passeggeri. L'unico limite è la velocità ridotta (80 km/h). Non c'è alcun divieto di passeggeri."
+    "explanation": "Falso. Con il ruotino montato si possono trasportare passeggeri; bisogna solo rispettare la velocità massima indicata dal costruttore (di solito 80 km/h) e guidare con prudenza."
   },
   {
     "id": 6953,
