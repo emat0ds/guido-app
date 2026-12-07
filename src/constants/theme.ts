@@ -27,32 +27,91 @@ export type AppColors = {
   success: string; successDim: string; successBorder: string;
   error: string; errorDim: string; errorBorder: string;
   textPrimary: string; textSecondary: string; textMuted: string; textDim: string; textDisabled: string;
+  // Colori "segnaletica" (grafica 3.0). Ognuno ha un significato fisso:
+  // blu = azioni e indicazioni, verde = progressi, giallo = ripasso/avvisi, rosso = errori/pericolo.
+  signBlue: string; signGreen: string; signYellow: string; signRed: string;
+  onSign: string; onYellow: string;
 };
 
+// Palette dei segnali stradali.
+export const SIGN = {
+  blue: '#0A4DA2',
+  green: '#00703C',
+  yellow: '#FFCC00',
+  red: '#C8102E',
+  ink: '#14171F',
+};
+
+// Grafica 3.0 "Segnaletica a colori": tema CHIARO, predefinito.
+// NB: la chiave "purple" resta per compatibilità ma ora è il blu dei segnali.
 export const colors: AppColors = {
-  bg: '#0f0f13',
-  surface: '#13111f',
-  surfaceAlt: '#141417',
-  surfaceDone: '#141a14',
-  border: '#1e1e28',
+  bg: '#F3F4F6',
+  surface: '#FFFFFF',
+  surfaceAlt: '#F7F8FA',
+  surfaceDone: '#E6F4EA',
+  border: '#E3E7EE',
 
-  purple: '#5b3fff',
-  purpleLight: '#a89fff',
-  purpleDim: '#1e1a3a',
+  purple: SIGN.blue,
+  purpleLight: '#073877',
+  purpleDim: '#E4ECFB',
 
-  success: '#4caf50',
-  successDim: '#141a14',
-  successBorder: '#1e2e1e',
-  error: '#e74c3c',
-  errorDim: '#1a1414',
-  errorBorder: '#2e1e1e',
+  success: SIGN.green,
+  successDim: '#E6F4EA',
+  successBorder: '#B7DEC6',
+  error: SIGN.red,
+  errorDim: '#FDECEE',
+  errorBorder: '#F3B8C1',
 
-  textPrimary: '#edeae4',
-  textSecondary: '#ddd8d0',
-  textMuted: '#888888',
-  textDim: '#555555',
-  textDisabled: '#333333',
+  textPrimary: SIGN.ink,
+  textSecondary: '#1F2430',
+  textMuted: '#4A5261',
+  textDim: '#5F6775',
+  textDisabled: '#B8C0CC',
+
+  signBlue: SIGN.blue,
+  signGreen: SIGN.green,
+  signYellow: SIGN.yellow,
+  signRed: SIGN.red,
+  onSign: '#FFFFFF',
+  onYellow: SIGN.ink,
 };
+
+// Tema scuro (opzionale, da Profilo). Stessi colori dei segnali su fondo scuro.
+export const darkColors: AppColors = {
+  bg: '#0F1115',
+  surface: '#181B22',
+  surfaceAlt: '#1D2129',
+  surfaceDone: '#14251B',
+  border: '#2A2F3A',
+
+  purple: '#4D8BE8',
+  purpleLight: '#8FB6F2',
+  purpleDim: '#16243B',
+
+  success: '#3CB878',
+  successDim: '#14251B',
+  successBorder: '#1F3D2C',
+  error: '#F0566B',
+  errorDim: '#2A161A',
+  errorBorder: '#4A2229',
+
+  textPrimary: '#F2F3F5',
+  textSecondary: '#E3E5EA',
+  textMuted: '#A3AAB7',
+  textDim: '#8A92A0',
+  textDisabled: '#4A5261',
+
+  signBlue: SIGN.blue,
+  signGreen: SIGN.green,
+  signYellow: SIGN.yellow,
+  signRed: SIGN.red,
+  onSign: '#FFFFFF',
+  onYellow: SIGN.ink,
+};
+
+// Font dei titoli (caricato in src/app/_layout.tsx). Il testo normale usa il font di sistema.
+export const DISPLAY_FONT = 'TitilliumWeb_700Bold';
+export const DISPLAY_FONT_SEMI = 'TitilliumWeb_600SemiBold';
 
 export const typography = {
   h1: {

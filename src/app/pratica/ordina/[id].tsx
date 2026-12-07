@@ -1,7 +1,8 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { ScrollView, View, Text, StyleSheet, SafeAreaView, TouchableOpacity } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { spacing } from '@/constants/theme';
+import { spacing, DISPLAY_FONT, SIGN } from '@/constants/theme';
+import { IconBack, IconCheck, TriangleSign } from '@/components/Sign';
 import { useTheme } from '@/contexts/ThemeContext';
 import { useBadge } from '@/contexts/BadgeContext';
 import { GuidoBubble } from '@/components/GuidoBubble';
@@ -27,6 +28,7 @@ export default function OrdinaScreen() {
   const [pool, setPool] = useState<OrderStep[]>(() => (exercise ? shuffleSteps(exercise.steps) : []));
   const [sequence, setSequence] = useState<OrderStep[]>([]);
   const [result, setResult] = useState<OrderResult | null>(null);
+  const scrollRef = useRef<ScrollView>(null);
 
   if (!exercise) {
     return (
@@ -56,6 +58,7 @@ export default function OrdinaScreen() {
   const check = async () => {
     const r = gradeOrder(exercise, sequence.map((s) => s.id));
     setResult(r);
+    scrollRef.current?.scrollTo({ y: 0, animated: true });
     await saveOrderResult(exercise.id, r);
     if (r.perfect && exercise.badgeId) {
       const isNew = await unlockBadge(exercise.badgeId);
@@ -68,102 +71,123 @@ export default function OrdinaScreen() {
     setResult(null);
     setSequence([]);
     setPool(shuffleSteps(exercise.steps));
+    scrollRef.current?.scrollTo({ y: 0, animated: false });
   };
 
   const allPlaced = pool.length === 0;
 
   return (
     <SafeAreaView style={styles.safeArea}>
-      <ScrollView contentContainerStyle={styles.content}>
-        <TouchableOpacity onPress={() => router.back()} hitSlop={12}>
-          <Text style={styles.back}>← Indietro</Text>
+      <ScrollView ref={scrollRef} contentContainerStyle={styles.content}>
+        <TouchableOpacity onPress={() => router.back()} hitSlop={12} style={styles.backRow} accessibilityRole="button" accessibilityLabel="Torna a Pratica">
+          <IconBack color={SIGN.blue} />
+          <Text style={styles.back}>Pratica</Text>
         </TouchableOpacity>
         <Text style={styles.title}>{exercise.title}</Text>
 
-        {!result && <GuidoBubble text={exercise.intro} />}
+        {!result && <GuidoBubble size="small" text={exercise.intro} />}
         {result && (
-          <GuidoBubble
-            variant={result.perfect ? 'success' : 'error'}
-            text={
-              result.perfect
-                ? 'Perfetto. Ogni passaggio al posto giusto: è esattamente quello che ti chiederà l\'istruttore.'
-                : `Hai rispettato ${result.passed} regole su ${result.total}. Leggi sotto perché l'ordine conta, poi riprova.`
-            }
-          />
+          <View style={styles.scoreSign}>
+            <View style={styles.scoreInner}>
+              <Text style={styles.scoreBig}>
+                {result.passed}
+                <Text style={styles.scoreOf}>/{result.total}</Text>
+              </Text>
+              <Text style={styles.scoreText}>
+                {result.perfect ? 'regole rispettate. Perfetto, è proprio così!' : 'regole rispettate. Leggi perché e riprova.'}
+              </Text>
+            </View>
+          </View>
         )}
 
-        <Text style={styles.sectionLabel}>LA TUA SEQUENZA</Text>
-        {sequence.length === 0 && <Text style={styles.hint}>Tocca i passaggi qui sotto nell'ordine giusto.</Text>}
+        <Text style={styles.sectionLabel}>
+          LA TUA SEQUENZA{!result ? ` · ${sequence.length} DI ${exercise.steps.length}` : ''}
+        </Text>
         {sequence.map((step, i) => {
-          const wrong = result && result.wrongStepIds.has(step.id);
-          const right = result && !wrong;
+          const wrong = !!result && result.wrongStepIds.has(step.id);
+          const right = !!result && !wrong;
           return (
             <TouchableOpacity
               key={step.id}
               activeOpacity={result ? 1 : 0.7}
               onPress={() => unpick(step)}
               style={[styles.seqItem, wrong && styles.itemWrong, right && styles.itemRight]}
+              accessibilityRole="button"
+              accessibilityLabel={`${i + 1}. ${step.label}${wrong ? ', da rivedere' : right ? ', giusto' : ', tocca per togliere'}`}
             >
-              <Text style={[styles.seqNum, wrong && { color: colors.error }, right && { color: colors.success }]}>{i + 1}</Text>
+              {wrong ? (
+                <TriangleSign size={24} />
+              ) : right ? (
+                <View style={[styles.num, { backgroundColor: SIGN.green }]}><IconCheck size={13} /></View>
+              ) : (
+                <View style={styles.num}><Text style={styles.numText}>{i + 1}</Text></View>
+              )}
               <View style={{ flex: 1 }}>
-                <Text style={styles.itemLabel}>{step.label}</Text>
-                {step.detail && <Text style={styles.itemDetail}>{step.detail}</Text>}
+                <Text style={styles.itemLabel}>{result ? `${i + 1} · ` : ''}{step.label}</Text>
+                {!result && step.detail && <Text style={styles.itemDetail}>{step.detail}</Text>}
               </View>
             </TouchableOpacity>
           );
         })}
+        {!result && pool.length > 0 && (
+          <View style={styles.dropHint}>
+            <Text style={styles.dropHintText}>{sequence.length === 0 ? 'Tocca il primo passaggio' : 'Tocca il prossimo passaggio'}</Text>
+          </View>
+        )}
 
         {!result && pool.length > 0 && (
           <>
             <Text style={styles.sectionLabel}>PASSAGGI</Text>
-            {pool.map((step) => (
-              <TouchableOpacity key={step.id} style={styles.poolItem} activeOpacity={0.7} onPress={() => pick(step)}>
-                <Text style={styles.itemLabel}>{step.label}</Text>
-                {step.detail && <Text style={styles.itemDetail}>{step.detail}</Text>}
-              </TouchableOpacity>
-            ))}
+            <View style={styles.chips}>
+              {pool.map((step) => (
+                <TouchableOpacity key={step.id} style={styles.chip} activeOpacity={0.7} onPress={() => pick(step)} accessibilityRole="button">
+                  <Text style={styles.chipText}>{step.label}</Text>
+                </TouchableOpacity>
+              ))}
+            </View>
           </>
-        )}
-
-        {!result && (
-          <TouchableOpacity
-            style={[styles.button, !allPlaced && styles.buttonDisabled]}
-            disabled={!allPlaced}
-            onPress={check}
-          >
-            <Text style={styles.buttonText}>{allPlaced ? 'Controlla' : `Mancano ${pool.length} passaggi`}</Text>
-          </TouchableOpacity>
         )}
 
         {result && result.violated.length > 0 && (
           <>
             <Text style={styles.sectionLabel}>PERCHÉ L'ORDINE CONTA</Text>
             {result.violated.map((rule) => (
-              <View key={rule.id} style={styles.whyBox}>
-                <Text style={styles.whyText}>{rule.why}</Text>
-              </View>
+              <GuidoBubble key={rule.id} size="small" text={rule.why} />
             ))}
             <Text style={styles.sectionLabel}>UN ORDINE CORRETTO</Text>
             {exercise.steps.map((step, i) => (
               <View key={step.id} style={styles.seqItem}>
-                <Text style={styles.seqNum}>{i + 1}</Text>
+                <View style={styles.num}><Text style={styles.numText}>{i + 1}</Text></View>
                 <Text style={[styles.itemLabel, { flex: 1 }]}>{step.label}</Text>
               </View>
             ))}
           </>
         )}
+      </ScrollView>
 
-        {result && (
+      <View style={styles.footer}>
+        {!result ? (
+          <TouchableOpacity
+            style={[styles.button, !allPlaced && styles.buttonDisabled]}
+            disabled={!allPlaced}
+            onPress={check}
+            accessibilityRole="button"
+          >
+            <Text style={[styles.buttonText, !allPlaced && { color: SIGN.ink }]}>
+              {allPlaced ? 'Controlla' : `Mancano ${pool.length} passaggi`}
+            </Text>
+          </TouchableOpacity>
+        ) : (
           <View style={styles.actions}>
-            <TouchableOpacity style={[styles.button, styles.buttonSecondary]} onPress={retry}>
-              <Text style={[styles.buttonText, { color: colors.purple }]}>Riprova</Text>
+            <TouchableOpacity style={[styles.button, styles.buttonSecondary]} onPress={retry} accessibilityRole="button">
+              <Text style={[styles.buttonText, { color: SIGN.blue }]}>Riprova</Text>
             </TouchableOpacity>
-            <TouchableOpacity style={styles.button} onPress={() => router.back()}>
+            <TouchableOpacity style={styles.button} onPress={() => router.back()} accessibilityRole="button">
               <Text style={styles.buttonText}>Fatto</Text>
             </TouchableOpacity>
           </View>
         )}
-      </ScrollView>
+      </View>
     </SafeAreaView>
   );
 }
@@ -171,55 +195,39 @@ export default function OrdinaScreen() {
 function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
   return StyleSheet.create({
     safeArea: { flex: 1, backgroundColor: colors.bg },
-    content: { paddingHorizontal: 20, paddingTop: spacing.lg, paddingBottom: 40, gap: 12 },
-    back: { fontSize: 16, color: colors.purple },
-    title: { fontSize: 24, fontWeight: '500', color: colors.textPrimary, lineHeight: 30 },
-    sectionLabel: { fontSize: 11, fontWeight: '500', color: colors.textDim, letterSpacing: 0.8, marginTop: 8 },
-    hint: { fontSize: 13, color: colors.textMuted },
+    content: { paddingHorizontal: 20, paddingTop: spacing.md, paddingBottom: 24, gap: 10 },
+    backRow: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 44 },
+    back: { fontSize: 16, fontWeight: '600', color: SIGN.blue },
+    title: { fontFamily: DISPLAY_FONT, fontSize: 28, color: colors.textPrimary, lineHeight: 32 },
+    sectionLabel: { fontSize: 12, fontWeight: '600', color: colors.textMuted, letterSpacing: 0.8, marginTop: 8 },
+    scoreSign: { backgroundColor: SIGN.yellow, borderRadius: 14, padding: 4 },
+    scoreInner: { borderWidth: 2, borderColor: SIGN.ink, borderRadius: 11, paddingVertical: 12, paddingHorizontal: 14, flexDirection: 'row', alignItems: 'center', gap: 12 },
+    scoreBig: { fontFamily: DISPLAY_FONT, fontSize: 34, color: SIGN.ink, lineHeight: 38 },
+    scoreOf: { fontSize: 18 },
+    scoreText: { flex: 1, fontSize: 14, fontWeight: '500', color: SIGN.ink, lineHeight: 20 },
     seqItem: {
-      flexDirection: 'row',
-      alignItems: 'center',
-      gap: 12,
-      backgroundColor: colors.surface,
-      borderWidth: 1,
-      borderColor: colors.purple,
-      borderRadius: 12,
-      paddingVertical: 12,
-      paddingHorizontal: 14,
+      flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: colors.surface,
+      borderWidth: 2, borderColor: SIGN.blue, borderRadius: 12, paddingVertical: 10, paddingHorizontal: 12, minHeight: 48,
     },
-    seqNum: { fontSize: 16, fontWeight: '600', color: colors.purple, width: 22, textAlign: 'center' },
-    poolItem: {
-      backgroundColor: colors.surface,
-      borderWidth: 1,
-      borderColor: colors.border,
-      borderRadius: 12,
-      paddingVertical: 12,
-      paddingHorizontal: 14,
-      gap: 2,
-    },
-    itemWrong: { borderColor: colors.error, backgroundColor: colors.errorDim },
-    itemRight: { borderColor: colors.success, backgroundColor: colors.successDim },
-    itemLabel: { fontSize: 15, color: colors.textSecondary, lineHeight: 20 },
+    num: { width: 26, height: 26, borderRadius: 13, backgroundColor: SIGN.blue, alignItems: 'center', justifyContent: 'center' },
+    numText: { color: '#FFFFFF', fontWeight: '700', fontSize: 13 },
+    itemWrong: { borderColor: SIGN.red },
+    itemRight: { borderColor: SIGN.green },
+    itemLabel: { fontSize: 15, fontWeight: '500', color: colors.textPrimary, lineHeight: 20 },
     itemDetail: { fontSize: 12, color: colors.textMuted, lineHeight: 16 },
-    button: {
-      flex: 1,
-      backgroundColor: colors.purple,
-      borderRadius: 14,
-      paddingVertical: 16,
-      alignItems: 'center',
-      marginTop: 8,
+    dropHint: { borderWidth: 2, borderStyle: 'dashed', borderColor: colors.textDisabled, borderRadius: 12, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
+    dropHintText: { fontSize: 13, color: colors.textMuted },
+    chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+    chip: {
+      backgroundColor: colors.surface, borderRadius: 10, paddingVertical: 10, paddingHorizontal: 12, minHeight: 44, justifyContent: 'center',
+      shadowColor: '#14171F', shadowOpacity: 0.1, shadowRadius: 2, shadowOffset: { width: 0, height: 1 }, elevation: 1,
     },
-    buttonDisabled: { opacity: 0.4 },
-    buttonSecondary: { backgroundColor: 'transparent', borderWidth: 1, borderColor: colors.purple },
-    buttonText: { fontSize: 16, fontWeight: '600', color: '#ffffff' },
-    whyBox: {
-      backgroundColor: colors.surface,
-      borderLeftWidth: 3,
-      borderLeftColor: colors.error,
-      borderRadius: 8,
-      padding: 12,
-    },
-    whyText: { fontSize: 14, color: colors.textSecondary, lineHeight: 20 },
+    chipText: { fontSize: 14, fontWeight: '500', color: colors.textPrimary },
+    footer: { paddingHorizontal: 20, paddingTop: 12, paddingBottom: 12, backgroundColor: colors.surface, borderTopWidth: 1, borderTopColor: colors.border },
     actions: { flexDirection: 'row', gap: 12 },
+    button: { flex: 1, backgroundColor: SIGN.blue, borderRadius: 14, paddingVertical: 15, alignItems: 'center' },
+    buttonDisabled: { backgroundColor: colors.textDisabled },
+    buttonSecondary: { backgroundColor: 'transparent', borderWidth: 2, borderColor: SIGN.blue },
+    buttonText: { fontSize: 16, fontWeight: '700', color: '#FFFFFF' },
   });
 }

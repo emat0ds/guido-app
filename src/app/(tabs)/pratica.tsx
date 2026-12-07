@@ -1,17 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ScrollView, View, Text, StyleSheet, SafeAreaView, TouchableOpacity } from 'react-native';
+import { ScrollView, View, Text, StyleSheet, SafeAreaView } from 'react-native';
 import { useRouter } from 'expo-router';
-import { spacing } from '@/constants/theme';
+import { spacing, DISPLAY_FONT, SIGN } from '@/constants/theme';
 import { useTheme } from '@/contexts/ThemeContext';
 import { GuidoBubble } from '@/components/GuidoBubble';
+import { SignCard, SquareSign, TriangleSign } from '@/components/Sign';
 import { ORDER_EXERCISES, getOrderResults, StoredOrderResult } from '@/lib/pratica';
 import type { TabScreenProps } from './_layout';
-
-const COMING_SOON = [
-  { title: 'Simulatore di parcheggio', sub: 'In parallelo, a pettine e a spina, con specchietti e punti di riferimento', emoji: '🅿️' },
-  { title: 'Scenari dal posto di guida', sub: 'Incroci, rotonde e immissioni: cosa fai adesso?', emoji: '🛣️' },
-  { title: 'Le mie guide', sub: 'Registra le guide con mamma, papà o l\'istruttore e rivedi gli errori', emoji: '📍' },
-];
 
 export default function PraticaScreen({ refreshKey }: TabScreenProps) {
   const router = useRouter();
@@ -32,56 +27,77 @@ export default function PraticaScreen({ refreshKey }: TabScreenProps) {
         <Text style={styles.sectionLabel}>PRIMA DI PARTIRE</Text>
         {ORDER_EXERCISES.map((ex) => {
           const r = results[ex.id];
-          const status = r?.perfect ? '✓ Completato' : r ? `${r.best}/${r.total} regole rispettate` : 'Da fare';
+          const done = !!r?.perfect;
           return (
-            <TouchableOpacity
+            <SignCard
               key={ex.id}
-              style={[styles.card, r?.perfect && styles.cardDone]}
-              activeOpacity={0.75}
+              tone={done ? 'blue' : 'white'}
+              style={!done ? { backgroundColor: '#FFFFFF' } : undefined}
+              innerStyle={[{ gap: 6 }, !done && { borderColor: SIGN.blue }]}
               onPress={() => router.push(`/pratica/ordina/${ex.id}` as any)}
+              accessibilityLabel={`${ex.title}, ${done ? 'completato' : 'da fare'}`}
             >
               <View style={styles.cardRow}>
-                <Text style={styles.cardTitle}>{ex.title}</Text>
-                <Text style={[styles.status, r?.perfect && { color: colors.success }]}>{status}</Text>
+                <Text style={[styles.cardTitle, { color: done ? '#FFFFFF' : SIGN.ink }]}>{ex.title}</Text>
+                {done ? (
+                  <View style={[styles.tag, { backgroundColor: SIGN.green, borderColor: '#FFFFFF' }]}>
+                    <Text style={[styles.tagText, { color: '#FFFFFF' }]}>Fatto ✓</Text>
+                  </View>
+                ) : (
+                  <View style={[styles.tag, { backgroundColor: SIGN.yellow, borderColor: SIGN.ink }]}>
+                    <Text style={styles.tagText}>{r ? `${r.best}/${r.total}` : 'Da fare'}</Text>
+                  </View>
+                )}
               </View>
-              <Text style={styles.cardSub}>{ex.subtitle}</Text>
-              <Text style={styles.cardCta}>Metti in ordine →</Text>
-            </TouchableOpacity>
+              <Text style={[styles.cardSub, { color: done ? '#DCE6FA' : colors.textMuted }]}>{ex.subtitle}</Text>
+              <Text style={[styles.cardCta, { color: done ? '#FFFFFF' : SIGN.blue }]}>{done ? 'Rifallo →' : 'Metti in ordine →'}</Text>
+            </SignCard>
           );
         })}
 
         <Text style={styles.sectionLabel}>IN ARRIVO</Text>
-        {COMING_SOON.map((c) => (
-          <View key={c.title} style={[styles.card, styles.cardSoon]}>
-            <Text style={styles.cardTitle}>{c.emoji}  {c.title}</Text>
-            <Text style={styles.cardSub}>{c.sub}</Text>
-          </View>
-        ))}
+        <SoonRow styles={styles} sign={<SquareSign glyph="P" />} title="Simulatore di parcheggio" sub="In parallelo, a pettine, a spina" />
+        <SoonRow styles={styles} sign={<TriangleSign mark="cross" />} title="Scenari dal posto di guida" sub="Incroci, rotonde, immissioni" />
+        <SoonRow styles={styles} sign={<SquareSign glyph="route" color={SIGN.green} />} title="Le mie guide" sub="Registra la guida e rivedi gli errori" />
       </ScrollView>
     </SafeAreaView>
+  );
+}
+
+function SoonRow({ styles, sign, title, sub }: { styles: any; sign: React.ReactNode; title: string; sub: string }) {
+  return (
+    <View style={styles.soonRow}>
+      {sign}
+      <View style={{ flex: 1, gap: 2 }}>
+        <Text style={styles.soonTitle}>{title}</Text>
+        <Text style={styles.soonSub}>{sub}</Text>
+      </View>
+      <View style={styles.soonTag}>
+        <Text style={styles.soonTagText}>Presto</Text>
+      </View>
+    </View>
   );
 }
 
 function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
   return StyleSheet.create({
     safeArea: { flex: 1, backgroundColor: colors.bg },
-    content: { paddingHorizontal: 20, paddingTop: spacing.lg, paddingBottom: spacing.xl, gap: 16 },
-    title: { fontSize: 26, fontWeight: '500', color: colors.textPrimary, lineHeight: 32 },
-    sectionLabel: { fontSize: 11, fontWeight: '500', color: colors.textDim, letterSpacing: 0.8, marginTop: 4 },
-    card: {
-      backgroundColor: colors.surface,
-      borderWidth: 1,
-      borderColor: colors.border,
-      borderRadius: 14,
-      padding: spacing.lg,
-      gap: 6,
-    },
-    cardDone: { borderColor: colors.success },
-    cardSoon: { opacity: 0.5 },
+    content: { paddingHorizontal: 20, paddingTop: spacing.lg, paddingBottom: spacing.xl, gap: 14 },
+    title: { fontFamily: DISPLAY_FONT, fontSize: 32, color: colors.textPrimary, lineHeight: 38 },
+    sectionLabel: { fontSize: 12, fontWeight: '600', color: colors.textMuted, letterSpacing: 0.8, marginTop: 4 },
     cardRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
-    cardTitle: { fontSize: 16, fontWeight: '500', color: colors.textSecondary, flexShrink: 1 },
-    cardSub: { fontSize: 12, color: colors.textMuted, lineHeight: 17 },
-    cardCta: { fontSize: 12, color: colors.purple, marginTop: 2 },
-    status: { fontSize: 11, color: colors.textDim },
+    cardTitle: { fontFamily: DISPLAY_FONT, fontSize: 19, lineHeight: 23, flexShrink: 1 },
+    cardSub: { fontSize: 13 },
+    cardCta: { fontSize: 14, fontWeight: '700', marginTop: 2 },
+    tag: { borderWidth: 1.5, borderRadius: 6, paddingHorizontal: 8, paddingVertical: 3 },
+    tagText: { fontSize: 12, fontWeight: '700', color: SIGN.ink },
+    soonRow: {
+      flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: colors.surface,
+      borderRadius: 16, paddingVertical: 12, paddingHorizontal: 14,
+    },
+    soonTitle: { fontSize: 15, fontWeight: '600', color: colors.textPrimary },
+    soonSub: { fontSize: 13, color: colors.textMuted },
+    soonTag: { backgroundColor: SIGN.yellow, borderRadius: 5, paddingHorizontal: 7, paddingVertical: 3 },
+    soonTagText: { fontSize: 11, fontWeight: '700', color: SIGN.ink },
   });
 }

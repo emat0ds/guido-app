@@ -1,30 +1,10 @@
 import { createContext, useContext, useState, useEffect, useMemo, useCallback, ReactNode } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { colors as darkColors, type AppColors } from '@/constants/theme';
+import { colors as baseColors, darkColors, type AppColors } from '@/constants/theme';
 
 const THEME_KEY = 'app_theme';
 
-export const lightColors: AppColors = {
-  bg: '#f2f2f7',
-  surface: '#ffffff',
-  surfaceAlt: '#f7f7fb',
-  surfaceDone: '#f0f9f0',
-  border: '#e0e0ea',
-  purple: '#5b3fff',
-  purpleLight: '#4428cc',
-  purpleDim: '#ede9ff',
-  success: '#2e7d32',
-  successDim: '#f0fff4',
-  successBorder: '#c6f6d5',
-  error: '#c62828',
-  errorDim: '#fff5f5',
-  errorBorder: '#fed7d7',
-  textPrimary: '#111111',
-  textSecondary: '#222233',
-  textMuted: '#6b7280',
-  textDim: '#9ca3af',
-  textDisabled: '#d1d5db',
-};
+export const lightColors: AppColors = baseColors;
 
 interface ThemeContextValue {
   isDark: boolean;
@@ -33,17 +13,18 @@ interface ThemeContextValue {
 }
 
 const ThemeContext = createContext<ThemeContextValue>({
-  isDark: true,
-  colors: darkColors,
+  isDark: false,
+  colors: baseColors,
   toggleTheme: () => {},
 });
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
-  const [isDark, setIsDark] = useState(true);
+  const [isDark, setIsDark] = useState(false);
 
   useEffect(() => {
     AsyncStorage.getItem(THEME_KEY).then((val) => {
-      if (val === 'light') setIsDark(false);
+      // Dalla 3.0 il tema chiaro è il predefinito: scuro solo se scelto esplicitamente.
+      if (val === 'dark') setIsDark(true);
     });
   }, []);
 

@@ -11,6 +11,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFocusEffect } from 'expo-router';
 import { useTheme } from '@/contexts/ThemeContext';
+import { IconChecklist, IconWheel, IconChart, IconUser } from '@/components/Sign';
 
 import HomeScreen from './index';
 import PraticaScreen from './pratica';
@@ -21,11 +22,11 @@ const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 export type TabScreenProps = { refreshKey?: number };
 
-const TAB_DEFINITIONS: { key: string; label: string; component: React.ComponentType<TabScreenProps> }[] = [
-  { key: 'teoria', label: 'Teoria', component: HomeScreen },
-  { key: 'pratica', label: 'Pratica', component: PraticaScreen },
-  { key: 'progressi', label: 'Progressi', component: ProgressiScreen },
-  { key: 'profilo', label: 'Profilo', component: ProfiloScreen },
+const TAB_DEFINITIONS: { key: string; label: string; icon: typeof IconChecklist; component: React.ComponentType<TabScreenProps> }[] = [
+  { key: 'teoria', label: 'Teoria', icon: IconChecklist, component: HomeScreen },
+  { key: 'pratica', label: 'Pratica', icon: IconWheel, component: PraticaScreen },
+  { key: 'progressi', label: 'Progressi', icon: IconChart, component: ProgressiScreen },
+  { key: 'profilo', label: 'Profilo', icon: IconUser, component: ProfiloScreen },
 ];
 
 export default function TabsLayout() {
@@ -62,7 +63,7 @@ export default function TabsLayout() {
       backgroundColor: colors.surface,
       borderTopColor: colors.border,
       paddingBottom: insets.bottom,
-      height: 56 + insets.bottom,
+      height: 68 + insets.bottom,
     }),
     [colors, insets.bottom]
   );
@@ -95,23 +96,33 @@ export default function TabsLayout() {
         style={{ flex: 1 }}
       />
       <View style={[styles.tabBar, tabBarStyle]}>
-        {TAB_DEFINITIONS.map((tab, index) => (
-          <TouchableOpacity
-            key={tab.key}
-            style={styles.tabItem}
-            onPress={() => goToTab(index)}
-            activeOpacity={0.7}
-          >
-            <Text
-              style={[
-                styles.tabLabel,
-                { color: activeTab === index ? colors.purple : '#666666' },
-              ]}
+        {TAB_DEFINITIONS.map((tab, index) => {
+          const active = activeTab === index;
+          const Icon = tab.icon;
+          return (
+            <TouchableOpacity
+              key={tab.key}
+              style={styles.tabItem}
+              onPress={() => goToTab(index)}
+              activeOpacity={0.7}
+              accessibilityRole="tab"
+              accessibilityState={{ selected: active }}
+              accessibilityLabel={tab.label}
             >
-              {tab.label}
-            </Text>
-          </TouchableOpacity>
-        ))}
+              <View style={[styles.pill, active && { backgroundColor: colors.purple }]}>
+                <Icon size={22} color={active ? '#FFFFFF' : colors.textMuted} />
+              </View>
+              <Text
+                style={[
+                  styles.tabLabel,
+                  { color: active ? colors.purple : colors.textMuted, fontWeight: active ? '700' : '500' },
+                ]}
+              >
+                {tab.label}
+              </Text>
+            </TouchableOpacity>
+          );
+        })}
       </View>
     </View>
   );
@@ -127,10 +138,14 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: 'center',
     justifyContent: 'flex-start',
+    gap: 4,
+  },
+  pill: {
+    paddingHorizontal: 18,
+    paddingVertical: 4,
+    borderRadius: 999,
   },
   tabLabel: {
     fontSize: 12,
-    fontWeight: '500',
-    marginBottom: 4,
   },
 });

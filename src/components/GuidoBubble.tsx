@@ -1,19 +1,25 @@
 import React, { useEffect } from 'react';
 import { View, Text, StyleSheet } from 'react-native';
-import Animated, {
-  useSharedValue,
-  withTiming,
-  useAnimatedStyle,
-} from 'react-native-reanimated';
-import { spacing } from '@/constants/theme';
+import Animated, { useSharedValue, withTiming, useAnimatedStyle } from 'react-native-reanimated';
+import { SIGN, DISPLAY_FONT } from '@/constants/theme';
 import { useTheme } from '@/contexts/ThemeContext';
 
 interface GuidoBubbleProps {
   text: string;
   variant?: 'default' | 'success' | 'error';
+  size?: 'normal' | 'small';
 }
 
-export function GuidoBubble({ text, variant = 'default' }: GuidoBubbleProps) {
+// Guido parla: avatar tondo blu (come un segnale d'obbligo) + fumetto.
+export function GuidoAvatar({ size = 40 }: { size?: number }) {
+  return (
+    <View style={[styles.avatar, { width: size, height: size, borderRadius: size / 2, borderWidth: Math.max(2, size * 0.075) }]}>
+      <Text style={[styles.letter, { fontSize: size * 0.46 }]}>G</Text>
+    </View>
+  );
+}
+
+export function GuidoBubble({ text, variant = 'default', size = 'normal' }: GuidoBubbleProps) {
   const { colors } = useTheme();
   const opacityValue = useSharedValue(0);
   const translateYValue = useSharedValue(10);
@@ -29,24 +35,22 @@ export function GuidoBubble({ text, variant = 'default' }: GuidoBubbleProps) {
   }));
 
   let bgColor = colors.surface;
-  let accentColor = colors.purpleLight;
-
+  let borderColor = 'transparent';
   if (variant === 'success') {
     bgColor = colors.successDim;
-    accentColor = colors.success;
+    borderColor = colors.successBorder;
   } else if (variant === 'error') {
     bgColor = colors.errorDim;
-    accentColor = colors.error;
+    borderColor = colors.errorBorder;
   }
+  const small = size === 'small';
 
   return (
     <Animated.View style={[animatedStyle, styles.wrapper]}>
       <View style={styles.container}>
-        <View style={[styles.avatar, { backgroundColor: colors.purpleDim }]}>
-          <Text style={styles.letter}>G</Text>
-        </View>
-        <View style={[styles.bubble, { backgroundColor: bgColor }]}>
-          <Text style={[styles.text, { color: colors.textMuted }]}>{text}</Text>
+        <GuidoAvatar size={small ? 36 : 40} />
+        <View style={[styles.bubble, { backgroundColor: bgColor, borderColor }]}>
+          <Text style={[styles.text, { color: colors.textPrimary, fontSize: small ? 14 : 15 }]}>{text}</Text>
         </View>
       </View>
     </Animated.View>
@@ -54,37 +58,34 @@ export function GuidoBubble({ text, variant = 'default' }: GuidoBubbleProps) {
 }
 
 const styles = StyleSheet.create({
-  wrapper: {
-    alignSelf: 'stretch',
-  },
-  container: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    gap: spacing.sm,
-  },
+  wrapper: { alignSelf: 'stretch' },
+  container: { flexDirection: 'row', alignItems: 'flex-start', gap: 10 },
   avatar: {
-    width: 32,
-    height: 32,
-    borderRadius: 16,
-    borderWidth: 1,
-    borderColor: '#3d2fff33',
+    backgroundColor: SIGN.blue,
+    borderColor: '#FFFFFF',
     justifyContent: 'center',
     alignItems: 'center',
     flexShrink: 0,
+    shadowColor: SIGN.blue,
+    shadowOpacity: 1,
+    shadowRadius: 0.5,
+    shadowOffset: { width: 0, height: 0 },
   },
-  letter: {
-    fontSize: 13,
-    fontWeight: '500',
-    color: '#7c6fff',
-  },
+  letter: { fontFamily: DISPLAY_FONT, color: '#FFFFFF' },
   bubble: {
     flex: 1,
-    borderRadius: 12,
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.sm,
+    borderWidth: 1,
+    borderTopLeftRadius: 4,
+    borderTopRightRadius: 16,
+    borderBottomLeftRadius: 16,
+    borderBottomRightRadius: 16,
+    paddingHorizontal: 14,
+    paddingVertical: 11,
+    shadowColor: '#14171F',
+    shadowOpacity: 0.06,
+    shadowRadius: 2,
+    shadowOffset: { width: 0, height: 1 },
+    elevation: 1,
   },
-  text: {
-    fontSize: 12,
-    lineHeight: 20,
-  },
+  text: { lineHeight: 21 },
 });

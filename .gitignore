@@ -47,5 +47,5 @@ data/foto/
 data/*.pdf
 
 # anteprima web locale
-.web-preview/
-.web-preview.tgz
+.web-preview*/
+.web-preview*.tgz

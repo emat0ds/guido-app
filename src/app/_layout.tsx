@@ -1,5 +1,6 @@
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
+import { useFonts, TitilliumWeb_600SemiBold, TitilliumWeb_700Bold } from '@expo-google-fonts/titillium-web';
 import { useEffect } from 'react';
 import { useOnboarding } from '@/hooks/useOnboarding';
 import { requestNotificationPermissions, setupDailyReminder } from '@/lib/notifications';
@@ -15,14 +16,17 @@ SplashScreen.preventAutoHideAsync();
 function ThemedStack() {
   const { colors } = useTheme();
   const { isOnboardingComplete, loading } = useOnboarding();
+  const [fontsLoaded, fontError] = useFonts({ TitilliumWeb_600SemiBold, TitilliumWeb_700Bold });
+  // Se il font non si carica si parte lo stesso con il font di sistema.
+  const ready = !loading && (fontsLoaded || !!fontError);
 
   useEffect(() => {
-    if (!loading) {
+    if (ready) {
       SplashScreen.hideAsync();
     }
-  }, [loading]);
+  }, [ready]);
 
-  if (loading) {
+  if (!ready) {
     return null;
   }
 
