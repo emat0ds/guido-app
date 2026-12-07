@@ -25,7 +25,7 @@ export function ProgressRing({ percentage, size = 80 }: ProgressRingProps) {
       <View style={{
         position: 'absolute',
         width: size, height: size, borderRadius: halfSize,
-        backgroundColor: '#2a2a35',
+        backgroundColor: '#E3E7EE',
       }} />
 
       {/* Right half arc (0%–50%) */}

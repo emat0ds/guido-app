@@ -19,7 +19,9 @@ import type { Question } from '@/lib/questions';
 function formatGuido(explanation: string | undefined, isCorrect: boolean): string {
   const cleaned = (explanation || '').replace(/^(vero|falso)[.\s,:]+/i, '').trim();
   const prefix = isCorrect ? 'Esatto.' : 'Attenzione.';
-  return cleaned ? `${prefix} ${cleaned}` : prefix;
+  // Dopo aver tolto "Vero,"/"Falso," la frase deve ripartire con la maiuscola.
+  const sentence = cleaned ? cleaned.charAt(0).toUpperCase() + cleaned.slice(1) : '';
+  return sentence ? `${prefix} ${sentence}` : prefix;
 }
 
 export default function EsameRevisione() {

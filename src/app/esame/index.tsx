@@ -10,7 +10,7 @@ import {
   ActivityIndicator,
 } from 'react-native';
 import { useRouter } from 'expo-router';
-import { spacing } from '@/constants/theme';
+import { spacing, DISPLAY_FONT } from '@/constants/theme';
 import { useTheme } from '@/contexts/ThemeContext';
 import { buildExamSession } from '@/lib/exam';
 import { saveExamSession } from '@/lib/storage';
@@ -157,7 +157,7 @@ export default function EsameScreen() {
             disabled={starting}
           >
             {starting ? (
-              <ActivityIndicator size="small" color={colors.textPrimary} />
+              <ActivityIndicator size="small" color="#FFFFFF" />
             ) : (
               <Text style={styles.primaryButtonText}>
                 {canStartFree && !premium ? 'Inizia esame gratuito' : 'Inizia esame'}
@@ -178,7 +178,7 @@ export default function EsameScreen() {
               disabled={purchasing}
             >
               {purchasing ? (
-                <ActivityIndicator size="small" color={colors.textPrimary} />
+                <ActivityIndicator size="small" color="#FFFFFF" />
               ) : (
                 <Text style={styles.primaryButtonText}>
                   {productPrice ? `Acquista — ${productPrice}` : 'Acquista'}
@@ -236,8 +236,8 @@ function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
       color: colors.purple,
     },
     title: {
-      fontSize: 26,
-      fontWeight: '500',
+      fontFamily: DISPLAY_FONT,
+      fontSize: 30,
       color: colors.textPrimary,
     },
     subtitle: {
@@ -298,7 +298,7 @@ function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
       opacity: 0.6,
     },
     primaryButtonText: {
-      color: colors.textPrimary,
+      color: '#FFFFFF',
       fontSize: 15,
       fontWeight: '600',
     },

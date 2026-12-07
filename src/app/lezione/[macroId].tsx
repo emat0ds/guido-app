@@ -52,7 +52,9 @@ function formatGuido(explanation: string | undefined, isCorrect: boolean): strin
     .replace(/^(vero|falso|esatto|corretto|attenzione|sbagliato)[.\s,:!]+/i, '')
     .trim();
   const prefix = isCorrect ? 'Esatto.' : 'Attenzione.';
-  return cleaned ? `${prefix} ${cleaned}` : prefix;
+  // Dopo aver tolto "Vero,"/"Falso," la frase deve ripartire con la maiuscola.
+  const sentence = cleaned ? cleaned.charAt(0).toUpperCase() + cleaned.slice(1) : '';
+  return sentence ? `${prefix} ${sentence}` : prefix;
 }
 
 export default function LezioneScreen() {
@@ -457,7 +459,7 @@ export default function LezioneScreen() {
                     disabled={loadingGuido}
                   >
                     {loadingGuido ? (
-                      <ActivityIndicator size="small" color="#7c6fff" />
+                      <ActivityIndicator size="small" color="#0A4DA2" />
                     ) : (
                       <Text style={styles.guidoButtonText}>
                         💬 Chiedi a Guido{hasPremium ? ` (${guidoRequests})` : ' ✨'}
@@ -546,13 +548,13 @@ function getStyles(colors: AppColors) { return StyleSheet.create({
     alignItems: 'center',
   },
   nextButtonText: {
-    color: colors.textPrimary,
+    color: '#FFFFFF',
     fontSize: 14,
     fontWeight: '600',
   },
   guidoButton: {
     borderWidth: 1,
-    borderColor: '#3d2fff44',
+    borderColor: '#0A4DA244',
     borderRadius: 8,
     paddingVertical: 8,
     paddingHorizontal: spacing.md,
@@ -561,7 +563,7 @@ function getStyles(colors: AppColors) { return StyleSheet.create({
   },
   guidoButtonText: {
     fontSize: 12,
-    color: '#7c6fff',
+    color: '#0A4DA2',
     fontWeight: '500',
   },
   reportLink: {

@@ -237,7 +237,7 @@ export default function EsameSessione() {
           disabled={submitting}
         >
           {submitting ? (
-            <ActivityIndicator size="small" color={colors.textPrimary} />
+            <ActivityIndicator size="small" color="#FFFFFF" />
           ) : (
             <Text style={styles.submitButtonText}>Consegna esame</Text>
           )}
@@ -390,7 +390,7 @@ const styles = StyleSheet.create({
     opacity: 0.6,
   },
   submitButtonText: {
-    color: colors.textPrimary,
+    color: '#FFFFFF',
     fontSize: 15,
     fontWeight: '600',
   },

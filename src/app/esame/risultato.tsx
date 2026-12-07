@@ -279,7 +279,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   reviewButtonText: {
-    color: colors.textPrimary,
+    color: '#FFFFFF',
     fontSize: 15,
     fontWeight: '600',
   },

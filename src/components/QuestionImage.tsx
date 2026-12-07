@@ -158,8 +158,10 @@ const styles = StyleSheet.create({
   },
   // Thumbnail
   container: {
-    backgroundColor: '#141417',
+    backgroundColor: '#FFFFFF',
     borderRadius: 10,
+    borderWidth: 1,
+    borderColor: '#E3E7EE',
     padding: 12,
     marginVertical: 8,
     justifyContent: 'center',
