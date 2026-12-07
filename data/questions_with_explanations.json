@@ -11580,7 +11580,7 @@
     "answer": true,
     "img": "/img_sign/31.png",
     "difficulty": "medium",
-    "explanation": "VERO perché il segnale di attraversamento pedoni richiede cautela verso chiunque si accosti alla carreggiata, anche se ancora fuori da essa."
+    "explanation": "Vero. Il pietrisco può essere schizzato via dalle ruote e colpire chi sta a bordo strada: con questo segnale bisogna fare attenzione anche ai pedoni fuori dalla carreggiata."
   },
   {
     "id": 1053,
@@ -11668,7 +11668,7 @@
     "answer": false,
     "img": "/img_sign/31.png",
     "difficulty": "easy",
-    "explanation": "Il segnale di caduta massi è un segnale di pericolo (triangolo rosso), non di prescrizione (forma circolare). I segnali di prescrizione impongono obblighi o divieti, questo solo avverte di un rischio."
+    "explanation": "Falso. È un segnale di pericolo (triangolo bianco con bordo rosso, qui il materiale instabile sulla strada), non di prescrizione. I segnali di prescrizione impongono obblighi, divieti o precedenze."
   },
   {
     "id": 1061,
@@ -11679,7 +11679,7 @@
     "answer": false,
     "img": "/img_sign/31.png",
     "difficulty": "easy",
-    "explanation": "Il segnale non preannuncia frane generiche, ma specificamente la caduta di massi. Sono due pericoli diversi con segnali diversi."
+    "explanation": "Falso. Il segnale avvisa di pietrisco e materiale instabile sulla strada, che i veicoli possono scagliare. La frana o la caduta di massi hanno un segnale diverso, con i sassi che cadono dal pendio."
   },
   {
     "id": 1062,
@@ -11701,7 +11701,7 @@
     "answer": false,
     "img": "/img_sign/31.png",
     "difficulty": "easy",
-    "explanation": "Le banchine cedevoli hanno un segnale specifico diverso. Questo segnale raffigura il pericolo di caduta di massi, non cedimenti laterali."
+    "explanation": "Falso. Il segnale avvisa di pietrisco e materiale instabile sulla carreggiata. Le banchine cedevoli hanno un segnale diverso."
   },
   {
     "id": 1064,
@@ -11712,7 +11712,7 @@
     "answer": false,
     "img": "/img_sign/31.png",
     "difficulty": "easy",
-    "explanation": "Attenzione al trabocchetto: dice 'ove esiste il pericolo', ma il segnale preannuncia il pericolo in generale, non indica che il pericolo esiste già o è localizzato in un tratto specifico."
+    "explanation": "Falso. Il segnale mostra un'auto che scaglia pietrisco: avvisa di materiale instabile sulla strada. La caduta di massi ha un segnale diverso, con i sassi che cadono dal pendio."
   },
   {
     "id": 1065,
@@ -11723,7 +11723,7 @@
     "answer": false,
     "img": "/img_sign/31.png",
     "difficulty": "easy",
-    "explanation": "Il segnale preannuncia un pericolo naturale (massi), non impone l'obbligo tecnico di equipaggiamento come le catene."
+    "explanation": "Falso. È un segnale di pericolo per il pietrisco sulla strada, non impone di montare le catene da neve."
   },
   {
     "id": 1066,
