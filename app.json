@@ -49,7 +49,15 @@
           "iosDisplayInForeground": true
         }
       ],
-      "expo-image"
+      "expo-image",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Guido usa la foto solo per la tua patente di Guido. Resta sul telefono e non viene inviata a nessuno.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,

@@ -10,6 +10,7 @@ import {
   Switch,
   TextInput,
   Alert,
+  Image,
 } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import Constants from 'expo-constants';
@@ -19,6 +20,7 @@ import { useTheme } from '@/contexts/ThemeContext';
 import { useUserProgress } from '@/hooks/useUserProgress';
 import { clearAllProgress, saveUserName } from '@/lib/storage';
 import { IconCheck } from '@/components/Sign';
+import { getProfilePhoto, pickProfilePhoto, removeProfilePhoto } from '@/lib/photo';
 
 const CHECKLIST_KEY = 'patente_checklist';
 
@@ -46,6 +48,23 @@ export default function ProfiloScreen() {
   const [checklist, setChecklist] = useState<boolean[]>(Array(CHECKLIST_ITEMS.length).fill(false));
   const [editing, setEditing] = useState(false);
   const [nameDraft, setNameDraft] = useState('');
+  const [photo, setPhoto] = useState<string | null>(null);
+
+  useEffect(() => {
+    getProfilePhoto().then(setPhoto);
+  }, []);
+
+  const onAvatarPress = () => {
+    if (!photo) {
+      pickProfilePhoto().then((uri) => uri && setPhoto(uri));
+      return;
+    }
+    Alert.alert('La tua foto', undefined, [
+      { text: 'Cambia foto', onPress: () => pickProfilePhoto().then((uri) => uri && setPhoto(uri)) },
+      { text: 'Togli foto', style: 'destructive', onPress: () => removeProfilePhoto().then(() => setPhoto(null)) },
+      { text: 'Annulla', style: 'cancel' },
+    ]);
+  };
 
   useEffect(() => {
     AsyncStorage.getItem(CHECKLIST_KEY).then((data) => {
@@ -117,13 +136,24 @@ export default function ProfiloScreen() {
 
         <View style={styles.card}>
           <View style={styles.profileRow}>
-            <View style={styles.diamondWrap} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
-              <Svg width={60} height={60} viewBox="0 0 60 60" style={StyleSheet.absoluteFill}>
-                <Rect x="12" y="12" width="36" height="36" rx="4" transform="rotate(45 30 30)" fill={SIGN.yellow} stroke="#FFFFFF" strokeWidth={4} />
-                <Rect x="12" y="12" width="36" height="36" rx="4" transform="rotate(45 30 30)" fill="none" stroke={SIGN.ink} strokeWidth={1.5} />
-              </Svg>
-              <Text style={styles.diamondText}>{userName ? initials(userName) : '?'}</Text>
-            </View>
+            <TouchableOpacity
+              onPress={onAvatarPress}
+              activeOpacity={0.8}
+              accessibilityRole="button"
+              accessibilityLabel={photo ? 'Cambia o togli la foto' : 'Aggiungi una foto'}
+            >
+              {photo ? (
+                <Image source={{ uri: photo }} style={styles.photo} />
+              ) : (
+                <View style={styles.diamondWrap}>
+                  <Svg width={60} height={60} viewBox="0 0 60 60" style={StyleSheet.absoluteFill}>
+                    <Rect x="12" y="12" width="36" height="36" rx="4" transform="rotate(45 30 30)" fill={SIGN.yellow} stroke="#FFFFFF" strokeWidth={4} />
+                    <Rect x="12" y="12" width="36" height="36" rx="4" transform="rotate(45 30 30)" fill="none" stroke={SIGN.ink} strokeWidth={1.5} />
+                  </Svg>
+                  <Text style={styles.diamondText}>{userName ? initials(userName) : '?'}</Text>
+                </View>
+              )}
+            </TouchableOpacity>
             {editing ? (
               <View style={{ flex: 1, gap: 8 }}>
                 <TextInput
@@ -233,6 +263,7 @@ function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
     card0: { backgroundColor: colors.surface, borderRadius: 16, overflow: 'hidden' },
     profileRow: { flexDirection: 'row', alignItems: 'center', gap: 14 },
     diamondWrap: { width: 60, height: 60, alignItems: 'center', justifyContent: 'center' },
+    photo: { width: 60, height: 60, borderRadius: 30, borderWidth: 3, borderColor: SIGN.yellow },
     diamondText: { fontFamily: DISPLAY_FONT, fontSize: 18, color: SIGN.ink },
     name: { fontFamily: DISPLAY_FONT, fontSize: 22, color: colors.textPrimary, lineHeight: 26 },
     sub: { fontSize: 13, color: colors.textMuted },

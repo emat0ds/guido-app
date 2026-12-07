@@ -9,6 +9,7 @@ import {
   KeyboardAvoidingView,
   Platform,
   ScrollView,
+  Image,
 } from 'react-native';
 import { useRouter } from 'expo-router';
 import Svg, { Circle, Path } from 'react-native-svg';
@@ -16,6 +17,7 @@ import { useOnboarding } from '@/hooks/useOnboarding';
 import { saveUserName, getUserName } from '@/lib/storage';
 import { DISPLAY_FONT, SIGN } from '@/constants/theme';
 import { GuidoAvatar, GuidoBubble } from '@/components/GuidoBubble';
+import { getProfilePhoto, pickProfilePhoto } from '@/lib/photo';
 
 const BG = '#F3F4F6';
 
@@ -25,12 +27,19 @@ export default function OnboardingScreen() {
 
   const [currentScreen, setCurrentScreen] = useState(0);
   const [userName, setUserName] = useState('');
+  const [photo, setPhoto] = useState<string | null>(null);
 
   useEffect(() => {
     getUserName().then((saved) => {
       if (saved) setUserName(saved);
     });
+    getProfilePhoto().then(setPhoto);
   }, []);
+
+  const pickPhoto = async () => {
+    const uri = await pickProfilePhoto();
+    if (uri) setPhoto(uri);
+  };
 
   const goNext = async () => {
     if (currentScreen < 2) {
@@ -50,7 +59,7 @@ export default function OnboardingScreen() {
     <SafeAreaView style={[styles.root, currentScreen === 0 && { backgroundColor: SIGN.blue }]}>
       {currentScreen === 0 && <WelcomeScreen onNext={goNext} />}
       {currentScreen === 1 && (
-        <LicenceScreen userName={userName} onUserNameChange={setUserName} onNext={saveAndNext} onSkip={goNext} />
+        <LicenceScreen userName={userName} onUserNameChange={setUserName} onNext={saveAndNext} onSkip={goNext} photo={photo} onPickPhoto={pickPhoto} />
       )}
       {currentScreen === 2 && <HowItWorksScreen onNext={goNext} />}
     </SafeAreaView>
@@ -94,11 +103,15 @@ function LicenceScreen({
   onUserNameChange,
   onNext,
   onSkip,
+  photo,
+  onPickPhoto,
 }: {
   userName: string;
   onUserNameChange: (v: string) => void;
   onNext: () => void;
   onSkip: () => void;
+  photo: string | null;
+  onPickPhoto: () => void;
 }) {
   const canAdvance = userName.trim().length > 0;
   return (
@@ -121,13 +134,25 @@ function LicenceScreen({
           </View>
 
           <View style={{ flexDirection: 'row', gap: 14 }}>
-            <View style={styles.photo}>
-              <Svg width={40} height={46} viewBox="0 0 44 50">
-                <Circle cx="22" cy="17" r="10" fill="#D9A3B4" />
-                <Path d="M4 50c2-12 9-17 18-17s16 5 18 17z" fill="#D9A3B4" />
-              </Svg>
-              <Text style={styles.photoText}>la tua foto</Text>
-            </View>
+            <TouchableOpacity
+              style={[styles.photo, photo && styles.photoFilled]}
+              onPress={onPickPhoto}
+              activeOpacity={0.8}
+              accessibilityRole="button"
+              accessibilityLabel={photo ? 'Cambia la foto' : 'Aggiungi una foto'}
+            >
+              {photo ? (
+                <Image source={{ uri: photo }} style={styles.photoImg} />
+              ) : (
+                <>
+                  <Svg width={40} height={46} viewBox="0 0 44 50">
+                    <Circle cx="22" cy="17" r="10" fill="#D9A3B4" />
+                    <Path d="M4 50c2-12 9-17 18-17s16 5 18 17z" fill="#D9A3B4" />
+                  </Svg>
+                  <Text style={styles.photoText}>+ la tua foto</Text>
+                </>
+              )}
+            </TouchableOpacity>
             <View style={{ flex: 1, gap: 7, minWidth: 0 }}>
               <Text style={styles.field}>1. NOME</Text>
               <TextInput
@@ -162,7 +187,7 @@ function LicenceScreen({
           </View>
         </View>
 
-        <Text style={styles.note}>Ogni argomento che completi è un passo verso la patente vera.</Text>
+        <Text style={styles.note}>La foto è facoltativa e resta solo sul tuo telefono.</Text>
 
         <View style={{ gap: 8, marginTop: 'auto' }}>
           <TouchableOpacity
@@ -255,7 +280,9 @@ const styles = StyleSheet.create({
     width: 86, height: 108, borderRadius: 8, backgroundColor: 'rgba(255,255,255,0.7)',
     borderWidth: 1.5, borderStyle: 'dashed', borderColor: '#A86A80', alignItems: 'center', justifyContent: 'center', gap: 4,
   },
-  photoText: { fontSize: 11, color: '#5A2A3A' },
+  photoText: { fontSize: 11, fontWeight: '600', color: '#5A2A3A' },
+  photoFilled: { borderStyle: 'solid', borderColor: '#FFFFFF', borderWidth: 2, overflow: 'hidden' },
+  photoImg: { width: '100%', height: '100%' },
   field: { fontSize: 11, fontWeight: '700', color: '#5A2A3A', letterSpacing: 0.4 },
   input: {
     fontSize: 18, fontWeight: '700', color: SIGN.ink, backgroundColor: 'rgba(255,255,255,0.8)',

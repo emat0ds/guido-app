@@ -4,7 +4,10 @@
  * Nessuna chiamata API: tutto calcolato localmente dai dati reali.
  */
 
-const TOTAL_QUESTIONS = 1301;
+import { MACROS } from '@/constants/macros';
+
+// Tutte le domande ministeriali (somma delle macro-aree).
+const TOTAL_QUESTIONS = MACROS.reduce((sum, m) => sum + m.totalQuestions, 0);
 
 export interface GuidoSummaryInput {
   globalAccuracy: number;          // 0-100

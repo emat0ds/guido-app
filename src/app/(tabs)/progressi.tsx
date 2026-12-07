@@ -15,7 +15,14 @@ import { generateGuidoSummary } from '@/lib/guidoSummary';
 import { MACROS } from '@/constants/macros';
 import type { TabScreenProps } from './_layout';
 
-const TOTAL_QUESTIONS = 1301;
+// Tutte le domande ministeriali (somma delle macro-aree, circa 7.100).
+const TOTAL_QUESTIONS = MACROS.reduce((sum, m) => sum + m.totalQuestions, 0);
+
+// Percentuale "onesta" ma mai ferma a 0: appena si risponde a qualcosa si parte da 1%.
+function pctAtLeastOne(part: number, total: number): number {
+  if (part <= 0 || total <= 0) return 0;
+  return Math.max(1, Math.round(Math.min(part / total, 1) * 100));
+}
 
 function calcReadiness(
   totalAnswered: number,
@@ -23,10 +30,15 @@ function calcReadiness(
   streak: number,
   masteredCount: number
 ): number {
+  if (totalAnswered <= 0) return 0;
   const coverage = Math.min((totalAnswered / TOTAL_QUESTIONS) * 100, 100);
   const mastery = Math.min((masteredCount / TOTAL_QUESTIONS) * 100, 100);
   const consistency = Math.min(streak * 5, 100);
-  return Math.round(coverage * 0.35 + globalAccuracy * 0.35 + mastery * 0.2 + consistency * 0.1);
+  // L'accuratezza conta davvero solo dopo un numero sufficiente di risposte:
+  // con 5 risposte giuste su 5 non si è "pronti al 35%".
+  const confidence = Math.min(1, totalAnswered / 300);
+  const score = coverage * 0.35 + globalAccuracy * 0.35 * confidence + mastery * 0.2 + consistency * 0.1 * confidence;
+  return Math.max(1, Math.round(score));
 }
 
 function readinessLabel(score: number): { label: string; color: string } {
@@ -189,7 +201,7 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
             <View style={[styles.greenFill, { width: `${readinessScore}%` }]} />
           </View>
           <Text style={styles.onGreenSmall}>
-            Copertura {Math.round((totalAnswered / TOTAL_QUESTIONS) * 100)}% · Accuratezza {globalAccuracy}% · Dominate {Math.round((masteredCount / TOTAL_QUESTIONS) * 100)}%
+            Copertura {pctAtLeastOne(totalAnswered, TOTAL_QUESTIONS)}% · Accuratezza {globalAccuracy}% · Dominate {pctAtLeastOne(masteredCount, TOTAL_QUESTIONS)}%
           </Text>
         </SignCard>
 
