@@ -45,3 +45,7 @@ example
 .env.local
 data/foto/
 data/*.pdf
+
+# anteprima web locale
+.web-preview/
+.web-preview.tgz

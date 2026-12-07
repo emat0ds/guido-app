@@ -70,6 +70,16 @@ export default function HomeScreen({ refreshKey }: TabScreenProps) {
           </View>
         </View>
 
+        <TouchableOpacity
+          style={styles.examCard}
+          onPress={() => router.push('/esame' as any)}
+          activeOpacity={0.8}
+        >
+          <Text style={styles.examTitle}>Esame simulato</Text>
+          <Text style={styles.examSub}>40 domande, 30 minuti, massimo 4 errori. Come in motorizzazione.</Text>
+          <Text style={styles.examCta}>Mettiti alla prova →</Text>
+        </TouchableOpacity>
+
         {reviewCount > 0 && (
           <TouchableOpacity
             style={styles.reviewBox}
@@ -96,7 +106,7 @@ export default function HomeScreen({ refreshKey }: TabScreenProps) {
           onPress={() => router.push('/lezione/random' as any)}
           activeOpacity={0.75}
         >
-          <Text style={styles.randomTitle}>🎲 Pratica libera</Text>
+          <Text style={styles.randomTitle}>🎲 Quiz casuali</Text>
           <Text style={styles.randomSub}>10 domande casuali da tutte le 7.139</Text>
         </TouchableOpacity>
 
@@ -219,6 +229,28 @@ function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
       fontWeight: '500',
       color: colors.textDim,
       letterSpacing: 0.8,
+      marginTop: 4,
+    },
+    examCard: {
+      backgroundColor: colors.purple,
+      borderRadius: 14,
+      padding: spacing.lg,
+      gap: 4,
+    },
+    examTitle: {
+      fontSize: 17,
+      fontWeight: '600',
+      color: '#ffffff',
+    },
+    examSub: {
+      fontSize: 13,
+      color: 'rgba(255,255,255,0.85)',
+      lineHeight: 18,
+    },
+    examCta: {
+      fontSize: 13,
+      fontWeight: '600',
+      color: '#ffffff',
       marginTop: 4,
     },
     randomCard: {

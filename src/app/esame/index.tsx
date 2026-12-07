@@ -21,9 +21,8 @@ import {
   restorePurchases,
   fetchProductPrice,
 } from '@/lib/iap';
-import type { TabScreenProps } from './_layout';
 
-export default function EsameScreen({ refreshKey }: TabScreenProps) {
+export default function EsameScreen() {
   const router = useRouter();
   const { colors } = useTheme();
   const [premium, setPremiumState] = useState(false);
@@ -47,7 +46,7 @@ export default function EsameScreen({ refreshKey }: TabScreenProps) {
       }
     })();
     return () => { active = false; };
-  }, [refreshKey]);
+  }, []);
 
   const canStartFree = examCount === 0;
   const canStart = premium || canStartFree;
@@ -119,6 +118,9 @@ export default function EsameScreen({ refreshKey }: TabScreenProps) {
   return (
     <SafeAreaView style={styles.safeArea}>
       <ScrollView contentContainerStyle={styles.content}>
+        <TouchableOpacity onPress={() => router.back()} hitSlop={12}>
+          <Text style={styles.backLink}>← Indietro</Text>
+        </TouchableOpacity>
         <Text style={styles.title}>Esame Simulato</Text>
         <Text style={styles.subtitle}>
           Allenati come se fossi alla motorizzazione.
@@ -228,6 +230,10 @@ function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
       paddingTop: spacing.lg,
       paddingBottom: 40,
       gap: spacing.lg,
+    },
+    backLink: {
+      fontSize: 16,
+      color: colors.purple,
     },
     title: {
       fontSize: 26,

@@ -7,6 +7,7 @@ import { useReviewQueue } from '@/hooks/useReviewQueue';
 import { getMacroDetailStats, MacroDetailStats } from '@/lib/storage';
 import { getRecentDailyStats, getRecentExamResults } from '@/lib/analytics';
 import { GuidoBubble } from '@/components/GuidoBubble';
+import { BadgesSection } from '@/components/BadgesSection';
 import { generateGuidoSummary } from '@/lib/guidoSummary';
 import { MACROS } from '@/constants/macros';
 import type { TabScreenProps } from './_layout';
@@ -372,6 +373,8 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
             </>
           );
         })()}
+
+        <BadgesSection refreshKey={refreshKey} />
       </ScrollView>
     </SafeAreaView>
   );

@@ -143,7 +143,7 @@ export default function EsameRisultato() {
 
         <TouchableOpacity
           style={styles.secondaryButton}
-          onPress={() => router.replace('/(tabs)/esame' as any)}
+          onPress={() => router.replace('/esame' as any)}
         >
           <Text style={styles.secondaryButtonText}>Torna all'esame simulato</Text>
         </TouchableOpacity>

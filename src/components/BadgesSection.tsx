@@ -1,13 +1,13 @@
 import { useEffect, useState, useCallback, useMemo } from 'react';
-import { ScrollView, View, Text, StyleSheet, SafeAreaView } from 'react-native';
+import { View, Text, StyleSheet } from 'react-native';
 import { spacing, radius } from '@/constants/theme';
 import { useTheme } from '@/contexts/ThemeContext';
 import { GuidoBubble } from '@/components/GuidoBubble';
 import { ALL_BADGES, BadgeDef } from '@/lib/badges';
 import { getUnlockedBadges } from '@/lib/storage';
-import type { TabScreenProps } from './_layout';
 
-export default function BadgeScreen({ refreshKey }: TabScreenProps) {
+// Sezione badge, mostrata in fondo alla scheda Progressi.
+export function BadgesSection({ refreshKey }: { refreshKey?: number }) {
   const { colors } = useTheme();
   const [unlockedIds, setUnlockedIds] = useState<string[]>([]);
 
@@ -26,34 +26,33 @@ export default function BadgeScreen({ refreshKey }: TabScreenProps) {
   const styles = useMemo(() => makeStyles(colors), [colors]);
 
   return (
-    <SafeAreaView style={styles.safeArea}>
-      <ScrollView
-        style={styles.scrollView}
-        contentContainerStyle={styles.contentContainer}
-      >
-        <Text style={styles.title}>Badge e traguardi</Text>
+    <View style={styles.container}>
+      <Text style={styles.title}>Badge e traguardi</Text>
 
-        <GuidoBubble text="Raccogli badge mentre avanzi. Ogni traguardo è una vittoria!" />
+      <GuidoBubble text="Raccogli badge mentre avanzi. Ogni traguardo è una vittoria!" />
 
-        {unlocked.length > 0 && (
-          <>
-            <Text style={styles.sectionLabel}>SBLOCCATI</Text>
-            <View style={styles.badgesGrid}>
-              {unlocked.map((badge) => (
-                <BadgeCard key={badge.id} badge={badge} unlocked colors={colors} />
-              ))}
-            </View>
-          </>
-        )}
+      {unlocked.length > 0 && (
+        <>
+          <Text style={styles.sectionLabel}>SBLOCCATI</Text>
+          <View style={styles.badgesGrid}>
+            {unlocked.map((badge) => (
+              <BadgeCard key={badge.id} badge={badge} unlocked colors={colors} />
+            ))}
+          </View>
+        </>
+      )}
 
-        <Text style={styles.sectionLabel}>DA SBLOCCARE</Text>
-        <View style={styles.badgesGrid}>
-          {locked.map((badge) => (
-            <BadgeCard key={badge.id} badge={badge} unlocked={false} colors={colors} />
-          ))}
-        </View>
-      </ScrollView>
-    </SafeAreaView>
+      {locked.length > 0 && (
+        <>
+          <Text style={styles.sectionLabel}>DA SBLOCCARE</Text>
+          <View style={styles.badgesGrid}>
+            {locked.map((badge) => (
+              <BadgeCard key={badge.id} badge={badge} unlocked={false} colors={colors} />
+            ))}
+          </View>
+        </>
+      )}
+    </View>
   );
 }
 
@@ -111,20 +110,12 @@ const badgeCardStyles = StyleSheet.create({
 
 function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
   return StyleSheet.create({
-    safeArea: {
-      flex: 1,
-      backgroundColor: colors.bg,
-    },
-    scrollView: {
-      flex: 1,
-    },
-    contentContainer: {
-      padding: spacing.lg,
-      paddingBottom: spacing.xl,
+    container: {
       gap: spacing.lg,
+      marginTop: spacing.lg,
     },
     title: {
-      fontSize: 26,
+      fontSize: 22,
       fontWeight: '500',
       color: colors.textPrimary,
       lineHeight: 32,

@@ -13,21 +13,19 @@ import { useFocusEffect } from 'expo-router';
 import { useTheme } from '@/contexts/ThemeContext';
 
 import HomeScreen from './index';
+import PraticaScreen from './pratica';
 import ProgressiScreen from './progressi';
-import BadgeScreen from './badge';
 import ProfiloScreen from './profilo';
-import EsameScreen from './esame';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 export type TabScreenProps = { refreshKey?: number };
 
 const TAB_DEFINITIONS: { key: string; label: string; component: React.ComponentType<TabScreenProps> }[] = [
-  { key: 'home', label: 'Home', component: HomeScreen },
+  { key: 'teoria', label: 'Teoria', component: HomeScreen },
+  { key: 'pratica', label: 'Pratica', component: PraticaScreen },
   { key: 'progressi', label: 'Progressi', component: ProgressiScreen },
-  { key: 'badge', label: 'Badge', component: BadgeScreen },
   { key: 'profilo', label: 'Profilo', component: ProfiloScreen },
-  { key: 'esame', label: 'Esame', component: EsameScreen },
 ];
 
 export default function TabsLayout() {

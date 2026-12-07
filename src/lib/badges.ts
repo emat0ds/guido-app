@@ -49,6 +49,12 @@ export const ALL_BADGES: BadgeDef[] = [
     description: 'Sessione completata senza un solo errore',
   },
   {
+    id: 'pronto-partire',
+    name: 'Pronto a partire',
+    emoji: '🔑',
+    description: "Hai messo in ordine tutti i controlli prima di accendere",
+  },
+  {
     id: 'istruttore-soddisfatto',
     name: 'Istruttore soddisfatto',
     emoji: '👨‍🏫',
