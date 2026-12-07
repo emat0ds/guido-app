@@ -75,7 +75,8 @@ export function generateGuidoSummary(p: GuidoSummaryInput): string {
     } else if (weeksEstimate <= 4) {
       lines.push(`Continua così e, secondo i miei conti, in circa ${weeksEstimate} settimane sarai pronto per l'esame.`);
     } else {
-      lines.push(`Hai ancora del lavoro davanti — stimo circa ${weeksEstimate} settimane a questo ritmo. Aumenta le sessioni giornaliere e ci arriviamo prima.`);
+      // Niente stime lunghe in settimane: scoraggiano. Meglio un invito concreto.
+      lines.push(`La strada è ancora lunga, ma si accorcia in fretta: con 15-20 minuti al giorno vedrai la prontezza salire settimana dopo settimana.`);
     }
   }
 

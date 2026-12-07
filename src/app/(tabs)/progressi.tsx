@@ -1,6 +1,9 @@
-import { ScrollView, View, Text, StyleSheet, SafeAreaView } from 'react-native';
+import { ScrollView, View, Text, StyleSheet, SafeAreaView, TouchableOpacity } from 'react-native';
+import { useRouter } from 'expo-router';
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { spacing } from '@/constants/theme';
+import { spacing, DISPLAY_FONT, SIGN } from '@/constants/theme';
+import { SignCard } from '@/components/Sign';
+import { MacroSign, macroBarColor } from '@/components/MacroSign';
 import { useTheme } from '@/contexts/ThemeContext';
 import { useUserProgress } from '@/hooks/useUserProgress';
 import { useReviewQueue } from '@/hooks/useReviewQueue';
@@ -27,13 +30,14 @@ function calcReadiness(
 }
 
 function readinessLabel(score: number): { label: string; color: string } {
-  if (score >= 85) return { label: "Pronto per l'esame", color: '#22C55E' };
-  if (score >= 70) return { label: 'Quasi pronto', color: '#F59E0B' };
-  if (score >= 50) return { label: 'Buona strada', color: '#F59E0B' };
-  return { label: 'Continua a studiare', color: '#EF4444' };
+  if (score >= 85) return { label: "Pronto per l'esame", color: SIGN.green };
+  if (score >= 70) return { label: 'Quasi pronto', color: SIGN.green };
+  if (score >= 50) return { label: 'Buona strada', color: SIGN.green };
+  return { label: 'Continua a studiare', color: SIGN.green };
 }
 
 export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
+  const router = useRouter();
   const { colors } = useTheme();
   const { progress, loading, loadProgress } = useUserProgress();
   const { totalDue: reviewCount } = useReviewQueue();
@@ -163,89 +167,75 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
     );
   }
 
+  const accColor = (acc: number, answered: number) =>
+    answered === 0 ? colors.textMuted : acc >= 80 ? SIGN.green : acc >= 60 ? colors.textPrimary : SIGN.red;
+
   return (
     <SafeAreaView style={styles.safeArea}>
       <ScrollView style={styles.scrollView} contentContainerStyle={styles.contentContainer}>
-        <Text style={styles.title}>I tuoi progressi</Text>
+        <Text style={styles.title}>Progressi</Text>
 
-        {/* Guido parla */}
         {guidoText ? <GuidoBubble key={guidoText} text={guidoText} /> : null}
 
-        {/* Prontezza esame */}
-        <View style={[styles.readinessCard, { borderColor: readinessColor }]}>
+        <SignCard tone="green" innerStyle={{ gap: 10 }}>
           <View style={styles.readinessRow}>
-            <View style={{ flex: 1 }}>
-              <Text style={styles.sectionLabel}>PRONTEZZA ESAME</Text>
-              <Text style={[styles.readinessLabelText, { color: readinessColor }]}>
-                {readinessLabelText}
-              </Text>
+            <View style={{ flex: 1, gap: 2 }}>
+              <Text style={styles.onGreenLabel}>PRONTEZZA ESAME</Text>
+              <Text style={styles.readinessLabelText}>{readinessLabelText}</Text>
             </View>
-            <Text style={[styles.readinessScore, { color: readinessColor }]}>{readinessScore}%</Text>
+            <Text style={styles.readinessScore}>{readinessScore}%</Text>
           </View>
-          <View style={styles.thinBarBg}>
-            <View style={[styles.thinBarFill, { width: `${readinessScore}%`, backgroundColor: readinessColor }]} />
+          <View style={styles.greenTrack}>
+            <View style={[styles.greenFill, { width: `${readinessScore}%` }]} />
           </View>
-          <View style={styles.readinessBreakdown}>
-            <Text style={styles.breakdownItem}>
-              Copertura {Math.round((totalAnswered / TOTAL_QUESTIONS) * 100)}%
-            </Text>
-            <Text style={styles.breakdownItem}>Accuratezza {globalAccuracy}%</Text>
-            <Text style={styles.breakdownItem}>
-              Dominate {Math.round((masteredCount / TOTAL_QUESTIONS) * 100)}%
-            </Text>
-          </View>
-        </View>
+          <Text style={styles.onGreenSmall}>
+            Copertura {Math.round((totalAnswered / TOTAL_QUESTIONS) * 100)}% · Accuratezza {globalAccuracy}% · Dominate {Math.round((masteredCount / TOTAL_QUESTIONS) * 100)}%
+          </Text>
+        </SignCard>
 
-        {/* Avvisi veloci */}
-        {reviewCount > 0 && (
-          <View style={[styles.alertCard, { borderColor: colors.purple }]}>
-            <Text style={[styles.alertText, { color: colors.purple }]}>
-              📚 {reviewCount} {reviewCount === 1 ? 'domanda' : 'domande'} da ripassare oggi
-            </Text>
-          </View>
-        )}
-
-        {/* Stats globali */}
         <View style={styles.statsGrid}>
           <View style={styles.statCard}>
-            <Text style={[styles.statNumber, { color: colors.purple }]}>{totalAnswered}</Text>
+            <Text style={[styles.statNumber, { color: SIGN.blue }]}>{totalAnswered}</Text>
             <Text style={styles.statLabel}>Domande viste</Text>
           </View>
           <View style={styles.statCard}>
-            <Text style={[styles.statNumber, { color: colors.success }]}>{globalAccuracy}%</Text>
-            <Text style={styles.statLabel}>Accuratezza</Text>
+            <Text style={[styles.statNumber, { color: SIGN.green }]}>{globalAccuracy}%</Text>
+            <Text style={styles.statLabel}>Risposte giuste</Text>
+          </View>
+        </View>
+        <View style={styles.statsGrid}>
+          <TouchableOpacity
+            style={[styles.statCard, { backgroundColor: SIGN.yellow }]}
+            activeOpacity={0.8}
+            disabled={reviewCount === 0}
+            onPress={() => router.push('/ripasso' as any)}
+            accessibilityRole="button"
+            accessibilityLabel={`${reviewCount} domande da ripassare`}
+          >
+            <Text style={[styles.statNumber, { color: SIGN.ink }]}>{reviewCount}</Text>
+            <Text style={[styles.statLabel, { color: SIGN.ink, fontWeight: '500' }]}>Da ripassare{reviewCount > 0 ? ' →' : ''}</Text>
+          </TouchableOpacity>
+          <View style={styles.statCard}>
+            <Text style={styles.statNumber}>{totalStudyDays}</Text>
+            <Text style={styles.statLabel}>Giorni di studio</Text>
           </View>
         </View>
         <View style={styles.statsGrid}>
           <View style={styles.statCard}>
-            <Text style={[styles.statNumber, { color: colors.purple }]}>{masteredCount}</Text>
+            <Text style={styles.statNumber}>{masteredCount}</Text>
             <Text style={styles.statLabel}>Dominate</Text>
           </View>
           <View style={styles.statCard}>
-            <Text style={[styles.statNumber, { color: totalRecovery > 0 ? '#22C55E' : colors.textSecondary }]}>
-              {totalRecovery}
-            </Text>
+            <Text style={[styles.statNumber, totalRecovery > 0 && { color: SIGN.green }]}>{totalRecovery}</Text>
             <Text style={styles.statLabel}>In ripresa ↑</Text>
           </View>
         </View>
-        <View style={styles.statsGrid}>
-          <View style={styles.statCard}>
-            <Text style={[styles.statNumber, { color: colors.textSecondary }]}>{streak}</Text>
-            <Text style={styles.statLabel}>Streak 🔥</Text>
-          </View>
-          <View style={styles.statCard}>
-            <Text style={[styles.statNumber, { color: colors.textSecondary }]}>{totalStudyDays}</Text>
-            <Text style={styles.statLabel}>Giorni studio</Text>
-          </View>
-        </View>
 
-        {/* Grafico ultimi 7 giorni */}
-        <Text style={styles.sectionTitle}>ULTIMI 7 GIORNI</Text>
         <View style={styles.chartCard}>
-          {/* Barre domande */}
+          <Text style={styles.sectionLabel}>ULTIMI 7 GIORNI · DOMANDE</Text>
           <View style={styles.chartBars}>
             {weekData.map((d, i) => {
-              const heightPct = d.questions > 0 ? (d.questions / maxQuestions) : 0;
+              const heightPct = d.questions > 0 ? d.questions / maxQuestions : 0;
               return (
                 <View key={i} style={styles.chartBarCol}>
                   <Text style={styles.chartBarValue}>{d.questions > 0 ? d.questions : ''}</Text>
@@ -254,120 +244,95 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
                       style={[
                         styles.chartBarFill,
                         {
-                          height: `${Math.max(heightPct * 100, d.questions > 0 ? 6 : 0)}%`,
-                          backgroundColor: d.isToday ? colors.purple : colors.border,
+                          height: `${Math.max(heightPct * 100, d.questions > 0 ? 6 : 4)}%`,
+                          backgroundColor: d.questions === 0 ? colors.border : d.isToday ? SIGN.yellow : SIGN.blue,
                         },
+                        d.isToday && d.questions > 0 && { borderWidth: 1.5, borderBottomWidth: 0, borderColor: SIGN.ink },
                       ]}
                     />
                   </View>
-                  {/* Dot accuratezza */}
-                  {d.questions > 0 && (
-                    <View style={[
-                      styles.accDot,
-                      { backgroundColor: d.accuracy >= 80 ? '#22C55E' : d.accuracy >= 60 ? '#F59E0B' : '#EF4444' }
-                    ]} />
-                  )}
-                  <Text style={[styles.chartBarLabel, d.isToday && { color: colors.purple, fontWeight: '600' }]}>
-                    {d.short}
+                  <Text style={[styles.chartBarLabel, d.isToday && { color: colors.textPrimary, fontWeight: '700' }]}>
+                    {d.isToday ? 'Oggi' : d.short}
                   </Text>
                 </View>
               );
             })}
           </View>
-          <Text style={styles.chartSub}>Domande per giorno · punto = accuratezza</Text>
-
-          {/* Confronto settimane */}
           {weekVsLastWeek.lastWeek > 0 && (
             <View style={[styles.weekCompare, { borderTopColor: colors.border }]}>
               <Text style={styles.weekCompareText}>
-                Questa settimana: <Text style={{ fontWeight: '600', color: colors.textSecondary }}>{weekVsLastWeek.thisWeek}</Text> domande
+                Questa settimana: <Text style={{ fontWeight: '700', color: colors.textPrimary }}>{weekVsLastWeek.thisWeek}</Text> domande
               </Text>
-              <Text style={[
-                styles.weekCompareDelta,
-                { color: weekDelta >= 0 ? '#22C55E' : '#EF4444' }
-              ]}>
+              <Text style={[styles.weekCompareDelta, { color: weekDelta >= 0 ? SIGN.green : SIGN.red }]}>
                 {weekDelta >= 0 ? '+' : ''}{weekDelta} vs settimana scorsa
               </Text>
             </View>
           )}
         </View>
 
-        {/* Area da rafforzare */}
         {weakestMacro && (
-          <View style={[styles.focusCard, { borderColor: weakestMacro.color }]}>
-            <Text style={styles.sectionLabel}>AREA DA RAFFORZARE</Text>
-            <Text style={[styles.focusTitle, { color: weakestMacro.color }]}>{weakestMacro.title}</Text>
-            <Text style={styles.focusSub}>
-              {macroStats[weakestMacro.id]?.accuracy ?? 0}% di accuratezza — concentrati qui
-            </Text>
-          </View>
+          <SignCard
+            tone="white"
+            innerStyle={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}
+            onPress={() => router.push(`/lezione/${weakestMacro.id}` as any)}
+            accessibilityLabel={`Area da rafforzare: ${weakestMacro.title}`}
+          >
+            <MacroSign id={weakestMacro.id} />
+            <View style={{ flex: 1, gap: 2 }}>
+              <Text style={styles.sectionLabel}>AREA DA RAFFORZARE</Text>
+              <Text style={styles.focusTitle}>{weakestMacro.title}</Text>
+              <Text style={styles.focusSub}>{macroStats[weakestMacro.id]?.accuracy ?? 0}% di risposte giuste · tocca per allenarti</Text>
+            </View>
+          </SignCard>
         )}
 
-        {/* Dettaglio per macro */}
-        <Text style={styles.sectionTitle}>DETTAGLIO PER AREA</Text>
+        <Text style={styles.sectionLabel}>DETTAGLIO PER ARGOMENTO</Text>
         {MACROS.map((macro) => {
-          const s = macroStats[macro.id];
-          if (!s) return null;
-          const pct = macro.totalQuestions > 0 ? Math.round((s.answeredCount / macro.totalQuestions) * 100) : 0;
-          const accColor =
-            s.answeredCount === 0 ? colors.textDim
-            : s.accuracy >= 80 ? '#22C55E'
-            : s.accuracy >= 60 ? '#F59E0B'
-            : '#EF4444';
-
+          const st = macroStats[macro.id];
+          if (!st) return null;
+          const pct = macro.totalQuestions > 0 ? Math.round((st.answeredCount / macro.totalQuestions) * 100) : 0;
           return (
             <View key={macro.id} style={styles.macroCard}>
-              <View style={styles.macroHeader}>
-                <View style={[styles.macroColorDot, { backgroundColor: macro.color }]} />
-                <Text style={styles.macroTitle}>{macro.title}</Text>
-                {s.answeredCount > 0 && (
-                  <Text style={[styles.macroAccuracy, { color: accColor }]}>{s.accuracy}%</Text>
-                )}
-              </View>
-              <View style={styles.progressBarContainer}>
-                <View style={[styles.progressBar, { width: `${pct}%`, backgroundColor: macro.color }]} />
-              </View>
-              <View style={styles.macroMeta}>
-                <Text style={styles.macroCount}>{s.answeredCount} / {macro.totalQuestions} viste</Text>
-                <View style={styles.macroMetaRight}>
-                  {s.recoveryCount > 0 && (
-                    <Text style={[styles.macroTag, { color: '#22C55E' }]}>{s.recoveryCount} ↑</Text>
-                  )}
-                  {s.masteredCount > 0 && (
-                    <Text style={[styles.macroTag, { color: colors.success }]}>{s.masteredCount} ★</Text>
+              <MacroSign id={macro.id} size={34} />
+              <View style={{ flex: 1, gap: 6 }}>
+                <View style={styles.macroHeader}>
+                  <Text style={styles.macroTitle}>{macro.title}</Text>
+                  {st.answeredCount > 0 && (
+                    <Text style={[styles.macroAccuracy, { color: accColor(st.accuracy, st.answeredCount) }]}>{st.accuracy}%</Text>
                   )}
                 </View>
+                <View style={styles.progressBarContainer}>
+                  <View style={[styles.progressBar, { width: `${pct}%`, backgroundColor: macroBarColor(macro.id) }]} />
+                </View>
+                <Text style={styles.macroCount}>
+                  {st.answeredCount} / {macro.totalQuestions} viste
+                  {st.masteredCount > 0 ? ` · ${st.masteredCount} dominate` : ''}
+                  {st.recoveryCount > 0 ? ` · ${st.recoveryCount} in ripresa` : ''}
+                </Text>
               </View>
             </View>
           );
         })}
 
-        {/* Domande più difficili */}
         {(() => {
           const hard = MACROS.flatMap((m) =>
-            (macroStats[m.id]?.hardestQuestions ?? []).map((q) => ({
-              ...q, macroColor: m.color, macroTitle: m.title,
-            }))
+            (macroStats[m.id]?.hardestQuestions ?? []).map((q) => ({ ...q, macroId: m.id, macroTitle: m.title }))
           )
             .sort((a, b) => b.timesWrong - a.timesWrong)
             .slice(0, 5);
           if (hard.length === 0) return null;
           return (
             <>
-              <Text style={styles.sectionTitle}>DOMANDE PIÙ DIFFICILI</Text>
+              <Text style={styles.sectionLabel}>DOMANDE PIÙ DIFFICILI</Text>
               {hard.map((q) => (
                 <View key={q.id} style={styles.hardCard}>
-                  <View style={[styles.macroColorDot, { backgroundColor: q.macroColor, marginTop: 2 }]} />
+                  <MacroSign id={q.macroId} size={28} />
                   <View style={{ flex: 1 }}>
                     <Text style={styles.hardMacro}>{q.macroTitle}</Text>
                     <Text style={styles.hardId}>Domanda #{q.id}</Text>
                   </View>
-                  <View style={styles.hardBadge}>
-                    <Text style={[styles.hardStat, { color: '#EF4444' }]}>{q.timesWrong}✗</Text>
-                    {q.timesCorrect > 0 && (
-                      <Text style={[styles.hardStat, { color: '#22C55E' }]}>{q.timesCorrect}✓</Text>
-                    )}
-                  </View>
+                  <Text style={[styles.hardStat, { color: SIGN.red }]}>{q.timesWrong} ✗</Text>
+                  {q.timesCorrect > 0 && <Text style={[styles.hardStat, { color: SIGN.green }]}>{q.timesCorrect} ✓</Text>}
                 </View>
               ))}
             </>
@@ -384,83 +349,43 @@ function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
   return StyleSheet.create({
     safeArea: { flex: 1, backgroundColor: colors.bg },
     scrollView: { flex: 1 },
-    contentContainer: { padding: spacing.lg, paddingBottom: 40, gap: 12 },
+    contentContainer: { paddingHorizontal: 20, paddingTop: spacing.lg, paddingBottom: spacing.xl, gap: 14 },
     loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center' },
-    title: { fontSize: 26, fontWeight: '500', color: colors.textPrimary, lineHeight: 32, marginBottom: 4 },
-    sectionTitle: { fontSize: 10, fontWeight: '500', letterSpacing: 0.8, color: colors.textDim, marginTop: 4 },
-    sectionLabel: { fontSize: 10, fontWeight: '600', letterSpacing: 0.8, color: colors.textDim },
-
-    // Prontezza
-    readinessCard: { borderWidth: 1.5, borderRadius: 16, padding: spacing.lg, gap: 10 },
-    readinessRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-    readinessLabelText: { fontSize: 16, fontWeight: '600', marginTop: 2 },
-    readinessScore: { fontSize: 36, fontWeight: '700' },
-    thinBarBg: { height: 6, backgroundColor: colors.border, borderRadius: 3, overflow: 'hidden' },
-    thinBarFill: { height: '100%', borderRadius: 3 },
-    readinessBreakdown: { flexDirection: 'row', gap: 12, flexWrap: 'wrap' },
-    breakdownItem: { fontSize: 11, color: colors.textMuted },
-
-    // Alert
-    alertCard: {
-      borderWidth: 1, borderRadius: 12, padding: spacing.md,
-    },
-    alertText: { fontSize: 13, fontWeight: '500' },
-
-    // Stats grid
-    statsGrid: { flexDirection: 'row', gap: 12 },
-    statCard: {
-      flex: 1, backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border,
-      borderRadius: 12, padding: spacing.lg, alignItems: 'center', gap: 4,
-    },
-    statNumber: { fontSize: 24, fontWeight: '600' },
-    statLabel: { fontSize: 11, color: colors.textMuted, textAlign: 'center' },
-
-    // Chart
-    chartCard: {
-      backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border,
-      borderRadius: 12, padding: spacing.lg, gap: 8,
-    },
-    chartBars: { flexDirection: 'row', alignItems: 'flex-end', height: 80, gap: 4 },
-    chartBarCol: { flex: 1, alignItems: 'center', gap: 2 },
-    chartBarValue: { fontSize: 9, color: colors.textDim, height: 12 },
-    chartBarTrack: { flex: 1, width: '100%', justifyContent: 'flex-end' },
-    chartBarFill: { width: '100%', borderRadius: 3 },
-    accDot: { width: 6, height: 6, borderRadius: 3 },
-    chartBarLabel: { fontSize: 10, color: colors.textDim },
-    chartSub: { fontSize: 11, color: colors.textMuted, textAlign: 'center' },
-    weekCompare: { borderTopWidth: 1, paddingTop: 8, gap: 2 },
-    weekCompareText: { fontSize: 12, color: colors.textMuted },
-    weekCompareDelta: { fontSize: 12, fontWeight: '600' },
-
-    // Focus
-    focusCard: { borderWidth: 1.5, borderRadius: 14, padding: spacing.lg, gap: 4 },
-    focusTitle: { fontSize: 18, fontWeight: '600' },
-    focusSub: { fontSize: 12, color: colors.textMuted },
-
-    // Macro
-    macroCard: {
-      backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border,
-      borderRadius: 12, padding: spacing.lg, gap: spacing.sm,
-    },
-    macroHeader: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
-    macroColorDot: { width: 10, height: 10, borderRadius: 5, flexShrink: 0 },
-    macroTitle: { flex: 1, fontSize: 15, fontWeight: '500', color: colors.textSecondary },
-    macroAccuracy: { fontSize: 13, fontWeight: '600' },
+    title: { fontFamily: DISPLAY_FONT, fontSize: 32, color: colors.textPrimary, lineHeight: 38 },
+    sectionLabel: { fontSize: 12, fontWeight: '600', color: colors.textMuted, letterSpacing: 0.8 },
+    readinessRow: { flexDirection: 'row', alignItems: 'flex-end' },
+    onGreenLabel: { fontSize: 12, fontWeight: '600', letterSpacing: 0.8, color: '#D5EDE0' },
+    readinessLabelText: { fontFamily: DISPLAY_FONT, fontSize: 22, color: '#FFFFFF', lineHeight: 26 },
+    readinessScore: { fontFamily: DISPLAY_FONT, fontSize: 44, color: '#FFFFFF', lineHeight: 48 },
+    greenTrack: { height: 10, backgroundColor: '#2E8F61', borderRadius: 5, overflow: 'hidden' },
+    greenFill: { height: 10, backgroundColor: '#FFFFFF', borderRadius: 5 },
+    onGreenSmall: { fontSize: 13, color: '#D5EDE0' },
+    statsGrid: { flexDirection: 'row', gap: 10 },
+    statCard: { flex: 1, backgroundColor: colors.surface, borderRadius: 14, paddingVertical: 12, paddingHorizontal: 14, gap: 2 },
+    statNumber: { fontFamily: DISPLAY_FONT, fontSize: 28, color: colors.textPrimary, lineHeight: 32 },
+    statLabel: { fontSize: 13, color: colors.textMuted },
+    chartCard: { backgroundColor: colors.surface, borderRadius: 14, padding: 14, gap: 10 },
+    chartBars: { flexDirection: 'row', gap: 8, height: 110, alignItems: 'flex-end' },
+    chartBarCol: { flex: 1, alignItems: 'center', gap: 4, height: '100%', justifyContent: 'flex-end' },
+    chartBarValue: { fontSize: 11, color: colors.textMuted },
+    chartBarTrack: { width: '100%', height: 70, justifyContent: 'flex-end' },
+    chartBarFill: { width: '100%', borderTopLeftRadius: 4, borderTopRightRadius: 4 },
+    chartBarLabel: { fontSize: 12, color: colors.textMuted },
+    weekCompare: { borderTopWidth: 1, paddingTop: 10, flexDirection: 'row', justifyContent: 'space-between', flexWrap: 'wrap', gap: 6 },
+    weekCompareText: { fontSize: 13, color: colors.textMuted },
+    weekCompareDelta: { fontSize: 13, fontWeight: '600' },
+    focusTitle: { fontFamily: DISPLAY_FONT, fontSize: 19, color: colors.textPrimary, lineHeight: 23 },
+    focusSub: { fontSize: 13, color: colors.textMuted },
+    macroCard: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: colors.surface, borderRadius: 14, padding: 12 },
+    macroHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
+    macroTitle: { fontSize: 15, fontWeight: '600', color: colors.textPrimary, flexShrink: 1 },
+    macroAccuracy: { fontSize: 14, fontWeight: '700' },
     progressBarContainer: { height: 6, backgroundColor: colors.border, borderRadius: 3, overflow: 'hidden' },
-    progressBar: { height: '100%', borderRadius: 3 },
-    macroMeta: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-    macroCount: { fontSize: 11, color: colors.textDim },
-    macroMetaRight: { flexDirection: 'row', gap: 8 },
-    macroTag: { fontSize: 11, fontWeight: '600' },
-
-    // Hard questions
-    hardCard: {
-      backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border,
-      borderRadius: 10, padding: spacing.md, flexDirection: 'row', alignItems: 'flex-start', gap: spacing.sm,
-    },
-    hardMacro: { fontSize: 12, color: colors.textDim },
-    hardId: { fontSize: 13, fontWeight: '500', color: colors.textSecondary },
-    hardBadge: { flexDirection: 'row', gap: 6, alignItems: 'center' },
-    hardStat: { fontSize: 13, fontWeight: '600' },
+    progressBar: { height: 6, borderRadius: 3 },
+    macroCount: { fontSize: 12, color: colors.textMuted },
+    hardCard: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: colors.surface, borderRadius: 14, padding: 12 },
+    hardMacro: { fontSize: 12, color: colors.textMuted },
+    hardId: { fontSize: 15, fontWeight: '600', color: colors.textPrimary },
+    hardStat: { fontSize: 14, fontWeight: '700' },
   });
 }
