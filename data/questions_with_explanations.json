@@ -5846,10 +5846,10 @@
     "category": "segnali-pericolo",
     "subcategory": "strada-dissestata",
     "question": "Il segnale raffigurato preannuncia un tratto di strada deformata",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/1.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il segnale raffigurato mostra un profilo rialzato: preannuncia un dosso, non una strada deformata."
+    "explanation": "Vero. Il triangolo con il profilo a più ondulazioni preannuncia un tratto di strada deformata, con buche e avvallamenti: rallenta."
   },
   {
     "id": 532,
@@ -5879,10 +5879,10 @@
     "category": "segnali-pericolo",
     "subcategory": "strada-dissestata",
     "question": "Il segnale raffigurato preannuncia un tratto di strada con pavimentazione irregolare",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/1.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il segnale raffigurato preannuncia un dosso (profilo rialzato), non una pavimentazione irregolare."
+    "explanation": "Vero. Strada deformata vuol dire proprio pavimentazione irregolare: il segnale avvisa di buche, ondulazioni e rattoppi."
   },
   {
     "id": 535,
@@ -5904,7 +5904,7 @@
     "answer": true,
     "img": "/img_sign/1.png",
     "difficulty": "easy",
-    "explanation": "È il segnale di dosso: un triangolo bianco con bordo rosso, la forma di tutti i segnali di pericolo. Avverte che la strada si alza: rallenta."
+    "explanation": "Vero. È un triangolo bianco con bordo rosso, la forma dei segnali di pericolo: qui avvisa di una strada deformata."
   },
   {
     "id": 537,
@@ -6003,7 +6003,7 @@
     "answer": false,
     "img": "/img_sign/1.png",
     "difficulty": "easy",
-    "explanation": "È un segnale di pericolo (triangolo bianco con bordo rosso, qui il dosso), non di prescrizione. I segnali di prescrizione sono soprattutto rotondi: impongono obblighi o divieti."
+    "explanation": "Falso. È un segnale di pericolo (triangolo bianco con bordo rosso, qui la strada deformata), non di prescrizione. I segnali di prescrizione impongono obblighi, divieti o precedenze."
   },
   {
     "id": 546,
@@ -6066,10 +6066,10 @@
     "category": "segnali-pericolo",
     "subcategory": "strada-dissestata",
     "question": "Il segnale raffigurato preannuncia un dosso",
-    "answer": true,
+    "answer": false,
     "img": "/img_sign/1.png",
     "difficulty": "easy",
-    "explanation": "Vero. Il triangolo con il profilo rialzato è il segnale di pericolo che preannuncia un dosso."
+    "explanation": "Falso. Il profilo con più ondulazioni indica una strada deformata. Il dosso ha un'unica gobba rialzata."
   },
   {
     "id": 552,
@@ -6165,10 +6165,10 @@
     "category": "segnali-pericolo",
     "subcategory": "dosso",
     "question": "Il segnale raffigurato preannuncia un dosso",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/2.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il profilo è incavato: il segnale preannuncia una cunetta, non un dosso."
+    "explanation": "Vero. Il triangolo con un'unica gobba rialzata preannuncia un dosso: la strada sale e poi scende, e oltre la cima non si vede."
   },
   {
     "id": 561,
@@ -6297,10 +6297,10 @@
     "category": "segnali-pericolo",
     "subcategory": "dosso",
     "question": "Il segnale raffigurato preannuncia una cunetta",
-    "answer": true,
+    "answer": false,
     "img": "/img_sign/2.png",
     "difficulty": "easy",
-    "explanation": "Una cunetta è un avvallamento nel terreno; il segnale avvisa genericamente di dossi e avvallamenti, non specificamente di cunette."
+    "explanation": "Falso. Il profilo è rialzato, quindi è un dosso. La cunetta ha il profilo incavato verso il basso."
   },
   {
     "id": 573,
@@ -6388,7 +6388,7 @@
     "answer": false,
     "img": "/img_sign/2.png",
     "difficulty": "easy",
-    "explanation": "FALSO — Il segnale di cunetta non vieta il sorpasso; vieta solo determinate manovre come l'inversione di marcia. Il sorpasso è regolato da altri segnali (linee continue)."
+    "explanation": "Falso. Il segnale di dosso non vieta di per sé il sorpasso. Il Codice vieta però di sorpassare in prossimità della sommità del dosso, dove la visibilità è scarsa."
   },
   {
     "id": 581,
@@ -6396,10 +6396,10 @@
     "category": "segnali-pericolo",
     "subcategory": "dosso",
     "question": "Il segnale raffigurato è un segnale di obbligo",
-    "answer": true,
+    "answer": false,
     "img": "/img_sign/2.png",
     "difficulty": "easy",
-    "explanation": "FALSO — La cunetta è un segnale di pericolo (triangolo rosso), non di obbligo. I segnali di obbligo hanno forma circolare blu."
+    "explanation": "Falso. Il dosso è un segnale di pericolo (triangolo con bordo rosso). I segnali di obbligo sono cerchi blu."
   },
   {
     "id": 582,
@@ -6410,7 +6410,7 @@
     "answer": false,
     "img": "/img_sign/2.png",
     "difficulty": "easy",
-    "explanation": "FALSO — In presenza della cunetta è vietata l'inversione di marcia perché pericolosa: il veicolo potrebbe subire danni o perdere il controllo nel cambio di direzione."
+    "explanation": "Falso. Vicino a un dosso l'inversione di marcia è vietata, perché la visibilità è ridotta e chi arriva non ti vede in tempo."
   },
   {
     "id": 583,
@@ -6421,7 +6421,7 @@
     "answer": false,
     "img": "/img_sign/2.png",
     "difficulty": "easy",
-    "explanation": "FALSO — La cunetta è un segnale di pericolo, non di precedenza. I segnali di precedenza hanno forme diverse (rombo, triangolo bianco o ottagonale)."
+    "explanation": "Falso. Il dosso è un segnale di pericolo, non di precedenza. I segnali di precedenza sono, per esempio, il triangolo capovolto, lo STOP e il rombo giallo."
   },
   {
     "id": 584,
@@ -6949,7 +6949,7 @@
     "answer": true,
     "img": "/img_sign/5.png",
     "difficulty": "easy",
-    "explanation": "La croce di Sant'Andrea è un segnale di pericolo: indica un passaggio a livello senza barriere. Non è triangolare, ma rientra comunque tra i segnali di pericolo."
+    "explanation": "Vero. Il triangolo bianco con bordo rosso e la curva verso sinistra è un segnale di pericolo: preannuncia una curva pericolosa a sinistra."
   },
   {
     "id": 632,
@@ -9091,10 +9091,10 @@
     "category": "segnali-pericolo",
     "subcategory": "attraversamento-pedoni",
     "question": "Il segnale raffigurato preannuncia un attraversamento pedonale",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/15.png",
     "difficulty": "easy",
-    "explanation": "Falso. È un cerchio blu con un pedone barrato: indica la fine del percorso pedonale. L'attraversamento pedonale si preannuncia con un triangolo di pericolo."
+    "explanation": "Vero. Il triangolo con il pedone sulle strisce preannuncia un attraversamento pedonale: rallenta e preparati a dare la precedenza ai pedoni."
   },
   {
     "id": 827,
@@ -9245,10 +9245,10 @@
     "category": "segnali-pericolo",
     "subcategory": "attraversamento-pedoni",
     "question": "Il segnale raffigurato vieta il transito ai pedoni",
-    "answer": true,
+    "answer": false,
     "img": "/img_sign/15.png",
     "difficulty": "easy",
-    "explanation": "Il segnale di attraversamento pedonale non vieta il transito ai pedoni, anzi lo regola e protegge. I pedoni possono attraversare sulle strisce."
+    "explanation": "Falso. Non è un divieto: è il segnale di pericolo che preannuncia un attraversamento pedonale. Il divieto di transito ai pedoni è un cerchio con bordo rosso."
   },
   {
     "id": 841,
@@ -9355,10 +9355,10 @@
     "category": "segnali-pericolo",
     "subcategory": "attraversamento-ciclabile",
     "question": "Il segnale raffigurato preannuncia un attraversamento ciclabile",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/16.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il triangolo con le tre luci preannuncia un semaforo, non un attraversamento ciclabile."
+    "explanation": "Vero. Il triangolo con la bicicletta preannuncia un attraversamento ciclabile: possono attraversare dei ciclisti, quindi rallenta."
   },
   {
     "id": 851,
@@ -9369,7 +9369,7 @@
     "answer": true,
     "img": "/img_sign/16.png",
     "difficulty": "easy",
-    "explanation": "È il segnale di semaforo: triangolo bianco con bordo rosso, quindi un segnale di pericolo che avverte che più avanti c'è un semaforo."
+    "explanation": "Vero. È un triangolo bianco con bordo rosso, quindi un segnale di pericolo: avvisa che più avanti c'è un attraversamento ciclabile."
   },
   {
     "id": 852,
@@ -9468,7 +9468,7 @@
     "answer": false,
     "img": "/img_sign/16.png",
     "difficulty": "easy",
-    "explanation": "È un segnale di pericolo (triangolo bianco con bordo rosso, qui il semaforo), non di prescrizione: ti avverte, non ti impone un obbligo o un divieto."
+    "explanation": "Falso. È un segnale di pericolo (triangolo con bordo rosso, qui l'attraversamento ciclabile): avverte, non impone obblighi o divieti."
   },
   {
     "id": 861,
@@ -9883,10 +9883,10 @@
     "category": "segnali-pericolo",
     "subcategory": "restringimento-carreggiata",
     "question": "Il segnale raffigurato preannuncia un restringimento della carreggiata",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/19.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il segnale mostra un'irregolarità del fondo stradale (tratto incavato), non un restringimento della carreggiata."
+    "explanation": "Vero. Il triangolo con i due bordi della strada che si avvicinano preannuncia una strettoia: la carreggiata si restringe su entrambi i lati."
   },
   {
     "id": 899,
@@ -10059,10 +10059,10 @@
     "category": "segnali-pericolo",
     "subcategory": "restringimento-sinistra",
     "question": "Il segnale raffigurato preannuncia un restringimento della carreggiata",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/20.png",
     "difficulty": "easy",
-    "explanation": "Il segnale raffigurato è la cunetta, non la strettoia: la strada si abbassa all'improvviso. Il restringimento della carreggiata ha un segnale diverso, con i bordi della strada che si avvicinano."
+    "explanation": "Vero. Il segnale preannuncia una strettoia sul lato sinistro, che è comunque un restringimento della carreggiata."
   },
   {
     "id": 915,
@@ -14008,10 +14008,10 @@
     "category": "segnali-divieto",
     "subcategory": "limite-80",
     "question": "Il segnale raffigurato è un segnale di divieto",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/58.png",
     "difficulty": "easy",
-    "explanation": "Attenzione: il limite di velocità è un segnale di **prescrizione** (obbliga a comportarsi in un certo modo), non di divieto. Però tecnicamente **vieta** di andare più veloce."
+    "explanation": "Vero. Il limite massimo di velocità è un segnale di divieto: vieta di superare gli 80 km/h. I divieti sono cerchi bianchi con bordo rosso."
   },
   {
     "id": 1274,
@@ -14063,10 +14063,10 @@
     "category": "segnali-divieto",
     "subcategory": "limite-80",
     "question": "Il segnale raffigurato è un segnale di prescrizione",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/58.png",
     "difficulty": "easy",
-    "explanation": "Il limite di velocità è un segnale di prescrizione: prescrive (obbliga) un comportamento specifico."
+    "explanation": "Vero. I segnali di prescrizione comprendono divieti, obblighi e precedenze: il limite di 80, che è un divieto, è quindi un segnale di prescrizione."
   },
   {
     "id": 1279,
@@ -14129,10 +14129,10 @@
     "category": "segnali-divieto",
     "subcategory": "limite-80",
     "question": "Il segnale raffigurato consente di circolare a velocità inferiore a quella indicata",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/58.png",
     "difficulty": "easy",
-    "explanation": "Vero. Il limite è un massimo, quindi puoi andare più lentamente se le condizioni (traffico, pioggia, ecc.) lo richiedono."
+    "explanation": "Vero. 80 è un limite massimo: si può andare più piano se le condizioni lo richiedono, senza però intralciare la circolazione."
   },
   {
     "id": 1285,
@@ -14198,7 +14198,7 @@
     "answer": false,
     "img": "/img_sign/58.png",
     "difficulty": "easy",
-    "explanation": "Il segnale di velocità minima (numero dentro cerchio blu) stabilisce un limite **massimo**, non minimo. Chi va più piano commette infrazione."
+    "explanation": "Falso. Il cerchio bianco con bordo rosso indica un limite massimo. Il limite minimo è un cerchio blu con il numero bianco."
   },
   {
     "id": 1291,
@@ -14580,10 +14580,10 @@
     "category": "segnali-divieto",
     "subcategory": "veicoli-trazione-animale",
     "question": "Il segnale raffigurato vieta il transito ai veicoli a trazione animale",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/61.png",
     "difficulty": "easy",
-    "explanation": "Il segnale raffigurato (divieto di accesso ai veicoli a trazione animale) vieta esattamente questo: il transito ai veicoli trainati da animali come cavalli, asini, muli."
+    "explanation": "Vero. Il cerchio con bordo rosso e il carro trainato da un cavallo vieta il transito ai veicoli a trazione animale."
   },
   {
     "id": 1326,
@@ -14638,7 +14638,7 @@
     "answer": true,
     "img": "/img_sign/61.png",
     "difficulty": "easy",
-    "explanation": "VERO - Il segnale (divieto di transito ai pedoni) non impedisce il passaggio degli autoveicoli, che possono circolare normalmente."
+    "explanation": "Vero. Il divieto riguarda solo i veicoli a trazione animale: le auto possono passare."
   },
   {
     "id": 1331,
@@ -14649,7 +14649,7 @@
     "answer": false,
     "img": "/img_sign/61.png",
     "difficulty": "easy",
-    "explanation": "FALSO - Il segnale vieta solo ai pedoni, non ai veicoli a motore che rimangono liberi di transitare."
+    "explanation": "Falso. Il segnale vieta solo i veicoli a trazione animale, non i veicoli a motore."
   },
   {
     "id": 1332,
@@ -14660,7 +14660,7 @@
     "answer": false,
     "img": "/img_sign/61.png",
     "difficulty": "easy",
-    "explanation": "FALSO - Il segnale di divieto ai pedoni non ha limiti orari: vale sempre, 24 ore su 24, non solo in certi orari."
+    "explanation": "Falso. Il divieto vale sempre, a qualsiasi ora. Se valesse solo in certi orari, lo direbbe un pannello integrativo sotto il segnale."
   },
   {
     "id": 1333,
@@ -14682,7 +14682,7 @@
     "answer": false,
     "img": "/img_sign/61.png",
     "difficulty": "easy",
-    "explanation": "Falso. È il segnale di fine del percorso riservato ai cavalli, non una strada riservata ai carri agricoli."
+    "explanation": "Falso. È un divieto (cerchio con bordo rosso): vieta il transito ai veicoli a trazione animale, non riserva la strada ai carri agricoli."
   },
   {
     "id": 1335,
@@ -14690,10 +14690,10 @@
     "category": "segnali-divieto",
     "subcategory": "veicoli-trazione-animale",
     "question": "Il segnale raffigurato vieta il transito ai veicoli a braccia",
-    "answer": true,
+    "answer": false,
     "img": "/img_sign/61.png",
     "difficulty": "easy",
-    "explanation": "FALSO - I veicoli a braccia (carrelli, carriole) non sono espressamente vietati da questo segnale che riguarda i pedoni."
+    "explanation": "Falso. Il segnale vieta solo i veicoli a trazione animale (il carro con il cavallo). Per i veicoli a braccia c'è un segnale diverso, con la persona che spinge il carretto."
   },
   {
     "id": 1336,
@@ -14704,7 +14704,7 @@
     "answer": false,
     "img": "/img_sign/61.png",
     "difficulty": "easy",
-    "explanation": "FALSO - Il segnale vieta ai pedoni, non a tutti i veicoli sprovvisti di motore; inoltre la formulazione 'tutti' è un trabocchetto."
+    "explanation": "Falso. Vieta solo i veicoli trainati da animali: biciclette e veicoli a braccia, che pure sono senza motore, non sono vietati da questo segnale."
   },
   {
     "id": 1337,
@@ -14822,10 +14822,10 @@
     "category": "segnali-divieto",
     "subcategory": "transito-biciclette",
     "question": "Il segnale raffigurato vieta il transito alle biciclette",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/63.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il cerchio blu con la bicicletta è un segnale di obbligo: indica un percorso riservato alle biciclette, non un divieto."
+    "explanation": "Vero. Il cerchio con bordo rosso e la bicicletta è il divieto di transito alle biciclette."
   },
   {
     "id": 1348,
@@ -14833,10 +14833,10 @@
     "category": "segnali-divieto",
     "subcategory": "transito-biciclette",
     "question": "Il segnale raffigurato è un segnale di divieto",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/63.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il cerchio blu è un segnale di obbligo (percorso ciclabile), non di divieto: i divieti hanno il bordo rosso."
+    "explanation": "Vero. Cerchio bianco con bordo rosso: è un segnale di divieto, qui del transito alle biciclette."
   },
   {
     "id": 1349,
@@ -14891,7 +14891,7 @@
     "answer": true,
     "img": "/img_sign/63.png",
     "difficulty": "easy",
-    "explanation": "VERO. I tandem (biciclette a due posti) sono vietati perché la corsia ciclabile è riservata solo a biciclette singole e ciclomotori."
+    "explanation": "Vero. Il tandem è una bicicletta a due posti, quindi anche il tandem è vietato da questo segnale."
   },
   {
     "id": 1354,
@@ -14946,7 +14946,7 @@
     "answer": false,
     "img": "/img_sign/63.png",
     "difficulty": "easy",
-    "explanation": "FALSO. Il segnale non indica una corsia riservata, ma una corsia ciclabile dove bici e ciclomotori convivono con il traffico generale."
+    "explanation": "Falso. È un divieto di transito alle biciclette, non indica corsie riservate. Le piste ciclabili hanno un segnale tondo blu con la bicicletta bianca."
   },
   {
     "id": 1359,
@@ -14965,10 +14965,10 @@
     "category": "segnali-divieto",
     "subcategory": "divieto-transito-motocicli",
     "question": "Il segnale raffigurato vieta il transito ai motocicli",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/64.png",
     "difficulty": "easy",
-    "explanation": "Il segnale di divieto ai motocicli (cerchio rosso con motocicletta) vieta il transito a tutti i motocicli senza eccezioni."
+    "explanation": "Vero. Il cerchio con bordo rosso e la moto vieta il transito ai motocicli."
   },
   {
     "id": 1361,
@@ -15089,7 +15089,7 @@
     "answer": false,
     "img": "/img_sign/64.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il cerchio con bordo rosso è un segnale di divieto (qui di transito alle biciclette), non di pericolo, che è triangolare."
+    "explanation": "Falso. Il cerchio con bordo rosso è un segnale di divieto (qui ai motocicli), non di pericolo: i segnali di pericolo sono triangolari."
   },
   {
     "id": 1372,
@@ -16967,10 +16967,10 @@
     "category": "segnali-divieto",
     "subcategory": "fine-prescrizione-velocita",
     "question": "Il segnale raffigurato indica la fine del limite massimo di velocità",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/81.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il disco blu con il numero barrato indica la fine del limite minimo di velocità, non del limite massimo."
+    "explanation": "Vero. Il cerchio bianco con il 50 barrato da una fascia nera indica la fine del limite massimo di velocità di 50 km/h."
   },
   {
     "id": 1543,
@@ -17044,10 +17044,10 @@
     "category": "segnali-divieto",
     "subcategory": "fine-prescrizione-velocita",
     "question": "Il segnale raffigurato indica la fine del limite minimo di velocità",
-    "answer": true,
+    "answer": false,
     "img": "/img_sign/81.png",
     "difficulty": "easy",
-    "explanation": "Vero. Il disco blu con il numero barrato indica la fine del limite minimo di velocità."
+    "explanation": "Falso. Fondo bianco con fascia nera: è la fine del limite massimo. La fine del limite minimo è un cerchio blu con barra rossa."
   },
   {
     "id": 1550,
@@ -17198,10 +17198,10 @@
     "category": "segnali-divieto",
     "subcategory": "fine-divieto-sorpasso",
     "question": "Il segnale raffigurato indica la fine del limite massimo di velocità",
-    "answer": true,
+    "answer": false,
     "img": "/img_sign/82.png",
     "difficulty": "easy",
-    "explanation": "Falso. Questo segnale riguarda il sorpasso, non i limiti di velocità. Non c'è nessun collegamento tra i due."
+    "explanation": "Falso. Le due auto barrate indicano la fine del divieto di sorpasso, non la fine di un limite di velocità."
   },
   {
     "id": 1564,
@@ -18873,7 +18873,7 @@
     "answer": true,
     "img": "/img_sign/97.png",
     "difficulty": "easy",
-    "explanation": "VERO. La freccia destra barrata nel presegnale preannuncia che sarà vietato svoltare a destra all'incrocio successivo."
+    "explanation": "Vero. Il preavviso indica che al prossimo incrocio si potrà andare solo a sinistra: quindi non si potrà svoltare a destra."
   },
   {
     "id": 1716,
@@ -18895,7 +18895,7 @@
     "answer": true,
     "img": "/img_sign/97.png",
     "difficulty": "easy",
-    "explanation": "VERO. Se la freccia destra è barrata, significa che poco dopo arriverà il segnale che ti obbliga a svoltare a sinistra."
+    "explanation": "Vero. È il preavviso: poco più avanti, all'incrocio, ci sarà il segnale di direzione obbligatoria a sinistra."
   },
   {
     "id": 1718,
@@ -19060,7 +19060,7 @@
     "answer": false,
     "img": "/img_sign/97.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il cerchio blu con la freccia curva a destra è un segnale di obbligo di svoltare a destra, non un presegnale di curva pericolosa."
+    "explanation": "Falso. È un cerchio blu, cioè un segnale di obbligo che preannuncia la svolta obbligatoria a sinistra. La curva pericolosa si segnala con un triangolo."
   },
   {
     "id": 1733,
@@ -19145,10 +19145,10 @@
     "category": "segnali-obbligo",
     "subcategory": "direzione-dritto",
     "question": "Il segnale raffigurato indica l'obbligo di proseguire diritto",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/93.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il quadrato blu con la freccia indica un senso unico, non l'obbligo di proseguire diritto (che è un cerchio blu)."
+    "explanation": "Vero. Il cerchio blu con la freccia verso l'alto è la direzione obbligatoria diritto: si deve proseguire diritto."
   },
   {
     "id": 1741,
@@ -19200,10 +19200,10 @@
     "category": "segnali-obbligo",
     "subcategory": "direzione-dritto",
     "question": "Il segnale raffigurato è un segnale di prescrizione",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/93.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il quadrato blu del senso unico è un segnale di indicazione, non di prescrizione."
+    "explanation": "Vero. È un segnale di obbligo (cerchio blu) e gli obblighi fanno parte dei segnali di prescrizione."
   },
   {
     "id": 1746,
@@ -19233,10 +19233,10 @@
     "category": "segnali-obbligo",
     "subcategory": "direzione-dritto",
     "question": "Il segnale raffigurato non consente la svolta a destra",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/93.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il segnale indica il senso unico frontale: non vieta di svoltare a destra negli incroci."
+    "explanation": "Vero. L'obbligo di proseguire diritto vieta di svoltare, sia a destra sia a sinistra."
   },
   {
     "id": 1749,
@@ -19365,10 +19365,10 @@
     "category": "segnali-obbligo",
     "subcategory": "direzione-dritto",
     "question": "Il segnale raffigurato indica un senso unico frontale",
-    "answer": true,
+    "answer": false,
     "img": "/img_sign/93.png",
     "difficulty": "easy",
-    "explanation": "Vero. Il quadrato blu con la freccia indica il senso unico frontale."
+    "explanation": "Falso. Il cerchio blu impone di proseguire diritto. Il senso unico frontale è un rettangolo blu con la freccia bianca."
   },
   {
     "id": 1761,
@@ -23622,10 +23622,10 @@
     "category": "segnali-precedenza",
     "subcategory": "dare-precedenza",
     "question": "Il segnale raffigurato è un segnale di precedenza",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/40.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il triangolo con il dosso è un segnale di pericolo, non di precedenza."
+    "explanation": "Vero. Il triangolo con il vertice in basso è il segnale DARE PRECEDENZA, uno dei segnali di precedenza."
   },
   {
     "id": 2148,
@@ -23658,7 +23658,7 @@
     "answer": true,
     "img": "/img_sign/40.png",
     "difficulty": "easy",
-    "explanation": "VERO. Il segnale di precedenza (triangolo con due linee) si posiziona sulla strada secondaria che deve cedere il passo a quella principale. È il segnale che avvisa di non avere diritto di precedenza."
+    "explanation": "Vero. Il DARE PRECEDENZA si mette sulla strada secondaria: chi arriva da lì deve lasciar passare i veicoli della strada che incrocia."
   },
   {
     "id": 2151,
@@ -23710,10 +23710,10 @@
     "category": "segnali-precedenza",
     "subcategory": "dare-precedenza",
     "question": "Il segnale raffigurato è un segnale di prescrizione",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/40.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il triangolo con il dosso è un segnale di pericolo, non di prescrizione."
+    "explanation": "Vero. I segnali di precedenza fanno parte dei segnali di prescrizione, insieme ai divieti e agli obblighi."
   },
   {
     "id": 2156,
@@ -24095,10 +24095,10 @@
     "category": "segnali-precedenza",
     "subcategory": "preavviso-precedenza",
     "question": "Il segnale raffigurato è un segnale di prescrizione",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/42.png",
     "difficulty": "easy",
-    "explanation": "FALSO. Il segnale di preavviso di dare precedenza (triangolo rosso) è un segnale di pericolo, non di prescrizione. I segnali di prescrizione sono quadrati o rettangolari (come il STOP o il Dare Precedenza)."
+    "explanation": "Vero. Il preavviso di dare precedenza (triangolo capovolto con la distanza) è un segnale di precedenza, quindi fa parte dei segnali di prescrizione."
   },
   {
     "id": 2191,
@@ -24230,7 +24230,7 @@
     "answer": false,
     "img": "/img_sign/42.png",
     "difficulty": "easy",
-    "explanation": "Il segnale raffigurato è il dosso, non il preavviso di un semaforo. Il semaforo si preannuncia con un triangolo che mostra le tre luci."
+    "explanation": "Falso. È il preavviso di DARE PRECEDENZA: il triangolo capovolto con il pannello che indica la distanza. Il semaforo si preannuncia con un triangolo che mostra le tre luci."
   },
   {
     "id": 2203,
@@ -32598,10 +32598,10 @@
     "category": "segnali-indicazione",
     "subcategory": "senso-unico-frontale",
     "question": "Il segnale raffigurato indica un senso unico frontale",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/153.png",
     "difficulty": "easy",
-    "explanation": "Esatto: il segnale raffigurato (freccia verticale bianca su sfondo nero rettangolare) è il cartello di senso unico, che indica il senso frontale della marcia consentita."
+    "explanation": "Vero. Il rettangolo blu con la freccia bianca verso l'alto indica il senso unico frontale: si circola solo nel verso della freccia."
   },
   {
     "id": 2964,
@@ -32642,10 +32642,10 @@
     "category": "segnali-indicazione",
     "subcategory": "senso-unico-frontale",
     "question": "Il segnale raffigurato indica l'obbligo di proseguire diritto",
-    "answer": true,
+    "answer": false,
     "img": "/img_sign/153.png",
     "difficulty": "easy",
-    "explanation": "Vero. Il cerchio blu con la freccia verso l'alto impone di proseguire diritto."
+    "explanation": "Falso. È un rettangolo blu: indica il senso unico frontale. L'obbligo di proseguire diritto è un cerchio blu."
   },
   {
     "id": 2968,
@@ -34218,7 +34218,7 @@
     "answer": false,
     "img": "/img_sign/172.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il segnale dell'ospedale non ha niente a che fare con l'inversione di marcia nelle corsie laterali — quella è una funzione di corsie reversibili, completamente diversa."
+    "explanation": "Falso. È un segnale di canalizzazione: indica quale corsia prendere in base alla destinazione, non fa invertire il senso di marcia."
   },
   {
     "id": 3111,
@@ -34229,7 +34229,7 @@
     "answer": false,
     "img": "/img_sign/172.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il segnale dell'ospedale non indica interruzioni di strade verso città — serve solo a segnalare la presenza di una struttura sanitaria."
+    "explanation": "Falso. Il segnale indica in quale corsia mettersi per andare a Terni: non dice che la strada sia interrotta."
   },
   {
     "id": 3112,
@@ -34240,7 +34240,7 @@
     "answer": false,
     "img": "/img_sign/172.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il segnale dell'ospedale non vieta di cambiare corsia; quel genere di divieto viene da altri segnali (linee continue, segnali specifici)."
+    "explanation": "Falso. Il segnale serve proprio a scegliere per tempo la corsia giusta: non vieta di cambiare corsia. Lo vieterebbe, per esempio, una striscia continua."
   },
   {
     "id": 3113,
@@ -35205,10 +35205,10 @@
     "category": "segnali-indicazione",
     "subcategory": "inizio-strada-extraurbana",
     "question": "Il segnale raffigurato indica l'inizio di una strada extraurbana principale",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/194.png",
     "difficulty": "easy",
-    "explanation": "VERO. Il segnale raffigurato (autostrada o strada extraurbana principale) mostra il simbolo caratteristico con le carreggiate separate, che indica appunto l'inizio di questo tipo di strada."
+    "explanation": "Vero. Il segnale con la strada a carreggiate separate su fondo blu indica l'inizio di una strada extraurbana principale."
   },
   {
     "id": 3201,
@@ -36253,7 +36253,7 @@
     "answer": true,
     "img": "/img_sign/225.png",
     "difficulty": "easy",
-    "explanation": "Vero. Questo segnale di indicazione permette la svolta a destra insieme alle altre manovre consentite (dritto, sinistra)."
+    "explanation": "Vero. Il segnale avvisa solo che la strada a destra è senza uscita: svoltare è consentito, ma poi non si può proseguire oltre."
   },
   {
     "id": 3296,
@@ -36264,7 +36264,7 @@
     "answer": true,
     "img": "/img_sign/225.png",
     "difficulty": "easy",
-    "explanation": "Vero. Il segnale consente di proseguire dritto; le frecce multiple indicano tutte le direzioni consentite."
+    "explanation": "Vero. La strada senza uscita è quella laterale: chi prosegue diritto può farlo normalmente."
   },
   {
     "id": 3297,
@@ -36286,7 +36286,7 @@
     "answer": true,
     "img": "/img_sign/225.png",
     "difficulty": "easy",
-    "explanation": "Vero. È un segnale rettangolare con fondo blu/verde che appartiene alla categoria dei segnali di indicazione."
+    "explanation": "Vero. È un segnale rettangolare su fondo blu che dà un'informazione: fa parte dei segnali di indicazione."
   },
   {
     "id": 3299,
@@ -36341,7 +36341,7 @@
     "answer": false,
     "img": "/img_sign/225.png",
     "difficulty": "easy",
-    "explanation": "È falso perché il segnale raffigurato è un segnale di velocità consigliata (rettangolare blu), che vale solo per i veicoli, non per i pedoni."
+    "explanation": "Falso. Il segnale riguarda i veicoli: una strada senza uscita per i veicoli può avere un passaggio per i pedoni."
   },
   {
     "id": 3304,
@@ -37331,7 +37331,7 @@
     "answer": true,
     "img": "/img_sign/243.png",
     "difficulty": "easy",
-    "explanation": "VERO — Il segnale indica le velocità minime obbligatorie: 80 km/h corsia sinistra, 60 km/h corsia centrale, 40 km/h corsia destra."
+    "explanation": "Vero. I numeri nei cerchi sulle frecce sono le velocità minime da mantenere in quella corsia: 90 km/h a sinistra e 60 km/h al centro."
   },
   {
     "id": 3394,
@@ -37339,10 +37339,10 @@
     "category": "segnali-indicazione",
     "subcategory": "velocita-minima-corsie",
     "question": "Il segnale raffigurato è posto sulle autostrade",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/243.png",
     "difficulty": "easy",
-    "explanation": "Falso. È un segnale di pericolo per un incrocio con strada secondaria: sulle autostrade non ci sono intersezioni a raso."
+    "explanation": "Vero. Il fondo verde indica l'autostrada: il segnale si trova sulle autostrade con più corsie per senso di marcia."
   },
   {
     "id": 3395,
@@ -37353,7 +37353,7 @@
     "answer": true,
     "img": "/img_sign/243.png",
     "difficulty": "easy",
-    "explanation": "VERO — A 100 km/h puoi usare la corsia centrale (minimo 60 km/h), perché superi il minimo richiesto di quella corsia."
+    "explanation": "Vero. Nella corsia di mezzo il minimo è 60 km/h: a 100 km/h si può stare lì."
   },
   {
     "id": 3396,
@@ -37364,7 +37364,7 @@
     "answer": true,
     "img": "/img_sign/243.png",
     "difficulty": "easy",
-    "explanation": "VERO — A 50 km/h non raggiungi nemmeno il minimo della corsia destra (40 km/h)... no, 50 > 40, quindi puoi stare sulla destra. L'affermazione è VERA per obbligo: devi stare sulla corsia più a destra dove la tua velocità è consentita."
+    "explanation": "Vero. A 50 km/h non si raggiunge il minimo della corsia di mezzo (60 km/h), quindi bisogna stare nella corsia di destra, che non ha un minimo."
   },
   {
     "id": 3397,
@@ -37375,7 +37375,7 @@
     "answer": false,
     "img": "/img_sign/243.png",
     "difficulty": "easy",
-    "explanation": "FALSO — La corsia sinistra ha minimo 80 km/h, quella centrale 60 km/h, quella destra 40 km/h; 160 km/h è permesso in tutte ma devi rispettare anche la velocità massima autostradale (130 km/h)."
+    "explanation": "Falso. Il segnale indica solo velocità minime. In autostrada il limite massimo resta 130 km/h, quindi 160 km/h non è mai consentito."
   },
   {
     "id": 3398,
@@ -37386,7 +37386,7 @@
     "answer": false,
     "img": "/img_sign/243.png",
     "difficulty": "easy",
-    "explanation": "FALSO — Il segnale non riporta velocità consigliate, bensì velocità minime obbligatorie che devi mantenere per quella corsia."
+    "explanation": "Falso. Non sono velocità consigliate da non superare: sono velocità minime obbligatorie per corsia."
   },
   {
     "id": 3399,
@@ -37397,7 +37397,7 @@
     "answer": false,
     "img": "/img_sign/243.png",
     "difficulty": "easy",
-    "explanation": "FALSO — Con 80 km/h non puoi stare sulla corsia sinistra (minimo 80, quindi il limite è al minimo) e comunque non lo raggiungerei con 80: la regola richiede di stare sulla destra se la tua velocità è inferiore al minimo della sinistra."
+    "explanation": "Falso. Nella corsia di sinistra il minimo è 90 km/h: a 80 km/h non ci si può stare."
   },
   {
     "id": 3400,
@@ -37408,7 +37408,7 @@
     "answer": false,
     "img": "/img_sign/243.png",
     "difficulty": "easy",
-    "explanation": "Il segnale indica l'utilizzo delle corsie, non la direzione di circolazione. Un doppio senso avrebbe simboli diversi che mostrano chiaramente due sensi opposti."
+    "explanation": "Falso. Le frecce vanno tutte nello stesso verso: indica le corsie di un unico senso di marcia, con le velocità minime."
   },
   {
     "id": 3401,
@@ -37419,7 +37419,7 @@
     "answer": false,
     "img": "/img_sign/243.png",
     "difficulty": "easy",
-    "explanation": "Questo segnale prescrive l'uso delle corsie, non suggerisce velocità. I segnali di velocità consigliata hanno un design completamente diverso."
+    "explanation": "Falso. Non sono velocità consigliate ma velocità minime obbligatorie per corsia."
   },
   {
     "id": 3402,
@@ -64641,10 +64641,10 @@
     "category": "luci-dispositivi-acustici",
     "subcategory": "simbolo-fari-anabbaglianti",
     "question": "Il simbolo raffigurato è posto sul comando di accensione dei proiettori anabbaglianti",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/696.png",
     "difficulty": "easy",
-    "explanation": "Falso. Le linee orizzontali indicano i proiettori abbaglianti, non gli anabbaglianti."
+    "explanation": "Vero. Il proiettore con i raggi inclinati verso il basso è il simbolo degli anabbaglianti, che si trova sul loro comando."
   },
   {
     "id": 5877,
@@ -64652,10 +64652,10 @@
     "category": "luci-dispositivi-acustici",
     "subcategory": "simbolo-fari-anabbaglianti",
     "question": "Il simbolo raffigurato è posto su una spia a luce verde",
-    "answer": false,
+    "answer": true,
     "img": "/img_sign/696.png",
     "difficulty": "easy",
-    "explanation": "Falso. La spia dei proiettori abbaglianti è di colore blu, non verde."
+    "explanation": "Vero. La spia degli anabbaglianti è verde. Quella degli abbaglianti è blu."
   },
   {
     "id": 5878,
@@ -64663,10 +64663,10 @@
     "category": "luci-dispositivi-acustici",
     "subcategory": "simbolo-fari-anabbaglianti",
     "question": "Il simbolo raffigurato è posto su una spia a luce blu",
-    "answer": true,
+    "answer": false,
     "img": "/img_sign/696.png",
     "difficulty": "easy",
-    "explanation": "Vero. La spia degli abbaglianti è blu."
+    "explanation": "Falso. Gli anabbaglianti hanno la spia verde. La spia blu è quella degli abbaglianti, che hanno i raggi orizzontali."
   },
   {
     "id": 5879,
@@ -64688,7 +64688,7 @@
     "answer": false,
     "img": "/img_sign/696.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il simbolo con le frecce lampeggianti è relativo agli indicatori di direzione, non alle luci abbaglianti. Le spie degli abbaglianti hanno un simbolo diverso (fascio di luce orizzontale)."
+    "explanation": "Falso. I raggi inclinati verso il basso indicano gli anabbaglianti. Il simbolo degli abbaglianti ha i raggi orizzontali."
   },
   {
     "id": 5881,
@@ -65744,7 +65744,7 @@
     "answer": true,
     "img": "/img_sign/721.png",
     "difficulty": "medium",
-    "explanation": "Vero. Un livello basso di liquido idraulico nei freni fa accendere questa spia rossa: è pericoloso e va risarcito immediatamente."
+    "explanation": "Vero. Un livello basso di liquido idraulico nei freni fa accendere questa spia rossa: è pericoloso e va rabboccato subito, facendo controllare l’impianto."
   },
   {
     "id": 5977,
@@ -65788,7 +65788,7 @@
     "answer": false,
     "img": "/img_sign/721.png",
     "difficulty": "medium",
-    "explanation": "Il simbolo della cintura di sicurezza non riguarda la revisione periodica, che ha tempistiche diverse secondo il tipo di veicolo. Questa spia segnala un problema immediato di sicurezza, non una manutenzione futura."
+    "explanation": "Falso. La spia rossa con il punto esclamativo nel cerchio riguarda l'impianto frenante: segnala un problema da sistemare subito, non la revisione di legge."
   },
   {
     "id": 5981,
@@ -65799,7 +65799,7 @@
     "answer": false,
     "img": "/img_sign/721.png",
     "difficulty": "easy",
-    "explanation": "Il simbolo della cintura di sicurezza non indica dove si trova l'estintore. Gli estintori hanno simboli diversi e sono indicati in posizioni specifiche del veicolo."
+    "explanation": "Falso. È il simbolo della spia dei freni, non indica dove si trova l'estintore."
   },
   {
     "id": 5982,
@@ -65810,7 +65810,7 @@
     "answer": false,
     "img": "/img_sign/721.png",
     "difficulty": "easy",
-    "explanation": "Il simbolo della cintura non rappresenta parti dell'impianto elettrico ad alta tensione. È uno specifico indicatore di sicurezza dei passeggeri."
+    "explanation": "Falso. È il simbolo della spia dell'impianto frenante, non indica parti dell'impianto elettrico ad alta tensione."
   },
   {
     "id": 5983,
@@ -65821,7 +65821,7 @@
     "answer": false,
     "img": "/img_sign/721.png",
     "difficulty": "medium",
-    "explanation": "La spia della cintura segnala cinture non allacciate, non lo stato delle portiere. Le portiere aperte hanno segnalazioni diverse (spesso spie diverse o messaggi)."
+    "explanation": "Falso. La spia con il punto esclamativo nel cerchio riguarda i freni, non le portiere."
   },
   {
     "id": 5984,
