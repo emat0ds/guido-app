@@ -5904,7 +5904,7 @@
     "answer": true,
     "img": "/img_sign/1.png",
     "difficulty": "easy",
-    "explanation": "VERO — Il segnale 'strada deformata' è un segnale di pericolo: forma romboidale gialla, serve ad avvertire il conducente di un rischio."
+    "explanation": "È il segnale di dosso: un triangolo bianco con bordo rosso, la forma di tutti i segnali di pericolo. Avverte che la strada si alza: rallenta."
   },
   {
     "id": 537,
@@ -6003,7 +6003,7 @@
     "answer": false,
     "img": "/img_sign/1.png",
     "difficulty": "easy",
-    "explanation": "FALSO. Il segnale di 'dare precedenza' è un triangolo rosso con la punta in basso (triangolo invertito), non un rombo giallo. Il rombo giallo indica invece la 'strada con diritto di precedenza'."
+    "explanation": "È un segnale di pericolo (triangolo bianco con bordo rosso, qui il dosso), non di prescrizione. I segnali di prescrizione sono soprattutto rotondi: impongono obblighi o divieti."
   },
   {
     "id": 546,
@@ -6718,7 +6718,7 @@
     "answer": true,
     "img": "/img_sign/4.png",
     "difficulty": "easy",
-    "explanation": "Vero. Il segnale di curva pericolosa (rombo giallo con curva) è un segnale di pericolo che preannuncia un tratto di strada con rischi per la circolazione."
+    "explanation": "È il segnale di curva pericolosa a destra: triangolo bianco con bordo rosso. Come tutti i segnali di pericolo preannuncia un tratto di strada che richiede prudenza."
   },
   {
     "id": 611,
@@ -6806,7 +6806,7 @@
     "answer": false,
     "img": "/img_sign/4.png",
     "difficulty": "easy",
-    "explanation": "Falso. È un segnale di pericolo (rombo giallo), non di prescrizione (cerchio rosso/blu). I segnali di prescrizione impongono obblighi o divieti."
+    "explanation": "È un segnale di pericolo (triangolo bianco con bordo rosso con la curva), non di prescrizione: non impone nulla, ti avverte. I segnali di prescrizione sono rotondi, con bordo rosso o fondo blu."
   },
   {
     "id": 619,
@@ -6949,7 +6949,7 @@
     "answer": true,
     "img": "/img_sign/5.png",
     "difficulty": "easy",
-    "explanation": "VERO - È un segnale triangolare giallo, che è il formato standard per tutti i segnali di pericolo secondo il codice della strada."
+    "explanation": "La croce di Sant'Andrea è un segnale di pericolo: indica un passaggio a livello senza barriere. Non è triangolare, ma rientra comunque tra i segnali di pericolo."
   },
   {
     "id": 632,
@@ -6960,7 +6960,7 @@
     "answer": true,
     "img": "/img_sign/5.png",
     "difficulty": "easy",
-    "explanation": "VERO - Il simbolo della curva a sinistra nel triangolo giallo avverte di una curva pericolosa verso sinistra."
+    "explanation": "Il segnale di curva pericolosa a sinistra è un triangolo bianco con bordo rosso con la curva disegnata verso sinistra: ti avverte di rallentare prima della curva."
   },
   {
     "id": 633,
@@ -6982,7 +6982,7 @@
     "answer": true,
     "img": "/img_sign/5.png",
     "difficulty": "easy",
-    "explanation": "VERO - È la descrizione completa del segnale: curva a sinistra con visibilità ridotta, esattamente quello che rappresenta il triangolo giallo."
+    "explanation": "La curva pericolosa a sinistra si segnala proprio perché la visibilità è limitata: non vedi cosa c'è dopo la curva. Il segnale è un triangolo bianco con bordo rosso."
   },
   {
     "id": 635,
@@ -7290,7 +7290,7 @@
     "answer": true,
     "img": "/img_sign/6.png",
     "difficulty": "easy",
-    "explanation": "VERO. Il segnale di curva pericolosa (rombo giallo) è un segnale di pericolo che avverte il conducente di una situazione critica."
+    "explanation": "È il segnale di doppia curva: triangolo bianco con bordo rosso, quindi segnale di pericolo. Avverte di due curve ravvicinate."
   },
   {
     "id": 663,
@@ -9369,7 +9369,7 @@
     "answer": true,
     "img": "/img_sign/16.png",
     "difficulty": "easy",
-    "explanation": "VERO. È un segnale triangolare di pericolo (giallo con bordo rosso) che avverte di una situazione potenzialmente pericolosa."
+    "explanation": "È il segnale di semaforo: triangolo bianco con bordo rosso, quindi un segnale di pericolo che avverte che più avanti c'è un semaforo."
   },
   {
     "id": 852,
@@ -9468,7 +9468,7 @@
     "answer": false,
     "img": "/img_sign/16.png",
     "difficulty": "easy",
-    "explanation": "Il segnale di pericolo (triangolo giallo con bordo rosso) non è un segnale di prescrizione, bensì un segnale di avvertimento che ti avvisa di un pericolo sulla strada."
+    "explanation": "È un segnale di pericolo (triangolo bianco con bordo rosso, qui il semaforo), non di prescrizione: ti avverte, non ti impone un obbligo o un divieto."
   },
   {
     "id": 861,
@@ -9908,7 +9908,7 @@
     "answer": true,
     "img": "/img_sign/19.png",
     "difficulty": "easy",
-    "explanation": "VERO. Il segnale di restringimento raffigurato (triangolo giallo con due linee convergenti) preannuncia esattamente il restringimento della carreggiata su entrambi i lati, quindi devi moderare la velocità."
+    "explanation": "Il segnale di strettoia simmetrica preannuncia che la carreggiata si restringe su entrambi i lati: è un triangolo bianco con bordo rosso. Rallenta e tieni la destra."
   },
   {
     "id": 901,
@@ -9919,7 +9919,7 @@
     "answer": true,
     "img": "/img_sign/19.png",
     "difficulty": "easy",
-    "explanation": "VERO. I segnali triangolari gialli con bordo rosso sono segnali di pericolo: avvertono di situazioni pericolose che richiedono prudenza."
+    "explanation": "Tutti i segnali triangolari a fondo bianco con bordo rosso sono segnali di pericolo: ti avvertono di una situazione che richiede prudenza."
   },
   {
     "id": 902,
@@ -10029,7 +10029,7 @@
     "answer": false,
     "img": "/img_sign/19.png",
     "difficulty": "easy",
-    "explanation": "È falso perché è un segnale di pericolo (triangolare giallo), non di prescrizione (quelli sono rotondi blu o rossi)."
+    "explanation": "È un segnale di pericolo (triangolo bianco con bordo rosso), non di prescrizione. I segnali di prescrizione sono rotondi: bordo rosso per i divieti, fondo blu per gli obblighi."
   },
   {
     "id": 912,
@@ -10062,7 +10062,7 @@
     "answer": false,
     "img": "/img_sign/20.png",
     "difficulty": "easy",
-    "explanation": "È vero: il segnale triangolare giallo con le frecce che si restringono preannuncia esattamente il restringimento della carreggiata."
+    "explanation": "Il segnale raffigurato è la cunetta, non la strettoia: la strada si abbassa all'improvviso. Il restringimento della carreggiata ha un segnale diverso, con i bordi della strada che si avvicinano."
   },
   {
     "id": 915,
@@ -10117,7 +10117,7 @@
     "answer": true,
     "img": "/img_sign/20.png",
     "difficulty": "easy",
-    "explanation": "È vero: il segnale triangolare giallo è la forma tipica dei segnali di pericolo nel Codice della Strada."
+    "explanation": "È un triangolo bianco con bordo rosso: è la forma tipica dei segnali di pericolo nel Codice della Strada."
   },
   {
     "id": 920,
@@ -10370,7 +10370,7 @@
     "answer": true,
     "img": "/img_sign/22.png",
     "difficulty": "easy",
-    "explanation": "Vero. È un segnale triangolare giallo, quindi è un segnale di pericolo che ti avverte di una situazione particolare."
+    "explanation": "È il segnale di ponte mobile: un triangolo bianco con bordo rosso, quindi un segnale di pericolo."
   },
   {
     "id": 943,
@@ -10502,7 +10502,7 @@
     "answer": true,
     "img": "/img_sign/24.png",
     "difficulty": "easy",
-    "explanation": "VERO — Il segnale triangolo giallo con auto che sbanda preannuncia una strada con scarsa aderenza, anche senza condizioni speciali. È un pericolo potenziale della superficie stradale."
+    "explanation": "Il segnale di strada sdrucciolevole (auto che sbanda nel triangolo bianco con bordo rosso) avverte che il fondo può diventare scivoloso, per esempio con pioggia, ghiaccio o fango."
   },
   {
     "id": 955,
@@ -10788,7 +10788,7 @@
     "answer": true,
     "img": "/img_sign/25.png",
     "difficulty": "easy",
-    "explanation": "Vero. Il segnale di bambini è un triangolo giallo con bordo rosso, che rientra nella categoria dei segnali di pericolo secondo il codice della strada."
+    "explanation": "Il segnale di bambini è un triangolo bianco con bordo rosso, quindi un segnale di pericolo: vicino a scuole o giardini possono attraversare all'improvviso."
   },
   {
     "id": 981,
@@ -11261,7 +11261,7 @@
     "answer": true,
     "img": "/img_sign/28.png",
     "difficulty": "easy",
-    "explanation": "VERO. Ha forma di rombo giallo e serve ad avvertire di un pericolo: l'incontro con traffico proveniente da direzione opposta."
+    "explanation": "È il segnale di doppio senso di circolazione: triangolo bianco con bordo rosso. Avverte che puoi incontrare veicoli che arrivano dalla direzione opposta."
   },
   {
     "id": 1024,
@@ -11448,7 +11448,7 @@
     "answer": true,
     "img": "/img_sign/30.png",
     "difficulty": "medium",
-    "explanation": "VERO. Il segnale di pericolo (triangolo giallo) raffigurato avverte di una situazione che richiede prudenza: se la manovra di retromarcia è necessaria in quel tratto, occorre usare maggiore cautela."
+    "explanation": "È il segnale di sbocco su molo o su argine: in fondo alla strada c'è l'acqua. Per questo in retromarcia serve particolare prudenza."
   },
   {
     "id": 1041,
@@ -11976,7 +11976,7 @@
     "answer": true,
     "img": "/img_sign/34.png",
     "difficulty": "easy",
-    "explanation": "VERO. Il segnale semaforo è un triangolo giallo con bordo rosso: è un segnale di pericolo che avverte di una situazione che richiede attenzione."
+    "explanation": "Il segnale di semaforo è un triangolo bianco con bordo rosso: è un segnale di pericolo che avverte che più avanti c'è un semaforo."
   },
   {
     "id": 1089,
@@ -11998,7 +11998,7 @@
     "answer": true,
     "img": "/img_sign/34.png",
     "difficulty": "easy",
-    "explanation": "VERO. Il segnale di preavviso (triangolo giallo) ti avverte di un pericolo: devi sempre moderare la velocità per essere pronto a fermarti se necessario."
+    "explanation": "Il segnale avverte che più avanti c'è un semaforo: modera la velocità per riuscire a fermarti se trovi il rosso."
   },
   {
     "id": 1091,
@@ -12020,7 +12020,7 @@
     "answer": true,
     "img": "/img_sign/34.png",
     "difficulty": "easy",
-    "explanation": "VERO. Il segnale triangolare giallo con semaforo preannuncia un semaforo il cui colore rosso si trova in posizione verticale (in alto)."
+    "explanation": "Nel triangolo le tre luci sono disegnate una sopra l'altra: il segnale preannuncia un semaforo con le luci in verticale."
   },
   {
     "id": 1093,
@@ -12108,7 +12108,7 @@
     "answer": false,
     "img": "/img_sign/34.png",
     "difficulty": "easy",
-    "explanation": "Il segnale di pericolo (rombo giallo) ha sempre il centro bianco o vuoto, mai una luce gialla fissa al centro. Le luci fisse gialle si trovano su altri segnali."
+    "explanation": "I colori del semaforo nel triangolo sono solo disegnati: il segnale non contiene luci accese, tanto meno una luce gialla fissa al centro."
   },
   {
     "id": 1101,
@@ -18015,7 +18015,7 @@
     "answer": false,
     "img": "/img_sign/85.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il disco rosso è il divieto di sosta effettivo, non un preavviso. Il preavviso avrebbe un'altra simbologia (triangolo giallo)."
+    "explanation": "È il segnale di divieto di fermata (croce rossa su fondo blu), non un preavviso: vale dal punto in cui è messo. Il divieto di sosta ha una sola barra obliqua."
   },
   {
     "id": 1638,
@@ -19016,7 +19016,7 @@
     "answer": false,
     "img": "/img_sign/97.png",
     "difficulty": "easy",
-    "explanation": "FALSO. È un segnale di PREAVVISO (triangolo giallo in alcuni contesti o rettangolo blu), non di indicazione: ti avvisa, non ti ordina direttamente."
+    "explanation": "È il preavviso di direzione obbligatoria (freccia curva su fondo blu): è un segnale di obbligo, cioè di prescrizione, non di indicazione."
   },
   {
     "id": 1729,
@@ -19775,7 +19775,7 @@
     "answer": false,
     "img": "/img_sign/95.png",
     "difficulty": "easy",
-    "explanation": "Falso. Non è un segnale di pericolo (che sarebbero gialli con bordo rosso), ma un segnale di obbligo blu che impone la svolta."
+    "explanation": "Non è un segnale di pericolo (quelli sono triangoli bianchi con bordo rosso): è la direzione obbligatoria a destra, un segnale di obbligo rotondo a fondo blu."
   },
   {
     "id": 1798,
@@ -19907,7 +19907,7 @@
     "answer": false,
     "img": "/img_sign/95.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il preavviso di curva è un triangolo giallo; se il segnale ha forma diversa, non indica questo pericolo."
+    "explanation": "La curva a destra si preannuncia con un triangolo bianco con bordo rosso. Questo è un segnale rotondo blu: la direzione obbligatoria a destra."
   },
   {
     "id": 1810,
@@ -20050,7 +20050,7 @@
     "answer": true,
     "img": "/img_sign/96.png",
     "difficulty": "easy",
-    "explanation": "VERO. È un segnale di presegnalazione (triangolare giallo), posizionato prima dell'incrocio per avvertire il conducente delle manovre possibili."
+    "explanation": "La freccia curva su fondo blu è il preavviso di direzione obbligatoria: si mette prima dell'incrocio per dirti in anticipo dove dovrai andare."
   },
   {
     "id": 1823,
@@ -20160,7 +20160,7 @@
     "answer": false,
     "img": "/img_sign/96.png",
     "difficulty": "easy",
-    "explanation": "È falso perché i segnali di preavviso hanno forma di **rombo giallo**, non circolare. Questa forma circolare blu indica tutt'altro."
+    "explanation": "Non è un segnale di pericolo: la freccia curva su fondo blu è il preavviso di direzione obbligatoria, un segnale di obbligo. I segnali di pericolo sono triangoli bianchi con bordo rosso."
   },
   {
     "id": 1833,
@@ -20171,7 +20171,7 @@
     "answer": false,
     "img": "/img_sign/96.png",
     "difficulty": "easy",
-    "explanation": "È falso perché una corsia di decelerazione si preannuncia con segnali a rombo giallo, non con un segnale circolare di obbligo."
+    "explanation": "Il segnale rotondo blu con la freccia curva è il preavviso di direzione obbligatoria: ti dice dove dovrai svoltare, non preannuncia una corsia di decelerazione."
   },
   {
     "id": 1834,
@@ -20182,7 +20182,7 @@
     "answer": false,
     "img": "/img_sign/96.png",
     "difficulty": "easy",
-    "explanation": "È falso perché il senso unico si preannuncia con un segnale a rombo giallo, non con un'indicazione circolare di obbligo con frecce."
+    "explanation": "Non preannuncia un senso unico: è il preavviso di direzione obbligatoria, un segnale di obbligo rotondo a fondo blu con la freccia curva."
   },
   {
     "id": 1835,
@@ -20721,7 +20721,7 @@
     "answer": false,
     "img": "/img_sign/99.png",
     "difficulty": "easy",
-    "explanation": "Falso. Non è un segnale di pericolo ma di obbligo (segnale blu). Le biforcazioni pericolose si indicano con segnali di avvertimento gialli."
+    "explanation": "Non è un segnale di pericolo ma di obbligo (rotondo, fondo blu): indica le direzioni consentite. Le biforcazioni pericolose si segnalano con triangoli bianchi con bordo rosso."
   },
   {
     "id": 1884,
@@ -21073,7 +21073,7 @@
     "answer": false,
     "img": null,
     "difficulty": "easy",
-    "explanation": "FALSO. Questo è un segnale di obbligo (forma circolare), non di pericolo. Una discesa pericolosa si segnala con un triangolo giallo."
+    "explanation": "Una discesa pericolosa si segnala con un triangolo bianco con bordo rosso con la pendenza in percentuale, non con un segnale rotondo di obbligo."
   },
   {
     "id": 1916,
@@ -21095,7 +21095,7 @@
     "answer": false,
     "img": "/img_sign/101.png",
     "difficulty": "easy",
-    "explanation": "FALSO. È un segnale di obbligo immediato, non un preannuncio (che sarebbe un triangolo giallo)."
+    "explanation": "È il passaggio obbligatorio a sinistra (freccia obliqua verso il basso): indica da che parte passare, per esempio per superare un ostacolo. Non preannuncia una svolta."
   },
   {
     "id": 1918,
@@ -21502,7 +21502,7 @@
     "answer": false,
     "img": "/img_sign/103.png",
     "difficulty": "easy",
-    "explanation": "Falso. Non vieta nulla. I segnali di divieto hanno il cerchio rosso: questo è un triangolo giallo di avvertimento."
+    "explanation": "Non vieta nulla: è un segnale di obbligo (rotondo, fondo blu) che indica le direzioni consentite, a destra e a sinistra. I segnali di divieto hanno il bordo rosso."
   },
   {
     "id": 1955,
@@ -21601,7 +21601,7 @@
     "answer": true,
     "img": "/img_sign/971.png",
     "difficulty": "medium",
-    "explanation": "VERO. Su strade extraurbane il segnale di pericolo (cartello giallo con rotatoria) precede il segnale di obbligo (blu) per avvisare in anticipo della rotatoria."
+    "explanation": "Fuori dai centri abitati, prima del segnale blu di rotatoria (obbligo) trovi il triangolo bianco con bordo rosso di circolazione rotatoria (pericolo), che ti avvisa in anticipo."
   },
   {
     "id": 1964,
@@ -23966,7 +23966,7 @@
     "answer": true,
     "img": "/img_sign/41.png",
     "difficulty": "easy",
-    "explanation": "VERO - Fuori dai centri abitati, il segnale STOP è preceduto dal cartello di preavviso (triangolo giallo con STOP) per avvertire il conducente in anticipo."
+    "explanation": "Fuori dai centri abitati lo STOP è preceduto dal suo preavviso: il triangolo con la punta in basso con il pannello STOP e la distanza."
   },
   {
     "id": 2179,
@@ -24043,7 +24043,7 @@
     "answer": false,
     "img": "/img_sign/41.png",
     "difficulty": "medium",
-    "explanation": "FALSO. Lo stop è posizionato sulla linea di arresto, non 150 metri prima; il segnale di preavviso (triangolo giallo) si trova a 150 metri."
+    "explanation": "Lo STOP si mette dove ci si deve fermare, in corrispondenza della striscia di arresto, non 150 metri prima. Prima c'è eventualmente il suo preavviso."
   },
   {
     "id": 2186,
@@ -24230,7 +24230,7 @@
     "answer": false,
     "img": "/img_sign/42.png",
     "difficulty": "easy",
-    "explanation": "FALSO: Questo è il segnale di preavviso STOP, non di semaforo. Il triangolo giallo con il rosso-bianco preannuncia uno STOP, non un semaforo."
+    "explanation": "Il segnale raffigurato è il dosso, non il preavviso di un semaforo. Il semaforo si preannuncia con un triangolo che mostra le tre luci."
   },
   {
     "id": 2203,
@@ -24241,7 +24241,7 @@
     "answer": true,
     "img": "/img_sign/43.png",
     "difficulty": "easy",
-    "explanation": "VERO: Il triangolo giallo è esattamente il segnale di preavviso che avvisa della prossima presenza di uno STOP (fermarsi e dare precedenza)."
+    "explanation": "Il triangolo con la punta in basso con il pannello STOP e la distanza è il preavviso di fermarsi e dare precedenza: lo STOP vero arriva più avanti."
   },
   {
     "id": 2204,
@@ -24252,7 +24252,7 @@
     "answer": true,
     "img": "/img_sign/43.png",
     "difficulty": "easy",
-    "explanation": "VERO: È proprio la funzione del segnale triangolare giallo: preannunciare lo STOP a circa 320 metri di distanza."
+    "explanation": "Il pannello sopra il triangolo indica la distanza: lo STOP che ti aspetta è a 320 metri."
   },
   {
     "id": 2205,
@@ -28311,7 +28311,7 @@
     "answer": false,
     "img": "/img_sign/563.png",
     "difficulty": "easy",
-    "explanation": "FALSO. La striscia trasversale di arresto si abbina con STOP e semafori rossi, non con il segnale 'DARE PRECEDENZA' (che è un triangolo giallo). Quest'ultimo non richiede una linea di arresto."
+    "explanation": "La striscia continua si abbina allo STOP (e al semaforo). Con il dare precedenza (triangolo bianco con bordo rosso e la punta in basso) si usa una striscia discontinua, a tratti."
   },
   {
     "id": 2574,
@@ -33228,7 +33228,7 @@
     "answer": false,
     "img": "/img_sign/254.png",
     "difficulty": "easy",
-    "explanation": "Il segnale con il triangolo giallo e rosso che raffigura un distributore di carburante non indica un'area di sosta, ma preavvisa la presenza di un distributore nelle vicinanze."
+    "explanation": "Il segnale (pittogramma su fondo blu) indica un distributore di carburante, non un'area di sosta. Per l'area di sosta c'è un segnale diverso."
   },
   {
     "id": 3021,
@@ -33503,7 +33503,7 @@
     "answer": false,
     "img": "/img_sign/166.png",
     "difficulty": "easy",
-    "explanation": "FALSO. Non c'è nessun preavviso di passaggio a livello in questo segnale. I passaggi a livello hanno segnali caratteristici (rombi gialli con strisce rosse), non quadrati blu."
+    "explanation": "È un preavviso di intersezione in centro abitato (fondo bianco) con le indicazioni per centro e stazione: non segnala un passaggio a livello, che si preannuncia con un triangolo di pericolo."
   },
   {
     "id": 3046,
@@ -33778,7 +33778,7 @@
     "answer": true,
     "img": "/img_sign/169.png",
     "difficulty": "easy",
-    "explanation": "Un segnale che raffigura un incrocio è un preavviso (cartello rombo giallo). Senza vedere l'immagine esatta, se mostra due strade che si incrociano in zona urbana, l'affermazione è vera."
+    "explanation": "Il fondo bianco dice che il preavviso di intersezione è in centro abitato: le frecce mostrano le direzioni dell'incrocio che stai per incontrare."
   },
   {
     "id": 3071,
@@ -33888,7 +33888,7 @@
     "answer": true,
     "img": "/img_sign/170.png",
     "difficulty": "easy",
-    "explanation": "Il segnale di preavviso incrocio (rombo giallo) si trova su strade extraurbane per avvertire con anticipo della presenza di un incrocio. È corretto."
+    "explanation": "Il fondo blu indica che il preavviso di intersezione è su strada extraurbana. Il verde si usa per le autostrade, il bianco nei centri abitati."
   },
   {
     "id": 3081,
@@ -33976,7 +33976,7 @@
     "answer": false,
     "img": "/img_sign/170.png",
     "difficulty": "easy",
-    "explanation": "I segnali di preavviso (rombi gialli) e di destinazione (rettangoli blu/verdi) sono segnali informativi o di pericolo, non di obbligo. Falso."
+    "explanation": "È un segnale di indicazione (preavviso di intersezione su fondo blu, con le destinazioni), non di obbligo."
   },
   {
     "id": 3089,
@@ -35791,7 +35791,7 @@
     "answer": false,
     "img": "/img_sign/216.png",
     "difficulty": "easy",
-    "explanation": "Le curve in successione si segnalano con uno specifico triangolo giallo di pericolo; questo è un segnale informativo rettangolare diverso."
+    "explanation": "Le curve in successione si segnalano con un triangolo bianco con bordo rosso. Questo è un segnale che indica il nome di un fiume."
   },
   {
     "id": 3254,
@@ -35890,7 +35890,7 @@
     "answer": true,
     "img": "/img_sign/218.png",
     "difficulty": "easy",
-    "explanation": "VERO. Fuori dai centri abitati il segnale informativo dell'attraversamento pedonale va sempre preceduto dal cartello di pericolo giallo."
+    "explanation": "Fuori dai centri abitati il segnale di attraversamento pedonale (quadrato blu) è preceduto dal segnale di pericolo: triangolo bianco con bordo rosso con il pedone."
   },
   {
     "id": 3263,
@@ -35934,7 +35934,7 @@
     "answer": false,
     "img": "/img_sign/218.png",
     "difficulty": "easy",
-    "explanation": "FALSO. Il segnale informativo si trova direttamente sulle strisce, non 150 metri prima; quello a 150 metri è il cartello di pericolo giallo."
+    "explanation": "Il segnale quadrato blu si mette sull'attraversamento pedonale, non 150 metri prima. Prima, se serve, c'è il triangolo di pericolo."
   },
   {
     "id": 3267,
@@ -35956,7 +35956,7 @@
     "answer": false,
     "img": "/img_sign/218.png",
     "difficulty": "easy",
-    "explanation": "FALSO. Questo segnale indica un attraversamento pedonale generico; la scuola ha un segnale di pericolo giallo specifico diverso."
+    "explanation": "Questo segnale indica un attraversamento pedonale. Vicino alle scuole si usa il segnale di pericolo bambini (triangolo bianco con bordo rosso)."
   },
   {
     "id": 3269,
@@ -38288,7 +38288,7 @@
     "answer": false,
     "img": "/img_sign/252.png",
     "difficulty": "easy",
-    "explanation": "Falso. Il segnale indica il confine di Stato, non i lavori in corso. I cantonieri al lavoro hanno un segnale diverso (triangolare giallo con figure di operai)."
+    "explanation": "Il segnale indica l'assistenza meccanica (officina), non i lavori in corso. I lavori si segnalano con il triangolo di pericolo con l'operaio."
   },
   {
     "id": 3481,
@@ -38728,7 +38728,7 @@
     "answer": true,
     "img": "/img_sign/251.png",
     "difficulty": "easy",
-    "explanation": "VERO. Il segnale di preavviso cantiere (rombo giallo con uomini che lavorano) si trova sempre prima dell'incrocio che precede la zona di lavori stradali, per avvisarti in anticipo."
+    "explanation": "I segnali a fondo giallo sono temporanei e legati ai cantieri: questo, con freccia e camion, indica la deviazione per i mezzi pesanti e si trova vicino all'incrocio prima del cantiere."
   },
   {
     "id": 3521,
@@ -40620,7 +40620,7 @@
     "answer": false,
     "img": "/img_sign/121.png",
     "difficulty": "easy",
-    "explanation": "FALSO. La pendenza di una strada è indicata da un segnale diverso (il triangolo giallo con percentuale), non da un pannello integrativo numerico."
+    "explanation": "La pendenza si indica con un segnale di pericolo (triangolo bianco con bordo rosso con la percentuale), non con un pannello integrativo con una distanza."
   },
   {
     "id": 3693,
