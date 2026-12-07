@@ -70,9 +70,9 @@ export const ORDER_EXERCISES: OrderExercise[] = [
       },
       {
         id: 'posizione-specchietti',
-        before: ['sedile', 'schienale', 'volante'],
+        before: ['sedile', 'schienale'],
         after: ['specchietti'],
-        why: 'Gli specchietti si regolano quando sei già nella posizione di guida giusta: se dopo sposti sedile, schienale o volante, devi rifarli.',
+        why: 'Gli specchietti si regolano quando sei già seduto nella posizione giusta: se dopo sposti il sedile o lo schienale cambia la posizione dei tuoi occhi e devi rifarli. Il volante invece non sposta la testa.',
       },
       {
         id: 'sedile-cintura',
