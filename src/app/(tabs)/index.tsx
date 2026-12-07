@@ -3,6 +3,7 @@ import { useRouter } from 'expo-router';
 import { useEffect, useMemo } from 'react';
 import Svg, { Circle } from 'react-native-svg';
 import { spacing, DISPLAY_FONT, SIGN } from '@/constants/theme';
+import { EXAM_TOTAL_QUESTIONS, EXAM_DURATION_MINUTES, EXAM_MAX_ERRORS } from '@/lib/exam';
 import { useTheme } from '@/contexts/ThemeContext';
 import { StreakBar } from '@/components/StreakBar';
 import { DailyGoalCard } from '@/components/DailyGoalCard';
@@ -81,11 +82,11 @@ export default function HomeScreen({ refreshKey }: TabScreenProps) {
 
         <SignCard tone="blue" onPress={() => router.push('/esame' as any)} innerStyle={styles.examInner} accessibilityLabel="Esame simulato">
           <View style={styles.speedSign}>
-            <Text style={styles.speedSignText}>40</Text>
+            <Text style={styles.speedSignText}>{EXAM_TOTAL_QUESTIONS}</Text>
           </View>
           <View style={{ flex: 1, gap: 4 }}>
             <Text style={styles.examTitle}>Esame simulato</Text>
-            <Text style={styles.examSub}>40 domande · 30 minuti · 4 errori max</Text>
+            <Text style={styles.examSub}>{EXAM_TOTAL_QUESTIONS} domande · {EXAM_DURATION_MINUTES} minuti · {EXAM_MAX_ERRORS} errori max</Text>
           </View>
           <IconArrow color="#FFFFFF" />
         </SignCard>

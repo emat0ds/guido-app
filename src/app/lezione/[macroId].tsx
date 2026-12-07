@@ -367,7 +367,7 @@ export default function LezioneScreen() {
           <View style={styles.modalBox}>
             {showGuidoModal === 'upsell_premium' ? (
               <>
-                <Text style={styles.modalTitle}>✨ Chiedi a Guido</Text>
+                <Text style={styles.modalTitle}>Chiedi a Guido</Text>
                 <Text style={styles.modalBody}>
                   Ottieni spiegazioni personalizzate dall'AI per ogni domanda.{'\n\n'}
                   Con <Text style={{ fontWeight: '700' }}>Guido Premium</Text> hai:{'\n'}
@@ -396,7 +396,7 @@ export default function LezioneScreen() {
               </>
             ) : (
               <>
-                <Text style={styles.modalTitle}>💬 Richieste esaurite</Text>
+                <Text style={styles.modalTitle}>Richieste esaurite</Text>
                 <Text style={styles.modalBody}>
                   Hai usato tutte le tue domande a Guido.{'\n\n'}
                   Ricarica <Text style={{ fontWeight: '700' }}>200 domande</Text> per continuare a ricevere spiegazioni AI.
@@ -462,7 +462,7 @@ export default function LezioneScreen() {
                       <ActivityIndicator size="small" color="#0A4DA2" />
                     ) : (
                       <Text style={styles.guidoButtonText}>
-                        💬 Chiedi a Guido{hasPremium ? ` (${guidoRequests})` : ' ✨'}
+                        Chiedi a Guido{hasPremium ? ` (${guidoRequests})` : ''}
                       </Text>
                     )}
                   </TouchableOpacity>

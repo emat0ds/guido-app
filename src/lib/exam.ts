@@ -1,8 +1,10 @@
 import { getQuestionsByMacroId, getRandomQuestions, Question } from './questions';
 
-export const EXAM_DURATION_SECONDS = 30 * 60;
-export const EXAM_TOTAL_QUESTIONS = 40;
-export const EXAM_MAX_ERRORS = 4;
+// Formato dell'esame di teoria patente B: 30 domande vero/falso, 20 minuti, al massimo 3 errori.
+export const EXAM_DURATION_MINUTES = 20;
+export const EXAM_DURATION_SECONDS = EXAM_DURATION_MINUTES * 60;
+export const EXAM_TOTAL_QUESTIONS = 30;
+export const EXAM_MAX_ERRORS = 3;
 
 export interface ExamSession {
   questions: Question[];
@@ -12,11 +14,11 @@ export interface ExamSession {
 }
 
 const EXAM_DISTRIBUTION = [
-  { macroIds: ['la-strada'], count: 10 },
-  { macroIds: ['segnali-stradali', 'segnaletica-avanzata'], count: 12 },
-  { macroIds: ['manovre'], count: 9 },
-  { macroIds: ['il-veicolo'], count: 4 },
-  { macroIds: ['documenti-responsabilita'], count: 3 },
+  { macroIds: ['la-strada'], count: 7 },
+  { macroIds: ['segnali-stradali', 'segnaletica-avanzata'], count: 9 },
+  { macroIds: ['manovre'], count: 7 },
+  { macroIds: ['il-veicolo'], count: 3 },
+  { macroIds: ['documenti-responsabilita'], count: 2 },
   { macroIds: ['salute-ambiente'], count: 2 },
 ];
 

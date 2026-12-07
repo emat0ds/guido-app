@@ -12,7 +12,7 @@ import {
 import { useRouter } from 'expo-router';
 import { spacing, DISPLAY_FONT } from '@/constants/theme';
 import { useTheme } from '@/contexts/ThemeContext';
-import { buildExamSession } from '@/lib/exam';
+import { buildExamSession, EXAM_TOTAL_QUESTIONS, EXAM_DURATION_MINUTES, EXAM_MAX_ERRORS } from '@/lib/exam';
 import { saveExamSession } from '@/lib/storage';
 import {
   isPremium,
@@ -128,25 +128,25 @@ export default function EsameScreen() {
 
         <View style={styles.statsRow}>
           <View style={styles.statBox}>
-            <Text style={styles.statNumber}>40</Text>
+            <Text style={styles.statNumber}>{EXAM_TOTAL_QUESTIONS}</Text>
             <Text style={styles.statLabel}>domande</Text>
           </View>
           <View style={styles.statBox}>
-            <Text style={styles.statNumber}>30'</Text>
+            <Text style={styles.statNumber}>{EXAM_DURATION_MINUTES}'</Text>
             <Text style={styles.statLabel}>minuti</Text>
           </View>
           <View style={styles.statBox}>
-            <Text style={styles.statNumber}>4</Text>
+            <Text style={styles.statNumber}>{EXAM_MAX_ERRORS}</Text>
             <Text style={styles.statLabel}>errori max</Text>
           </View>
         </View>
 
         <View style={styles.infoBox}>
           <Text style={styles.infoTitle}>Come funziona</Text>
-          <Text style={styles.infoItem}>• Le domande coprono tutte le macro-aree</Text>
+          <Text style={styles.infoItem}>• {EXAM_TOTAL_QUESTIONS} domande vero/falso su tutti gli argomenti, come all'esame vero</Text>
           <Text style={styles.infoItem}>• Non vedi il feedback durante l'esame</Text>
-          <Text style={styles.infoItem}>• Devi rispondere entro 30 minuti</Text>
-          <Text style={styles.infoItem}>• Con 4 o meno errori: PROMOSSO</Text>
+          <Text style={styles.infoItem}>• Devi rispondere entro {EXAM_DURATION_MINUTES} minuti</Text>
+          <Text style={styles.infoItem}>• Con {EXAM_MAX_ERRORS} errori o meno: PROMOSSO</Text>
           <Text style={styles.infoItem}>• Dopo puoi rivedere tutto con Guido</Text>
         </View>
 

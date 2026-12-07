@@ -51,7 +51,7 @@ export function BadgeSign({ id, size = 52, locked = false }: { id: string; size?
       return (
         <Svg width={size} height={size} viewBox="0 0 40 40">
           <Circle cx="20" cy="20" r="17" fill="#FFFFFF" stroke={red} strokeWidth={5} />
-          <Num n="40" color={ink} />
+          <Num n="30" color={ink} />
         </Svg>
       );
     case 'semaforo-verde':

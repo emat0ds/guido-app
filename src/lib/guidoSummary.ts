@@ -19,7 +19,7 @@ export interface GuidoSummaryInput {
   strongestMacroTitle?: string;    // area con accuratezza più alta
   weakestMacroTitle?: string;      // area con accuratezza più bassa
   readinessScore: number;          // 0-100
-  lastExamScore?: number;          // es. 32/40
+  lastExamScore?: number;          // es. 28/30
   lastExamPassed?: boolean;
 }
 
@@ -62,9 +62,9 @@ export function generateGuidoSummary(p: GuidoSummaryInput): string {
   // ── Esame simulato ──────────────────────────────────────────────────────────
   if (p.lastExamScore !== undefined) {
     if (p.lastExamPassed) {
-      lines.push(`Nell'ultimo simulato hai preso ${p.lastExamScore}/40 — promosso. Continua così.`);
+      lines.push(`Nell'ultimo simulato hai preso ${p.lastExamScore}/30 — promosso. Continua così.`);
     } else {
-      lines.push(`Nell'ultimo simulato hai preso ${p.lastExamScore}/40 — non ancora sufficiente, ma ci sei vicino.`);
+      lines.push(`Nell'ultimo simulato hai preso ${p.lastExamScore}/30 — non ancora sufficiente, ma ci sei vicino.`);
     }
   }
 
