@@ -261,6 +261,8 @@ export interface MacroDetailStats {
   masteredCount: number;  // domande dominate (timesCorrect >= 3)
   recoveryCount: number;  // domande prima sbagliate, ora anche corrette
   accuracy: number;       // % corrette su totale tentativi (0-100)
+  totalAttempts: number;  // tentativi totali (giuste + sbagliate, ripetizioni comprese)
+  correctAttempts: number; // tentativi giusti
   hardestQuestions: Array<{ id: number; timesWrong: number; timesCorrect: number }>;
 }
 
@@ -283,7 +285,7 @@ export async function getMacroDetailStats(macroId: string): Promise<MacroDetailS
     .sort((a, b) => b.timesWrong - a.timesWrong)
     .slice(0, 5);
 
-  return { macroId, answeredCount, correctCount, masteredCount, recoveryCount, accuracy, hardestQuestions };
+  return { macroId, answeredCount, correctCount, masteredCount, recoveryCount, accuracy, totalAttempts, correctAttempts: totalCorrect, hardestQuestions };
 }
 
 // ─── Stats: ricalcolo dai QuestionState (fonte di verità) ────────────────────
@@ -291,7 +293,8 @@ export async function getMacroDetailStats(macroId: string): Promise<MacroDetailS
 /**
  * Ricalcola MacroProgress contando domande uniche, non risposte cumulative.
  * - correctAnswers = domande con almeno 1 risposta corretta
- * - wrongAnswers   = domande con almeno 1 risposta sbagliata
+ * - wrongAnswers   = domande sbagliate e non ancora risposte giuste
+ *   (così correctAnswers + wrongAnswers = domande viste, senza contarle due volte)
  * - masteredCount  = domande dominate (timesCorrect >= 3)
  */
 export async function recalculateMacroProgress(
@@ -302,7 +305,7 @@ export async function recalculateMacroProgress(
   const stateValues = Object.values(states) as QuestionState[];
 
   const correctAnswers = stateValues.filter((s) => s.timesCorrect > 0).length;
-  const wrongAnswers = stateValues.filter((s) => s.timesWrong > 0).length;
+  const wrongAnswers = stateValues.filter((s) => s.timesWrong > 0 && s.timesCorrect === 0).length;
   const masteredCount = stateValues.filter((s) => s.mastered).length;
 
   const progress: UserProgress = {
@@ -322,7 +325,8 @@ export async function recalculateMacroProgress(
  * Migration one-time: riporta i MacroProgress al valore corretto
  * leggendo i QuestionState reali. Sicura da eseguire più volte (idempotente).
  */
-const MIGRATION_STATS_V1 = 'stats_migration_v1';
+// v2 (3.0): wrongAnswers non conta più le domande poi risposte giuste.
+const MIGRATION_STATS_V1 = 'stats_migration_v2';
 
 export async function runStatsMigrationIfNeeded(
   macros: Array<{ id: string; totalQuestions: number }>
@@ -331,7 +335,7 @@ export async function runStatsMigrationIfNeeded(
   if (done === 'true') return;
   await Promise.all(macros.map((m) => recalculateMacroProgress(m.id, m.totalQuestions)));
   await AsyncStorage.setItem(MIGRATION_STATS_V1, 'true');
-  console.log('[Migration] stats_migration_v1 completata');
+  console.log('[Migration] stats_migration_v2 completata');
 }
 
 // ─────────────────────────────────────────────────────────────────────────────

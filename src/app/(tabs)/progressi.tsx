@@ -56,7 +56,7 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
   const [macroStats, setMacroStats] = useState<Record<string, MacroDetailStats>>({});
   const [weekData, setWeekData] = useState<Array<{
     short: string; isToday: boolean;
-    questions: number; accuracy: number;
+    questions: number; accuracy: number; minutes: number;
   }>>([]);
   const [weekVsLastWeek, setWeekVsLastWeek] = useState<{ thisWeek: number; lastWeek: number }>({ thisWeek: 0, lastWeek: 0 });
   const [guidoText, setGuidoText] = useState<string>('');
@@ -88,7 +88,7 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
         const acc = stats.questionsAnswered > 0
           ? Math.round((stats.correctCount / stats.questionsAnswered) * 100)
           : 0;
-        return { day: dateStr, short, isToday, questions: stats.questionsAnswered, accuracy: acc };
+        return { day: dateStr, short, isToday, questions: stats.questionsAnswered, accuracy: acc, minutes: stats.minutesStudied ?? 0 };
       })
       .sort((a, b) => new Date(a.day).getTime() - new Date(b.day).getTime());
 
@@ -116,16 +116,20 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
     () => Object.values(macroStats).reduce((sum, s) => sum + s.recoveryCount, 0),
     [macroStats]
   );
-  const globalAccuracy = totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0;
+  // Accuratezza = risposte giuste su tutti i tentativi (non "domande azzeccate almeno una volta").
+  const totalAttempts = Object.values(macroStats).reduce((sum, s) => sum + (s.totalAttempts ?? 0), 0);
+  const correctAttempts = Object.values(macroStats).reduce((sum, s) => sum + (s.correctAttempts ?? 0), 0);
+  const globalAccuracy = totalAttempts > 0 ? Math.round((correctAttempts / totalAttempts) * 100) : 0;
 
   // Aggiorna il testo di Guido quando anche streak e masteredCount sono disponibili
   useEffect(() => {
     if (statsLoading || !progress || Object.keys(macroStats).length === 0) return;
     const totAnswered = Object.values(macroStats).reduce((s, m) => s + m.answeredCount, 0);
-    const totCorrect = Object.values(macroStats).reduce((s, m) => s + m.correctCount, 0);
-    const gAccuracy = totAnswered > 0 ? Math.round((totCorrect / totAnswered) * 100) : 0;
+    const totAtt = Object.values(macroStats).reduce((s, m) => s + (m.totalAttempts ?? 0), 0);
+    const totAttOk = Object.values(macroStats).reduce((s, m) => s + (m.correctAttempts ?? 0), 0);
+    const gAccuracy = totAtt > 0 ? Math.round((totAttOk / totAtt) * 100) : 0;
     const avgQ = weekVsLastWeek.thisWeek / 7;
-    const avgMin = weekData.reduce((s, d) => s + ((d as any).minutes || 0), 0) / 7;
+    const avgMin = weekData.reduce((s, d) => s + (d.minutes || 0), 0) / 7;
 
     const eligible = Object.values(macroStats).filter((m) => m.answeredCount >= 10);
     const strongest = eligible.length > 0 ? eligible.reduce((b, m) => m.accuracy > b.accuracy ? m : b) : null;

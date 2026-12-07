@@ -121,7 +121,7 @@ export default function EsameScreen() {
         <TouchableOpacity onPress={() => router.back()} hitSlop={12}>
           <Text style={styles.backLink}>← Indietro</Text>
         </TouchableOpacity>
-        <Text style={styles.title}>Esame Simulato</Text>
+        <Text style={styles.title}>Esame simulato</Text>
         <Text style={styles.subtitle}>
           Allenati come se fossi alla motorizzazione.
         </Text>
