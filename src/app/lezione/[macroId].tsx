@@ -241,7 +241,10 @@ export default function LezioneScreen() {
         }),
       });
       const data = await res.json();
-      setGuidoText(data.response);
+      // Il server risponde con { reply }; { response } resta per le versioni vecchie.
+      const text = data?.reply ?? data?.response;
+      if (!res.ok || !text) throw new Error('risposta vuota');
+      setGuidoText(text);
     } catch {
       // Se Guido non risponde, la domanda non si perde: la restituiamo.
       await grantGuidoRequests(1);
