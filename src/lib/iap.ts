@@ -15,6 +15,8 @@ export const GUIDO_PRODUCT_ID = 'guido_richieste_extra';
 const GUIDO_REQUESTS_KEY = 'guido_requests_remaining';
 const GRANTED_TX_KEY = 'iap_granted_transactions';
 
+const FREE_GUIDO_KEY = 'guido_free_requests_granted';
+export const FREE_GUIDO_REQUESTS = 5;
 const PREMIUM_GUIDO_REQUESTS = 50;
 const REFILL_GUIDO_REQUESTS = 200;
 const PURCHASE_TIMEOUT_MS = 5 * 60 * 1000;
@@ -69,6 +71,13 @@ export async function getGuidoRequests(): Promise<number> {
 export async function grantGuidoRequests(count: number): Promise<void> {
   const current = await getGuidoRequests();
   await AsyncStorage.setItem(GUIDO_REQUESTS_KEY, String(current + count));
+}
+
+/** Regala una volta sola le domande gratis a Guido, per provarlo prima di comprare. */
+export async function ensureFreeGuidoRequests(): Promise<void> {
+  if ((await AsyncStorage.getItem(FREE_GUIDO_KEY)) === 'true') return;
+  await AsyncStorage.setItem(FREE_GUIDO_KEY, 'true');
+  await grantGuidoRequests(FREE_GUIDO_REQUESTS);
 }
 
 export async function consumeGuidoRequest(): Promise<boolean> {

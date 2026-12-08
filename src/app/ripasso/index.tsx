@@ -19,7 +19,7 @@ import { AnswerButton } from '@/components/AnswerButton';
 import { GuidoBubble } from '@/components/GuidoBubble';
 import { QuestionImage } from '@/components/QuestionImage';
 import { saveQuestionState, addMasteredQuestion, recordStudyDate } from '@/lib/storage';
-import { isPremium, getGuidoRequests, consumeGuidoRequest, grantGuidoRequests, purchaseGuidoRequests, purchasePremium, fetchPrices, PREMIUM_PRODUCT_ID, GUIDO_PRODUCT_ID, type PurchaseResult } from '@/lib/iap';
+import { isPremium, ensureFreeGuidoRequests, getGuidoRequests, consumeGuidoRequest, grantGuidoRequests, purchaseGuidoRequests, purchasePremium, fetchPrices, PREMIUM_PRODUCT_ID, GUIDO_PRODUCT_ID, type PurchaseResult } from '@/lib/iap';
 import { updateQuestionState } from '@/lib/progress';
 import { useReviewQueue } from '@/hooks/useReviewQueue';
 
@@ -71,6 +71,7 @@ export default function RipassoScreen() {
 
   useEffect(() => {
     (async () => {
+      await ensureFreeGuidoRequests();
       const [premium, requests] = await Promise.all([isPremium(), getGuidoRequests()]);
       setHasPremium(premium);
       setGuidoRequests(requests);
@@ -136,22 +137,17 @@ export default function RipassoScreen() {
   const askGuido = async () => {
     if (!current || loadingGuido) return;
 
-    // Gate: no premium → upsell premium
-    if (!hasPremium) {
-      setShowGuidoModal('upsell_premium');
-      return;
-    }
-
-    // Gate: no requests left → upsell refill
+    // Domande finite: chi non è premium vede il Premium, chi lo è la ricarica.
+    // (Le prime domande sono gratis per tutti, vedi ensureFreeGuidoRequests.)
     if (guidoRequests <= 0) {
-      setShowGuidoModal('upsell_refill');
+      setShowGuidoModal(hasPremium ? 'upsell_refill' : 'upsell_premium');
       return;
     }
 
     setLoadingGuido(true);
     const consumed = await consumeGuidoRequest();
     if (!consumed) {
-      setShowGuidoModal('upsell_refill');
+      setShowGuidoModal(hasPremium ? 'upsell_refill' : 'upsell_premium');
       setLoadingGuido(false);
       return;
     }
@@ -245,7 +241,7 @@ export default function RipassoScreen() {
               <>
                 <Text style={styles.modalTitle}>Chiedi a Guido</Text>
                 <Text style={styles.modalBody}>
-                  Ottieni spiegazioni personalizzate dall'AI per ogni domanda.{'\n\n'}
+                  Hai usato le tue domande gratis a Guido.{'\n\n'}
                   Con <Text style={{ fontWeight: '700' }}>Guido Premium</Text> hai:{'\n'}
                   • Esami illimitati{'\n'}
                   • 50 domande a Guido incluse
@@ -342,7 +338,7 @@ export default function RipassoScreen() {
                   <ActivityIndicator size="small" color="#0A4DA2" />
                 ) : (
                   <Text style={styles.guidoButtonText}>
-                    Chiedi a Guido{hasPremium ? ` (${guidoRequests})` : ''}
+                    Chiedi a Guido{guidoRequests > 0 ? ` (${guidoRequests})` : ''}
                   </Text>
                 )}
               </TouchableOpacity>
