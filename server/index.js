@@ -78,7 +78,8 @@ app.post('/ask-guido', async (req, res) => {
     });
 
     const text = message.content[0]?.text ?? '';
-    res.json({ reply: text });
+    // 'response' è il campo che leggono le app già sullo store (fino alla 2.x): senza, vedevano risposte vuote.
+    res.json({ reply: text, response: text });
   } catch (err) {
     console.error('Errore Anthropic:', err.message);
     res.status(502).json({ error: 'Errore nella generazione della risposta.' });
