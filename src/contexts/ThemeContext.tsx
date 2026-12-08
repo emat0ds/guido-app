@@ -23,8 +23,9 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     AsyncStorage.getItem(THEME_KEY).then((val) => {
-      // Dalla 3.0 il tema chiaro è il predefinito: scuro solo se scelto esplicitamente.
-      if (val === 'dark') setIsDark(true);
+      // 3.0: il tema scuro non è completo e l'opzione è stata tolta dal Profilo.
+      // Chi l'aveva attivato torna al tema chiaro (si riattiva quando il tema scuro sarà rifatto).
+      if (val === 'dark') AsyncStorage.setItem(THEME_KEY, 'light');
     });
   }, []);
 

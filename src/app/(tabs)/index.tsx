@@ -27,7 +27,7 @@ export default function HomeScreen({ refreshKey }: TabScreenProps) {
   const router = useRouter();
   const { colors } = useTheme();
   const { progress, loading, loadProgress } = useUserProgress();
-  const { totalDue: reviewCount } = useReviewQueue();
+  const { errorCount: reviewCount } = useReviewQueue(refreshKey);
   const { count: dailyCount, goal: dailyGoal, completed: dailyCompleted, celebrated: dailyCelebrated, markCelebrated } = useDailyGoal(refreshKey);
 
   useEffect(() => {

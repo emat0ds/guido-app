@@ -52,7 +52,7 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
   const router = useRouter();
   const { colors } = useTheme();
   const { progress, loading, loadProgress } = useUserProgress();
-  const { totalDue: reviewCount } = useReviewQueue();
+  const { errorCount: reviewCount } = useReviewQueue(refreshKey);
   const [macroStats, setMacroStats] = useState<Record<string, MacroDetailStats>>({});
   const [weekData, setWeekData] = useState<Array<{
     short: string; isToday: boolean;
@@ -308,7 +308,7 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
           if (!st) return null;
           const pct = macro.totalQuestions > 0 ? Math.round((st.answeredCount / macro.totalQuestions) * 100) : 0;
           return (
-            <View key={macro.id} style={styles.macroCard}>
+            <TouchableOpacity key={macro.id} style={styles.macroCard} activeOpacity={0.75} onPress={() => router.push(`/lezione/${macro.id}` as any)} accessibilityRole="button" accessibilityLabel={`${macro.title}: allenati su questo argomento`}>
               <MacroSign id={macro.id} size={34} />
               <View style={{ flex: 1, gap: 6 }}>
                 <View style={styles.macroHeader}>
@@ -325,8 +325,9 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
                   {st.masteredCount > 0 ? ` · ${st.masteredCount} dominate` : ''}
                   {st.recoveryCount > 0 ? ` · ${st.recoveryCount} in ripresa` : ''}
                 </Text>
+                <Text style={{ fontSize: 14, fontWeight: '700', color: SIGN.blue }}>Allenati su questo argomento →</Text>
               </View>
-            </View>
+            </TouchableOpacity>
           );
         })}
 

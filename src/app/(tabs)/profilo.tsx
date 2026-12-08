@@ -7,14 +7,13 @@ import {
   SafeAreaView,
   TouchableOpacity,
   Linking,
-  Switch,
   TextInput,
   Alert,
   Image,
 } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import Constants from 'expo-constants';
-import Svg, { Rect } from 'react-native-svg';
+import Svg, { Circle, Path } from 'react-native-svg';
 import { spacing, DISPLAY_FONT, SIGN } from '@/constants/theme';
 import { useTheme } from '@/contexts/ThemeContext';
 import { useUserProgress } from '@/hooks/useUserProgress';
@@ -35,15 +34,8 @@ const CHECKLIST_ITEMS = [
 ];
 const THEORY_INDEX = 2;
 
-function initials(name: string): string {
-  const parts = name.trim().split(/\s+/).filter(Boolean);
-  if (parts.length === 0) return '?';
-  if (parts.length === 1) return parts[0].slice(0, 2).replace(/^./, (c) => c.toUpperCase());
-  return (parts[0][0] + parts[1][0]).toUpperCase();
-}
-
 export default function ProfiloScreen() {
-  const { colors, isDark, toggleTheme } = useTheme();
+  const { colors } = useTheme();
   const { progress, loading, loadProgress } = useUserProgress();
   const [checklist, setChecklist] = useState<boolean[]>(Array(CHECKLIST_ITEMS.length).fill(false));
   const [editing, setEditing] = useState(false);
@@ -146,11 +138,13 @@ export default function ProfiloScreen() {
                 <Image source={{ uri: photo }} style={styles.photo} />
               ) : (
                 <View style={styles.diamondWrap}>
-                  <Svg width={60} height={60} viewBox="0 0 60 60" style={StyleSheet.absoluteFill}>
-                    <Rect x="12" y="12" width="36" height="36" rx="4" transform="rotate(45 30 30)" fill={SIGN.yellow} stroke="#FFFFFF" strokeWidth={4} />
-                    <Rect x="12" y="12" width="36" height="36" rx="4" transform="rotate(45 30 30)" fill="none" stroke={SIGN.ink} strokeWidth={1.5} />
+                  <Svg width={60} height={60} viewBox="0 0 60 60">
+                    <Circle cx="30" cy="30" r="28" fill="#EEF1F5" stroke={SIGN.yellow} strokeWidth={3} />
+                    <Circle cx="30" cy="24" r="9" fill="#9AA4B2" />
+                    <Path d="M13 49c2.5-9 9-13 17-13s14.5 4 17 13" fill="#9AA4B2" />
+                    <Circle cx="49" cy="49" r="9" fill={SIGN.blue} stroke="#FFFFFF" strokeWidth={2} />
+                    <Path d="M49 44.5v9M44.5 49h9" stroke="#FFFFFF" strokeWidth={2.4} strokeLinecap="round" />
                   </Svg>
-                  <Text style={styles.diamondText}>{userName ? initials(userName) : '?'}</Text>
                 </View>
               )}
             </TouchableOpacity>
@@ -228,16 +222,6 @@ export default function ProfiloScreen() {
 
         <Text style={styles.sectionLabel}>IMPOSTAZIONI</Text>
         <View style={styles.card0}>
-          <View style={[styles.settingRow, styles.rowBorder]}>
-            <Text style={styles.settingText}>Tema scuro</Text>
-            <Switch
-              value={isDark}
-              onValueChange={toggleTheme}
-              trackColor={{ false: colors.border, true: colors.purple }}
-              thumbColor="#FFFFFF"
-              accessibilityLabel="Tema scuro"
-            />
-          </View>
           <TouchableOpacity style={styles.settingRow} onPress={handleResetProgress} accessibilityRole="button">
             <Text style={[styles.settingText, { color: colors.error }]}>Cancella progressi</Text>
           </TouchableOpacity>
@@ -264,7 +248,6 @@ function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
     profileRow: { flexDirection: 'row', alignItems: 'center', gap: 14 },
     diamondWrap: { width: 60, height: 60, alignItems: 'center', justifyContent: 'center' },
     photo: { width: 60, height: 60, borderRadius: 30, borderWidth: 3, borderColor: SIGN.yellow },
-    diamondText: { fontFamily: DISPLAY_FONT, fontSize: 18, color: SIGN.ink },
     name: { fontFamily: DISPLAY_FONT, fontSize: 22, color: colors.textPrimary, lineHeight: 26 },
     sub: { fontSize: 13, color: colors.textMuted },
     link: { fontSize: 15, fontWeight: '600', color: colors.purple },
