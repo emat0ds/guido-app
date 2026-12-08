@@ -11,7 +11,8 @@ import {
 import { useRouter } from 'expo-router';
 import { colors, spacing } from '@/constants/theme';
 import { getExamSession, unlockBadge } from '@/lib/storage';
-import { computeExamResult, EXAM_MAX_ERRORS, ExamSession } from '@/lib/exam';
+import { computeExamResult, EXAM_MAX_ERRORS, EXAM_DURATION_MINUTES, ExamSession } from '@/lib/exam';
+import { MACROS } from '@/constants/macros';
 import type { Question } from '@/lib/questions';
 import { getBadgeById } from '@/lib/badges';
 import { useBadge } from '@/contexts/BadgeContext';
@@ -71,6 +72,18 @@ export default function EsameRisultato() {
     if (a === null || a !== q.answer) wrongIndexes.push(i);
   });
 
+  const total = session.questions.length;
+  const minCorrect = total - EXAM_MAX_ERRORS;
+
+  // Dove hai sbagliato, per argomento: più utile di cinque titoli tagliati a metà.
+  const topicCount = new Map<string, number>();
+  for (const i of wrongIndexes) {
+    const q: Question = session.questions[i];
+    const name = MACROS.find((m) => m.id === q.macro_area)?.title ?? 'Altro';
+    topicCount.set(name, (topicCount.get(name) ?? 0) + 1);
+  }
+  const byTopic = [...topicCount.entries()].sort((a, b) => b[1] - a[1]);
+
   const timeSpentSeconds = session.finishedAt && session.startedAt
     ? Math.round((session.finishedAt - session.startedAt) / 1000)
     : 0;
@@ -93,33 +106,47 @@ export default function EsameRisultato() {
           </Text>
         </View>
 
+        <Text style={styles.verdictLine}>
+          {result.passed
+            ? `All'esame vero servono almeno ${minCorrect} risposte giuste su ${total}: ce l'hai fatta con ${result.correct}.`
+            : `Per passare servono almeno ${minCorrect} risposte giuste su ${total}. Te ne sono mancate ${minCorrect - result.correct}.`}
+        </Text>
+
         <View style={styles.statsRow}>
           <View style={styles.statBox}>
             <Text style={styles.statValue}>{result.errors}</Text>
-            <Text style={styles.statLabel}>errori</Text>
-          </View>
-          <View style={styles.statBox}>
-            <Text style={styles.statValue}>{EXAM_MAX_ERRORS}</Text>
-            <Text style={styles.statLabel}>max consentiti</Text>
+            <Text style={styles.statLabel}>errori, e ne puoi fare {EXAM_MAX_ERRORS}</Text>
           </View>
           {timeSpentSeconds > 0 && (
             <View style={styles.statBox}>
               <Text style={styles.statValue}>{timeMin}:{String(timeSec).padStart(2, '0')}</Text>
-              <Text style={styles.statLabel}>tempo</Text>
+              <Text style={styles.statLabel}>su {EXAM_DURATION_MINUTES} minuti</Text>
             </View>
           )}
         </View>
 
         {wrongIndexes.length > 0 && (
-          <View style={styles.errorsBox}>
-            <Text style={styles.errorsTitle}>
-              {wrongIndexes.length} {wrongIndexes.length === 1 ? 'domanda sbagliata' : 'domande sbagliate'}
-            </Text>
+          <TouchableOpacity
+            style={styles.errorsBox}
+            activeOpacity={0.85}
+            onPress={() => router.push('/esame/revisione' as any)}
+            accessibilityRole="button"
+            accessibilityLabel="Vedi le spiegazioni delle domande sbagliate"
+          >
+            <Text style={styles.errorsTitle}>Dove hai sbagliato</Text>
+            {byTopic.length > 0 && (
+              <Text style={styles.byTopic}>
+                {byTopic.map(([name, n]) => `${name}: ${n}`).join('  ·  ')}
+              </Text>
+            )}
             {wrongIndexes.slice(0, 5).map((idx) => {
               const q: Question = session.questions[idx];
+              const given = session.answers[idx];
               return (
                 <View key={idx} style={styles.errorItem}>
-                  <Text style={styles.errorItemNumber}>Dom. {idx + 1}</Text>
+                  <Text style={styles.errorItemNumber}>
+                    Domanda {idx + 1} · {given === null ? 'non hai risposto' : `la risposta giusta era ${q.answer ? 'VERO' : 'FALSO'}`}
+                  </Text>
                   <Text style={styles.errorItemText} numberOfLines={2}>
                     {q.question}
                   </Text>
@@ -131,7 +158,8 @@ export default function EsameRisultato() {
                 + altre {wrongIndexes.length - 5} domande
               </Text>
             )}
-          </View>
+            <Text style={styles.tapHint}>Tocca per vedere le spiegazioni di Guido →</Text>
+          </TouchableOpacity>
         )}
 
         <TouchableOpacity
@@ -246,8 +274,27 @@ const styles = StyleSheet.create({
     padding: spacing.lg,
     gap: spacing.sm,
   },
-  errorsTitle: {
+  verdictLine: {
+    fontSize: 15,
+    lineHeight: 21,
+    color: colors.textPrimary,
+    textAlign: 'center',
+    marginTop: -6,
+  },
+  byTopic: {
     fontSize: 13,
+    fontWeight: '600',
+    color: colors.textPrimary,
+    marginBottom: 2,
+  },
+  tapHint: {
+    fontSize: 12,
+    fontWeight: '600',
+    color: colors.error,
+    marginTop: 4,
+  },
+  errorsTitle: {
+    fontSize: 15,
     fontWeight: '600',
     color: colors.error,
     marginBottom: 4,
