@@ -9,6 +9,7 @@ import {
   ActivityIndicator,
   Linking,
   Modal,
+  Alert,
 } from 'react-native';
 import { useRouter } from 'expo-router';
 import { spacing, typography, type AppColors } from '@/constants/theme';
@@ -18,7 +19,7 @@ import { AnswerButton } from '@/components/AnswerButton';
 import { GuidoBubble } from '@/components/GuidoBubble';
 import { QuestionImage } from '@/components/QuestionImage';
 import { saveQuestionState, addMasteredQuestion, recordStudyDate } from '@/lib/storage';
-import { isPremium, getGuidoRequests, consumeGuidoRequest, purchaseGuidoRequests, purchasePremium, fetchProductPrice } from '@/lib/iap';
+import { isPremium, getGuidoRequests, consumeGuidoRequest, grantGuidoRequests, purchaseGuidoRequests, purchasePremium, fetchPrices, PREMIUM_PRODUCT_ID, GUIDO_PRODUCT_ID, type PurchaseResult } from '@/lib/iap';
 import { updateQuestionState } from '@/lib/progress';
 import { useReviewQueue } from '@/hooks/useReviewQueue';
 
@@ -41,6 +42,14 @@ function formatGuido(explanation: string | undefined, isCorrect: boolean): strin
   return sentence ? `${prefix} ${sentence}` : prefix;
 }
 
+function showPurchaseProblem(result: PurchaseResult) {
+  if (result.pending) {
+    Alert.alert('Acquisto in attesa', 'L’acquisto deve essere approvato (per esempio da un genitore). Appena approvato lo trovi nell’app.');
+  } else if (result.error) {
+    Alert.alert('Acquisto non riuscito', result.error);
+  }
+}
+
 export default function RipassoScreen() {
   const { colors } = useTheme();
   const styles = getStyles(colors);
@@ -58,12 +67,14 @@ export default function RipassoScreen() {
   const [hasPremium, setHasPremium] = useState<boolean>(false);
   const [showGuidoModal, setShowGuidoModal] = useState<'upsell_premium' | 'upsell_refill' | null>(null);
   const [purchasingGuido, setPurchasingGuido] = useState(false);
+  const [prices, setPrices] = useState<Record<string, string>>({});
 
   useEffect(() => {
     (async () => {
       const [premium, requests] = await Promise.all([isPremium(), getGuidoRequests()]);
       setHasPremium(premium);
       setGuidoRequests(requests);
+      setPrices(await fetchPrices());
     })();
   }, []);
 
@@ -159,7 +170,10 @@ export default function RipassoScreen() {
       const data = await res.json();
       setGuidoText(data.response);
     } catch {
-      setGuidoText('Non riesco a rispondere in questo momento. Riprova più tardi.');
+      // Se Guido non risponde, la domanda non si perde: la restituiamo.
+      await grantGuidoRequests(1);
+      setGuidoRequests((prev) => prev + 1);
+      setGuidoText('Non riesco a rispondere in questo momento. Riprova più tardi: la domanda non ti è stata scalata.');
     } finally {
       setLoadingGuido(false);
     }
@@ -171,8 +185,10 @@ export default function RipassoScreen() {
     setPurchasingGuido(false);
     if (result.success) {
       setHasPremium(true);
-      setGuidoRequests(50);
+      setGuidoRequests(await getGuidoRequests());
       setShowGuidoModal(null);
+    } else {
+      showPurchaseProblem(result);
     }
   };
 
@@ -181,8 +197,10 @@ export default function RipassoScreen() {
     const result = await purchaseGuidoRequests();
     setPurchasingGuido(false);
     if (result.success) {
-      setGuidoRequests((prev) => prev + 200);
+      setGuidoRequests(await getGuidoRequests());
       setShowGuidoModal(null);
+    } else {
+      showPurchaseProblem(result);
     }
   };
 
@@ -237,7 +255,7 @@ export default function RipassoScreen() {
                   {purchasingGuido ? (
                     <ActivityIndicator size="small" color="#fff" />
                   ) : (
-                    <Text style={styles.modalButtonText}>Acquista Premium — €1,99</Text>
+                    <Text style={styles.modalButtonText}>Acquista Premium{prices[PREMIUM_PRODUCT_ID] ? ` — ${prices[PREMIUM_PRODUCT_ID]}` : ''}</Text>
                   )}
                 </TouchableOpacity>
                 <TouchableOpacity onPress={() => setShowGuidoModal(null)}>
@@ -259,7 +277,7 @@ export default function RipassoScreen() {
                   {purchasingGuido ? (
                     <ActivityIndicator size="small" color="#fff" />
                   ) : (
-                    <Text style={styles.modalButtonText}>Ricarica 200 domande — €2,99</Text>
+                    <Text style={styles.modalButtonText}>Ricarica 200 domande{prices[GUIDO_PRODUCT_ID] ? ` — ${prices[GUIDO_PRODUCT_ID]}` : ''}</Text>
                   )}
                 </TouchableOpacity>
                 <TouchableOpacity onPress={() => setShowGuidoModal(null)}>

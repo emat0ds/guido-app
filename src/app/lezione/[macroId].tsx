@@ -9,6 +9,7 @@ import {
   ActivityIndicator,
   Linking,
   Modal,
+  Alert,
 } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { spacing, typography, type AppColors } from '@/constants/theme';
@@ -31,7 +32,7 @@ import {
 } from '@/lib/storage';
 import { onStudiedToday } from '@/lib/notifications';
 import { trackSessionEnd, trackQuestionAnswered } from '@/lib/analytics';
-import { isPremium, getGuidoRequests, consumeGuidoRequest, purchaseGuidoRequests, purchasePremium, restorePurchases, fetchProductPrice } from '@/lib/iap';
+import { isPremium, getGuidoRequests, consumeGuidoRequest, grantGuidoRequests, purchaseGuidoRequests, purchasePremium, restorePurchases, fetchPrices, PREMIUM_PRODUCT_ID, GUIDO_PRODUCT_ID, type PurchaseResult } from '@/lib/iap';
 import { getBadgeForConsecutive, getBadgeById } from '@/lib/badges';
 import { useBadge } from '@/contexts/BadgeContext';
 import { updateQuestionState } from '@/lib/progress';
@@ -55,6 +56,14 @@ function formatGuido(explanation: string | undefined, isCorrect: boolean): strin
   // Dopo aver tolto "Vero,"/"Falso," la frase deve ripartire con la maiuscola.
   const sentence = cleaned ? cleaned.charAt(0).toUpperCase() + cleaned.slice(1) : '';
   return sentence ? `${prefix} ${sentence}` : prefix;
+}
+
+function showPurchaseProblem(result: PurchaseResult) {
+  if (result.pending) {
+    Alert.alert('Acquisto in attesa', 'L’acquisto deve essere approvato (per esempio da un genitore). Appena approvato lo trovi nell’app.');
+  } else if (result.error) {
+    Alert.alert('Acquisto non riuscito', result.error);
+  }
 }
 
 export default function LezioneScreen() {
@@ -82,6 +91,7 @@ export default function LezioneScreen() {
   const [hasPremium, setHasPremium] = useState<boolean>(false);
   const [showGuidoModal, setShowGuidoModal] = useState<'upsell_premium' | 'upsell_refill' | null>(null);
   const [purchasingGuido, setPurchasingGuido] = useState(false);
+  const [prices, setPrices] = useState<Record<string, string>>({});
 
   useEffect(() => {
     loadSessionQuestions();
@@ -92,6 +102,7 @@ export default function LezioneScreen() {
       const [premium, requests] = await Promise.all([isPremium(), getGuidoRequests()]);
       setHasPremium(premium);
       setGuidoRequests(requests);
+      setPrices(await fetchPrices());
     })();
   }, []);
 
@@ -232,7 +243,10 @@ export default function LezioneScreen() {
       const data = await res.json();
       setGuidoText(data.response);
     } catch {
-      setGuidoText('Non riesco a rispondere in questo momento. Riprova più tardi.');
+      // Se Guido non risponde, la domanda non si perde: la restituiamo.
+      await grantGuidoRequests(1);
+      setGuidoRequests((prev) => prev + 1);
+      setGuidoText('Non riesco a rispondere in questo momento. Riprova più tardi: la domanda non ti è stata scalata.');
     } finally {
       setLoadingGuido(false);
     }
@@ -244,8 +258,10 @@ export default function LezioneScreen() {
     setPurchasingGuido(false);
     if (result.success) {
       setHasPremium(true);
-      setGuidoRequests(50);
+      setGuidoRequests(await getGuidoRequests());
       setShowGuidoModal(null);
+    } else {
+      showPurchaseProblem(result);
     }
   };
 
@@ -258,6 +274,10 @@ export default function LezioneScreen() {
       const requests = await getGuidoRequests();
       setGuidoRequests(requests);
       setShowGuidoModal(null);
+    } else if (result.success) {
+      Alert.alert('Nessun acquisto trovato', 'Non abbiamo trovato acquisti precedenti associati al tuo account.');
+    } else {
+      Alert.alert('Errore', result.error || 'Errore nel ripristino degli acquisti.');
     }
   };
 
@@ -266,8 +286,10 @@ export default function LezioneScreen() {
     const result = await purchaseGuidoRequests();
     setPurchasingGuido(false);
     if (result.success) {
-      setGuidoRequests((prev) => prev + 200);
+      setGuidoRequests(await getGuidoRequests());
       setShowGuidoModal(null);
+    } else {
+      showPurchaseProblem(result);
     }
   };
 
@@ -382,7 +404,7 @@ export default function LezioneScreen() {
                   {purchasingGuido ? (
                     <ActivityIndicator size="small" color="#fff" />
                   ) : (
-                    <Text style={styles.modalButtonText}>Acquista Premium — €1,99</Text>
+                    <Text style={styles.modalButtonText}>Acquista Premium{prices[PREMIUM_PRODUCT_ID] ? ` — ${prices[PREMIUM_PRODUCT_ID]}` : ''}</Text>
                   )}
                 </TouchableOpacity>
                 <TouchableOpacity onPress={handleRestorePurchases} disabled={purchasingGuido}>
@@ -409,7 +431,7 @@ export default function LezioneScreen() {
                   {purchasingGuido ? (
                     <ActivityIndicator size="small" color="#fff" />
                   ) : (
-                    <Text style={styles.modalButtonText}>Ricarica 200 domande — €2,99</Text>
+                    <Text style={styles.modalButtonText}>Ricarica 200 domande{prices[GUIDO_PRODUCT_ID] ? ` — ${prices[GUIDO_PRODUCT_ID]}` : ''}</Text>
                   )}
                 </TouchableOpacity>
                 <TouchableOpacity onPress={() => setShowGuidoModal(null)}>

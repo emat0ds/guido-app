@@ -77,6 +77,8 @@ export default function EsameScreen() {
       if (result.success) {
         setPremiumState(true);
         Alert.alert('Acquisto completato', 'Hai sbloccato gli esami simulati illimitati.');
+      } else if (result.pending) {
+        Alert.alert('Acquisto in attesa', 'L’acquisto deve essere approvato (per esempio da un genitore). Appena approvato lo trovi nell’app.');
       } else if (result.error) {
         Alert.alert('Acquisto non riuscito', result.error);
       }
@@ -168,7 +170,7 @@ export default function EsameScreen() {
           <View style={styles.paywallBox}>
             <Text style={styles.paywallTitle}>Sblocca esami illimitati</Text>
             <Text style={styles.paywallBody}>
-              Hai già usato il tuo esame gratuito. Per continuare ad allenarti, acquista l'accesso illimitato.
+              Hai già usato il tuo esame gratuito. Con Guido Premium fai tutti gli esami che vuoi e hai 50 domande a Guido incluse.
             </Text>
             <Text style={styles.paywallNote}>Una tantum — nessun abbonamento</Text>
 
