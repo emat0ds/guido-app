@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import {
   View,
   Text,
@@ -67,6 +67,8 @@ export default function RipassoScreen() {
   const [hasPremium, setHasPremium] = useState<boolean>(false);
   const [showGuidoModal, setShowGuidoModal] = useState<'upsell_premium' | 'upsell_refill' | null>(null);
   const [purchasingGuido, setPurchasingGuido] = useState(false);
+  const scrollViewRef = useRef<ScrollView>(null);
+  const wantScroll = useRef(false);
   const [prices, setPrices] = useState<Record<string, string>>({});
 
   useEffect(() => {
@@ -126,6 +128,10 @@ export default function RipassoScreen() {
     const isAnswerCorrect = answerValue === current.question.answer;
     setSelectedAnswer(answerValue);
     setAnswered(true);
+    // Porta la spiegazione sotto gli occhi: la schermata cresce dopo la risposta, quindi si scorre
+    // quando l'altezza cambia davvero, non a tempo.
+    wantScroll.current = true;
+    setTimeout(() => scrollViewRef.current?.scrollToEnd({ animated: true }), 350);
 
     if (isAnswerCorrect) setCorrectCount((prev) => prev + 1);
 
@@ -205,6 +211,9 @@ export default function RipassoScreen() {
 
   const handleNext = async () => {
     if (currentIndex < reviewQueue.length - 1) {
+      // Domanda nuova: si torna in cima e si spegne lo scorrimento automatico.
+      wantScroll.current = false;
+      scrollViewRef.current?.scrollTo({ y: 0, animated: false });
       setCurrentIndex(currentIndex + 1);
       setSelectedAnswer(null);
       setAnswered(false);
@@ -288,7 +297,12 @@ export default function RipassoScreen() {
         </View>
       </Modal>
 
-      <ScrollView style={styles.scrollView} contentContainerStyle={styles.contentContainer}>
+      <ScrollView
+        ref={scrollViewRef}
+        style={styles.scrollView}
+        contentContainerStyle={styles.contentContainer}
+        onContentSizeChange={() => { if (wantScroll.current) scrollViewRef.current?.scrollToEnd({ animated: true }); }}
+      >
         <View style={styles.metaCard}>
           <Text style={[typography.small, { color: colors.textMuted }]}>Categoria</Text>
           <Text style={[typography.h3]}>{current.question.category.replace(/-/g, ' ')}</Text>

@@ -85,6 +85,7 @@ export default function LezioneScreen() {
   const sessionAnsweredRef = useRef(0);
   const sessionCorrectRef = useRef(0);
   const scrollViewRef = useRef<ScrollView>(null);
+  const wantScroll = useRef(false);
   const [guidoText, setGuidoText] = useState<string | null>(null);
   const [loadingGuido, setLoadingGuido] = useState(false);
   const [guidoRequests, setGuidoRequests] = useState<number>(0);
@@ -145,8 +146,10 @@ export default function LezioneScreen() {
     const isCorrect = answerValue === current.answer;
     setSelectedAnswer(answerValue);
     setAnswered(true);
+    // Porta la spiegazione sotto gli occhi: la schermata cresce dopo la risposta (bolla di Guido,
+    // a volte l'immagine), quindi si scorre quando l'altezza cambia davvero, non a tempo.
+    wantScroll.current = true;
     setTimeout(() => scrollViewRef.current?.scrollToEnd({ animated: true }), 350);
-    setTimeout(() => scrollViewRef.current?.scrollToEnd({ animated: true }), 750);
 
     if (isCorrect) {
       setCorrectCount((prev) => prev + 1);
@@ -301,6 +304,9 @@ export default function LezioneScreen() {
 
   const handleNext = async () => {
     if (currentIndex < questions.length - 1) {
+      // Domanda nuova: si torna in cima e si spegne lo scorrimento automatico.
+      wantScroll.current = false;
+      scrollViewRef.current?.scrollTo({ y: 0, animated: false });
       setCurrentIndex(currentIndex + 1);
       setSelectedAnswer(null);
       setAnswered(false);
@@ -442,7 +448,12 @@ export default function LezioneScreen() {
         </View>
       </Modal>
 
-      <ScrollView ref={scrollViewRef} style={styles.scrollView} contentContainerStyle={styles.contentContainer}>
+      <ScrollView
+        ref={scrollViewRef}
+        style={styles.scrollView}
+        contentContainerStyle={styles.contentContainer}
+        onContentSizeChange={() => { if (wantScroll.current) scrollViewRef.current?.scrollToEnd({ animated: true }); }}
+      >
         {current && (
           <>
             <QuestionCard question={current.question} type="boolean">
