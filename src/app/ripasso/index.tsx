@@ -19,6 +19,7 @@ import { AnswerButton } from '@/components/AnswerButton';
 import { GuidoBubble } from '@/components/GuidoBubble';
 import { QuestionImage } from '@/components/QuestionImage';
 import { saveQuestionState, addMasteredQuestion, recordStudyDate } from '@/lib/storage';
+import { MACROS } from '@/constants/macros';
 import { isPremium, ensureFreeGuidoRequests, getGuidoRequests, consumeGuidoRequest, grantGuidoRequests, purchaseGuidoRequests, purchasePremium, fetchPrices, PREMIUM_PRODUCT_ID, GUIDO_PRODUCT_ID, type PurchaseResult } from '@/lib/iap';
 import { updateQuestionState } from '@/lib/progress';
 import { useReviewQueue } from '@/hooks/useReviewQueue';
@@ -40,6 +41,19 @@ function formatGuido(explanation: string | undefined, isCorrect: boolean): strin
   // Dopo aver tolto "Vero,"/"Falso," la frase deve ripartire con la maiuscola.
   const sentence = cleaned ? cleaned.charAt(0).toUpperCase() + cleaned.slice(1) : '';
   return sentence ? `${prefix} ${sentence}` : prefix;
+}
+
+// Perché questa domanda è nel ripasso, detto in italiano: i numeri da soli non dicono niente.
+// Una domanda sparisce dai ripassi dopo 3 risposte giuste (vedi updateQuestionState).
+function whyHere(state: { timesCorrect: number; timesWrong: number }): string {
+  const left = Math.max(0, 3 - state.timesCorrect);
+  if (left === 0) return 'La sai: \u00e8 l\u2019ultima volta che te la proponiamo.';
+  const giuste = left === 1 ? 'Ancora una risposta giusta' : `Ancora ${left} risposte giuste`;
+  if (state.timesWrong > 0) {
+    const volte = state.timesWrong === 1 ? 'una volta' : `${state.timesWrong} volte`;
+    return `L\u2019hai sbagliata ${volte}. ${giuste} e non te la riproponiamo pi\u00f9.`;
+  }
+  return `Non l\u2019hai mai sbagliata: torna ogni tanto per non dimenticarla. ${giuste} e sparisce dai ripassi.`;
 }
 
 function showPurchaseProblem(result: PurchaseResult) {
@@ -304,13 +318,14 @@ export default function RipassoScreen() {
         onContentSizeChange={() => { if (wantScroll.current) scrollViewRef.current?.scrollToEnd({ animated: true }); }}
       >
         <View style={styles.metaCard}>
-          <Text style={[typography.small, { color: colors.textMuted }]}>Categoria</Text>
-          <Text style={[typography.h3]}>{current.question.category.replace(/-/g, ' ')}</Text>
-          <Text style={[typography.small, {
-            color: current.state.timesCorrect > 0 ? colors.success : colors.error,
-            marginTop: spacing.sm,
-          }]}>
-            {current.state.timesCorrect} corretti • {current.state.timesWrong} errori
+          <Text style={[typography.small, { color: colors.textMuted }]}>
+            {MACROS.find((m) => m.id === current.question.macro_area)?.title ?? 'Ripasso'}
+          </Text>
+          <Text style={[typography.h3]}>
+            {current.state.timesWrong > 0 ? 'L\u2019hai sbagliata' : 'Ripasso'}
+          </Text>
+          <Text style={[typography.small, { color: colors.textMuted, marginTop: spacing.sm }]}>
+            {whyHere(current.state)}
           </Text>
         </View>
 
