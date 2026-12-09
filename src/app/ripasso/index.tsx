@@ -116,10 +116,10 @@ export default function RipassoScreen() {
             ✓
           </Text>
           <Text style={[typography.h2, { color: colors.textSecondary, marginBottom: spacing.lg }]}>
-            Nessun ripasso oggi!
+            Niente da ripassare
           </Text>
           <Text style={[typography.body, { color: colors.textMuted, marginBottom: spacing.xl }]}>
-            Tutte le domande sono aggiornate.
+            Non hai domande sbagliate da recuperare. Continua con le lezioni o fai un esame simulato.
           </Text>
           <TouchableOpacity style={styles.nextButton} onPress={() => router.back()}>
             <Text style={styles.nextButtonText}>Torna alla home</Text>

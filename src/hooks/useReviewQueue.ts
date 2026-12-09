@@ -3,7 +3,7 @@ import { MACROS } from '@/constants/macros';
 import {
   getQuestionStates,
 } from '@/lib/storage';
-import { isDueForReview, QuestionState } from '@/lib/progress';
+import { QuestionState } from '@/lib/progress';
 import { Question } from '@/lib/questions';
 import { getAllQuestions } from '@/lib/questions';
 
@@ -17,46 +17,47 @@ export function useReviewQueue(refreshKey?: number) {
   const [reviewQueue, setReviewQueue] = useState<ReviewItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [totalDue, setTotalDue] = useState(0);
-  // Domande sbagliate almeno una volta e non ancora dominate: è il numero mostrato come "da ripassare".
+  // Domande sbagliate e non ancora recuperate: è il numero mostrato come "da ripassare"
+  // ed è anche la lunghezza della sessione di ripasso.
   const [errorCount, setErrorCount] = useState(0);
 
   const loadReviewQueue = useCallback(async () => {
     try {
       const allQuestions = await getAllQuestions();
       const queueItems: ReviewItem[] = [];
-      let errors = 0;
 
+      // Il ripasso contiene SOLO le domande sbagliate e non ancora recuperate (decisione utente
+      // del 9 dic: niente ripassi da mille domande). Così il numero mostrato in Teoria e in
+      // Progressi è esattamente la lunghezza della sessione.
       for (const macro of MACROS) {
         const states = await getQuestionStates(macro.id);
 
         for (const [questionId, state] of Object.entries(states)) {
-          if (state.timesWrong > 0 && !state.mastered) errors++;
-          if (isDueForReview(state)) {
-            const question = allQuestions.find(
-              (q) => q.id === parseInt(questionId, 10)
-            );
+          if (state.timesWrong === 0 || state.mastered) continue;
 
-            if (question) {
-              const daysUntilReview = Math.ceil(
-                (state.nextReview - Date.now()) / (1000 * 60 * 60 * 24)
-              );
+          const question = allQuestions.find((q) => q.id === parseInt(questionId, 10));
+          if (!question) continue;
 
-              queueItems.push({
-                question,
-                state,
-                daysUntilReview: Math.max(0, daysUntilReview),
-              });
-            }
-          }
+          const daysUntilReview = Math.ceil(
+            (state.nextReview - Date.now()) / (1000 * 60 * 60 * 24)
+          );
+
+          queueItems.push({
+            question,
+            state,
+            daysUntilReview: Math.max(0, daysUntilReview),
+          });
         }
       }
 
-      // Prima le domande sbagliate (le più sbagliate in cima), poi le altre da ripetere
-      queueItems.sort((a, b) => (b.state.timesWrong > 0 ? 1 : 0) - (a.state.timesWrong > 0 ? 1 : 0) || b.state.timesWrong - a.state.timesWrong || a.daysUntilReview - b.daysUntilReview);
+      // Prima quelle già da rivedere, poi le più sbagliate.
+      queueItems.sort(
+        (a, b) => a.daysUntilReview - b.daysUntilReview || b.state.timesWrong - a.state.timesWrong
+      );
 
       setReviewQueue(queueItems);
       setTotalDue(queueItems.length);
-      setErrorCount(errors);
+      setErrorCount(queueItems.length);
     } catch (error) {
       console.error('Error loading review queue:', error);
     } finally {
