@@ -45,6 +45,16 @@ function formatGuido(explanation: string | undefined, isCorrect: boolean): strin
 
 // Perché questa domanda è nel ripasso, detto in italiano: i numeri da soli non dicono niente.
 // Una domanda sparisce dai ripassi dopo 3 risposte giuste (vedi updateQuestionState).
+// Il server ora toglie il markdown, ma le risposte possono arrivare da versioni vecchie: ripuliamo anche qui.
+function senzaMarkdown(t: string): string {
+  return String(t ?? '')
+    .replace(/\*\*(.+?)\*\*/gs, '$1')
+    .replace(/__(.+?)__/gs, '$1')
+    .replace(/(^|\s)\*(\S[^*]*?)\*(?=\s|[.,;:!?)]|$)/gs, '$1$2')
+    .replace(/^\s*#{1,6}\s*/gm, '')
+    .trim();
+}
+
 function whyHere(state: { timesCorrect: number; timesWrong: number }): string {
   const left = Math.max(0, 3 - state.timesCorrect);
   if (left === 0) return 'La sai: \u00e8 l\u2019ultima volta che te la proponiamo.';
@@ -187,7 +197,7 @@ export default function RipassoScreen() {
       // Il server risponde con { reply }; { response } resta per le versioni vecchie.
       const text = data?.reply ?? data?.response;
       if (!res.ok || !text) throw new Error('risposta vuota');
-      setGuidoText(text);
+      setGuidoText(senzaMarkdown(text));
     } catch {
       // Se Guido non risponde, la domanda non si perde: la restituiamo.
       await grantGuidoRequests(1);

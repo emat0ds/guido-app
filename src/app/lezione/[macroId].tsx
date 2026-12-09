@@ -58,6 +58,16 @@ function formatGuido(explanation: string | undefined, isCorrect: boolean): strin
   return sentence ? `${prefix} ${sentence}` : prefix;
 }
 
+// Il server ora toglie il markdown, ma le risposte possono arrivare da versioni vecchie: ripuliamo anche qui.
+function senzaMarkdown(t: string): string {
+  return String(t ?? '')
+    .replace(/\*\*(.+?)\*\*/gs, '$1')
+    .replace(/__(.+?)__/gs, '$1')
+    .replace(/(^|\s)\*(\S[^*]*?)\*(?=\s|[.,;:!?)]|$)/gs, '$1$2')
+    .replace(/^\s*#{1,6}\s*/gm, '')
+    .trim();
+}
+
 function showPurchaseProblem(result: PurchaseResult) {
   if (result.pending) {
     Alert.alert('Acquisto in attesa', 'L’acquisto deve essere approvato (per esempio da un genitore). Appena approvato lo trovi nell’app.');
@@ -253,7 +263,7 @@ export default function LezioneScreen() {
       // Il server risponde con { reply }; { response } resta per le versioni vecchie.
       const text = data?.reply ?? data?.response;
       if (!res.ok || !text) throw new Error('risposta vuota');
-      setGuidoText(text);
+      setGuidoText(senzaMarkdown(text));
     } catch {
       // Se Guido non risponde, la domanda non si perde: la restituiamo.
       await grantGuidoRequests(1);

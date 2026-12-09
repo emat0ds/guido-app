@@ -16,6 +16,14 @@ const client = new Anthropic.default({ apiKey: process.env.ANTHROPIC_API_KEY });
 // 2. Limite di chiamate per indirizzo IP (in memoria: basta per un solo server).
 const DOMANDE = require('./domande.json');
 const normalizza = (t) => String(t || '').trim();
+const senzaMarkdown = (t) =>
+  String(t || '')
+    .replace(/\*\*(.+?)\*\*/gs, '$1')
+    .replace(/__(.+?)__/gs, '$1')
+    .replace(/(^|\s)\*(\S[^*]*?)\*(?=\s|[.,;:!?)]|$)/gs, '$1$2')
+    .replace(/^\s*#{1,6}\s*/gm, '')
+    .replace(/^\s*[-*\u2022]\s+/gm, '')
+    .trim();
 
 const LIMITE_MINUTO = 10;
 const LIMITE_GIORNO = 150;
@@ -39,7 +47,9 @@ app.set('trust proxy', 1); // Railway passa l'IP vero in X-Forwarded-For
 
 const SYSTEM_PROMPT = `Sei Guido, un esperto di codice della strada italiano.
 Quando uno studente risponde a una domanda sulla patente, spieghi il concetto in modo chiaro e conciso.
-Vai dritto al punto senza preamboli. Massimo 3 frasi. Non usare elenchi puntati.`;
+Vai dritto al punto senza preamboli. Massimo 3 frasi. Non usare elenchi puntati.
+Scrivi in testo semplice: niente grassetto, niente asterischi, niente markdown, niente titoli.
+L'app mostra il testo così com'è, quindi i simboli di formattazione si vedrebbero.`;
 
 app.post('/ask-guido', async (req, res) => {
   const { isCorrect } = req.body || {};
@@ -77,7 +87,8 @@ app.post('/ask-guido', async (req, res) => {
       messages: [{ role: 'user', content: userMessage }],
     });
 
-    const text = message.content[0]?.text ?? '';
+    // Rete di sicurezza: se il modello usa comunque il markdown, lo togliamo (l'app mostra testo semplice).
+    const text = senzaMarkdown(message.content[0]?.text ?? '');
     // 'response' è il campo che leggono le app già sullo store (fino alla 2.x): senza, vedevano risposte vuote.
     res.json({ reply: text, response: text });
   } catch (err) {
