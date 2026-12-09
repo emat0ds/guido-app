@@ -18,7 +18,7 @@ import { QuestionCard } from '@/components/QuestionCard';
 import { AnswerButton } from '@/components/AnswerButton';
 import { GuidoBubble } from '@/components/GuidoBubble';
 import { QuestionImage } from '@/components/QuestionImage';
-import { getQuestionsByMacroId, getAllQuestions, getRandomQuestions, Question } from '@/lib/questions';
+import { getQuestionById, getQuestionsByMacroId, getAllQuestions, getRandomQuestions, Question } from '@/lib/questions';
 import {
   getQuestionState,
   saveQuestionState,
@@ -69,7 +69,8 @@ function showPurchaseProblem(result: PurchaseResult) {
 export default function LezioneScreen() {
   const { colors } = useTheme();
   const styles = getStyles(colors);
-  const { macroId } = useLocalSearchParams();
+  // `only`: una sola domanda, aperta dalle "domande più difficili" in Progressi.
+  const { macroId, only } = useLocalSearchParams();
   const router = useRouter();
   const { showBadgeUnlock } = useBadge();
 
@@ -112,6 +113,15 @@ export default function LezioneScreen() {
     try {
       const macroIdStr = Array.isArray(macroId) ? macroId[0] : macroId;
       if (!macroIdStr) return;
+
+      const onlyStr = Array.isArray(only) ? only[0] : only;
+      if (onlyStr) {
+        const one = await getQuestionById(parseInt(onlyStr, 10));
+        setQuestions(one ? [one] : []);
+        setLoading(false);
+        return;
+      }
+
       const pool = macroIdStr === 'random'
         ? await getAllQuestions()
         : await getQuestionsByMacroId(macroIdStr);
@@ -512,9 +522,11 @@ export default function LezioneScreen() {
         {answered && (
           <TouchableOpacity style={styles.nextButton} onPress={handleNext}>
             <Text style={styles.nextButtonText}>
-              {currentIndex === questions.length - 1
-                ? `Completa lezione (${correctCount}/${questions.length})`
-                : 'Vai avanti'}
+              {questions.length === 1
+                ? 'Torna ai progressi'
+                : currentIndex === questions.length - 1
+                  ? `Completa lezione (${correctCount}/${questions.length})`
+                  : 'Vai avanti'}
             </Text>
           </TouchableOpacity>
         )}

@@ -319,10 +319,10 @@ export default function RipassoScreen() {
       >
         <View style={styles.metaCard}>
           <Text style={[typography.small, { color: colors.textMuted }]}>
-            {MACROS.find((m) => m.id === current.question.macro_area)?.title ?? 'Ripasso'}
+            {current.state.timesWrong > 0 ? 'Da recuperare' : 'Ripasso'}
           </Text>
           <Text style={[typography.h3]}>
-            {current.state.timesWrong > 0 ? 'L\u2019hai sbagliata' : 'Ripasso'}
+            {MACROS.find((m) => m.id === current.question.macro_area)?.title ?? 'Ripasso'}
           </Text>
           <Text style={[typography.small, { color: colors.textMuted, marginTop: spacing.sm }]}>
             {whyHere(current.state)}

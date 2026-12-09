@@ -8,6 +8,7 @@ import { useTheme } from '@/contexts/ThemeContext';
 import { useUserProgress } from '@/hooks/useUserProgress';
 import { useReviewQueue } from '@/hooks/useReviewQueue';
 import { getMacroDetailStats, MacroDetailStats } from '@/lib/storage';
+import { getAllQuestions } from '@/lib/questions';
 import { getRecentDailyStats, getRecentExamResults } from '@/lib/analytics';
 import { GuidoBubble } from '@/components/GuidoBubble';
 import { BadgesSection } from '@/components/BadgesSection';
@@ -61,6 +62,8 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
   const [weekVsLastWeek, setWeekVsLastWeek] = useState<{ thisWeek: number; lastWeek: number }>({ thisWeek: 0, lastWeek: 0 });
   const [guidoText, setGuidoText] = useState<string>('');
   const [statsLoading, setStatsLoading] = useState(true);
+  // Testo delle domande più difficili: "Domanda #2249" non diceva niente.
+  const [questionTexts, setQuestionTexts] = useState<Record<number, string>>({});
 
   useEffect(() => {
     loadProgress();
@@ -78,6 +81,14 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
     const map: Record<string, MacroDetailStats> = {};
     macroResults.forEach((s) => { map[s.macroId] = s; });
     setMacroStats(map);
+
+    const hardIds = macroResults.flatMap((s) => (s.hardestQuestions ?? []).map((q) => q.id));
+    if (hardIds.length > 0) {
+      const all = await getAllQuestions();
+      const texts: Record<number, string> = {};
+      for (const q of all) if (hardIds.includes(q.id)) texts[q.id] = q.question;
+      setQuestionTexts(texts);
+    }
 
     // Ultimi 7 giorni (indice 0 = 6 giorni fa, indice 6 = oggi)
     const days = Object.entries(recent14)
@@ -342,15 +353,25 @@ export default function ProgressiScreen({ refreshKey }: TabScreenProps) {
             <>
               <Text style={styles.sectionLabel}>DOMANDE PIÙ DIFFICILI</Text>
               {hard.map((q) => (
-                <View key={q.id} style={styles.hardCard}>
+                <TouchableOpacity
+                  key={q.id}
+                  style={styles.hardCard}
+                  activeOpacity={0.8}
+                  onPress={() => router.push(`/lezione/${q.macroId}?only=${q.id}` as any)}
+                  accessibilityRole="button"
+                  accessibilityLabel={`Rifai questa domanda di ${q.macroTitle}`}
+                >
                   <MacroSign id={q.macroId} size={28} />
                   <View style={{ flex: 1 }}>
                     <Text style={styles.hardMacro}>{q.macroTitle}</Text>
-                    <Text style={styles.hardId}>Domanda #{q.id}</Text>
+                    <Text style={styles.hardId} numberOfLines={2}>
+                      {questionTexts[q.id] ?? `Domanda #${q.id}`}
+                    </Text>
+                    <Text style={styles.hardRetry}>Rifalla →</Text>
                   </View>
                   <Text style={[styles.hardStat, { color: SIGN.red }]}>{q.timesWrong} ✗</Text>
                   {q.timesCorrect > 0 && <Text style={[styles.hardStat, { color: SIGN.green }]}>{q.timesCorrect} ✓</Text>}
-                </View>
+                </TouchableOpacity>
               ))}
             </>
           );
@@ -402,7 +423,8 @@ function makeStyles(colors: ReturnType<typeof useTheme>['colors']) {
     macroCount: { fontSize: 12, color: colors.textMuted },
     hardCard: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: colors.surface, borderRadius: 14, padding: 12 },
     hardMacro: { fontSize: 12, color: colors.textMuted },
-    hardId: { fontSize: 15, fontWeight: '600', color: colors.textPrimary },
+    hardId: { fontSize: 14, fontWeight: '600', color: colors.textPrimary, lineHeight: 19 },
+    hardRetry: { fontSize: 13, fontWeight: '700', color: SIGN.blue, marginTop: 3 },
     hardStat: { fontSize: 14, fontWeight: '700' },
   });
 }
